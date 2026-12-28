@@ -1,6 +1,7 @@
 /* ==========================================================================
    MAKTAB PLAN - Interactive Story Pillars, Workflows, WhatsApp Bot & Mushaf
-   Target: Jamia Al-Ehsan Madrasa Enterprise Blueprint (window.MAKTAB_WORKFLOWS)
+   Target: Madrasa Markazul Quran Was Sunnah (Sulibele, Hoskote, Bengaluru)
+   Offline Physical Residential Campus (Founded 2013) - window.MAKTAB_WORKFLOWS
    ========================================================================== */
 
 window.MAKTAB_WORKFLOWS = {
@@ -8,127 +9,127 @@ window.MAKTAB_WORKFLOWS = {
     {
       id: "story_ecosystem",
       img: "assets/art/01_ecosystem_4_portals.jpg",
-      tag: "4-Portal Ecosystem",
-      title: "4 Connected Portals, Zero Student Phones",
-      titleUr: "چار مربوط پورٹلز، طلبہ کے لیے زیرو موبائل",
-      oneLiner: "Ustad, Parent, Muhtamim, and Admin stay synced in real time while students stay 100% focused on Quran and Ilm with no phone required.",
-      oneLinerUr: "استاد، والدین، مہتمم اور ایڈمن ریئل ٹائم میں جڑے رہتے ہیں جبکہ طلبہ بغیر کسی موبائل کے مکمل توجہ قرآن و علم پر رکھتے ہیں۔",
-      jumpTab: "portals",
-      jumpPortal: "muhtamim",
+      tag: "Offline Physical Campus",
+      title: "Offline Physical Campus & 4 Simple Portals (Zero Student Phones)",
+      titleUr: "آف لائن اقامتی کیمپس اور 4 سادہ پورٹلز (طلبہ کے لیے زیرو موبائل)",
+      oneLiner: "Built for Madrasa Markazul Quran Was Sunnah (founded 2013, Khanqah Darul Ehsan, Quba Colony, Giddappanahalli, Sulibele, Hoskote, Bengaluru 562129): serving 34 residential boys (14 Hifz, 13 Nazirah/Qaida, 7 Tajweed) today and ready for Phase 2 Alimiyyat & Ifta.",
+      oneLinerUr: "مدرسہ مرکز القرآن والسنہ (قیام 2013، خانقاہ دارالاحسان، قباء کالونی، گڈپنہلی، سولی بیلے، ہوسکوٹے، بنگلورو 562129) کے 34 اقامتی طلبہ (14 حفظ، 13 ناظرہ/قاعدہ، 7 تجوید) اور مستقبل کے عالمیت و افتاء شعبوں کے لیے تیار نظام۔",
+      jumpTab: "designs",
+      jumpPortal: "public",
       steps3: [
-        "Ustad logs Sabaq and attendance in 10 seconds on a simple tablet or phone.",
-        "Parents receive instant Urdu voice updates on WhatsApp without installing any app.",
-        "Muhtamim and Admin see live Hifz, hostel headcount, and Zakat compliance in one view."
+        "100% offline physical residential sanctuary where students never touch phones and stay focused on Quran and Tarbiyah.",
+        "4 simple connected portals (Public Website, Mohtamim/Admin, Ustad App, Parent WhatsApp) keep staff and families aligned.",
+        "Serves all 34 residential boys across Hifz, Nazirah/Qaida, and Tajweed today, scaling effortlessly to Alimiyyat and Ifta."
       ],
       steps3Ur: [
-        "استاد صرف دس سیکنڈ میں سبق اور حاضری درج کرتے ہیں۔",
-        "والدین کو بغیر کسی ایپ کے واٹس ایپ پر فوری اردو آڈیو پیغام ملتا ہے۔",
-        "مہتمم اور ایڈمن ایک ہی اسکرین پر حفظ، ہاسٹل اور زکوٰۃ کی نگرانی کرتے ہیں۔"
+        "مکمل آف لائن اقامتی ماحول جہاں طلبہ موبائل سے دور رہ کر پوری توجہ قرآن اور تربیت پر رکھتے ہیں۔",
+        "چار سادہ مربوط پورٹلز (پبلک ویب سائٹ، مہتمم/دفتر، استاد ایپ اور والدین واٹس ایپ) تمام کام آسان بناتے ہیں۔",
+        "آج 34 اقامتی طلبہ (حفظ، ناظرہ/قاعدہ، تجوید) کے لیے موزوں اور مستقبل میں عالمیت و افتاء تک وسعت کے قابل۔"
       ]
     },
     {
       id: "story_hifz",
       img: "assets/art/02_hifz_fsrs_journey.jpg",
-      tag: "Hifz & FSRS-6",
-      title: "Smart Hifz: Sabaq, Sabqi, Manzil & FSRS-6",
-      titleUr: "سمارٹ حفظ: سبق، سبقی، منزل اور FSRS-6",
-      oneLiner: "Traditional three-tier Hifz tracking enhanced with FSRS-6 memory science so weak Paras and Mutashabihat are caught before they fade.",
-      oneLinerUr: "روایتی سبق، سبقی اور منزل کے نظام کو جدید FSRS-6 یادداشت سائنس کے ساتھ جوڑا گیا ہے تاکہ کمزور پارے بھولنے سے پہلے دہرائے جا سکیں۔",
-      jumpTab: "portals",
+      tag: "Deeni + N.I.O.S. Academics",
+      title: "Daily Deeni (Hifz/Nazirah/Tajweed) + N.I.O.S. Class 1-10 & Monthly Review",
+      titleUr: "روزانہ دینی تعلیم (حفظ/ناظرہ/تجوید) + این آئی او ایس کلاس 1 تا 10 اور ماہانہ جائزہ",
+      oneLiner: "Traditional Sabaq, Sabqi, Manzil, Nazirah/Qaida, and Tajweed paired with integrated N.I.O.S. Class 1-10 schooling, Senior Reviewing Ustad Monthly General Reviews, and Weekly Anjuman.",
+      oneLinerUr: "روایتی سبق، سبقی، منزل، ناظرہ/قاعدہ اور تجوید کے ساتھ مربوط این آئی او ایس (N.I.O.S.) کلاس 1 تا 10، سینئر نگران استاد کا ماہانہ عمومی جائزہ اور ہفتہ وار انجمن۔",
+      jumpTab: "designs",
       jumpPortal: "ustad",
       steps3: [
-        "Tap exact words on the digital Mushaf to pin Lahn, Harkat, or Mutashabihat mistakes.",
-        "5-minute undo buffer lets Ustad fix accidental taps before locking the daily log.",
-        "FSRS-6 schedules Manzil revision automatically based on each student's recall strength."
+        "Track daily Hifz Sabaq/Sabqi/Manzil, Nazirah/Qaida, and Tajweed with Mushaf word-tap pins and FSRS-6 revision reminders.",
+        "Coordinate integrated N.I.O.S. Class 1-10 modern schooling schedules alongside daily Deeni periods (10 Shawwal to 18 Ramadan).",
+        "Record Senior Reviewing Ustad Monthly General Reviews and Weekly Anjuman speech & Tarbiyah milestones."
       ],
       steps3Ur: [
-        "ڈیجیٹل مصحف پر لفظ کو چھو کر لحن، حرکت یا متشابہات کی غلطی نشان زد کریں۔",
-        "پانچ منٹ کا ان ڈو بفر استاد کو ریکارڈ لاک ہونے سے پہلے تصحیح کا موقع دیتا ہے۔",
-        "FSRS-6 ہر طالب علم کی یادداشت کے مطابق منزل دہرانے کا شیڈول خود بناتا ہے۔"
+        "مصحف پر لفظ نشان زد کر کے روزانہ حفظ، ناظرہ/قاعدہ اور تجوید درج کریں، ساتھ FSRS-6 دہرائی کی یاد دہانی۔",
+        "10 شوال تا 18 رمضان تعلیمی سال میں دینی اسباق کے ساتھ مربوط این آئی او ایس کلاس 1 تا 10 کی مکمل ترتیب۔",
+        "سینئر استاد کا ماہانہ عمومی جائزہ اور ہفتہ وار انجمن تقریر و تربیت کا باقاعدہ ریکارڈ۔"
       ]
     },
     {
       id: "story_zakat",
       img: "assets/art/03_shariah_zakat_firewall.jpg",
-      tag: "Hanafi Shariah Finance",
-      title: "Unbreakable Hanafi Zakat Tamleek Firewall",
-      titleUr: "ناقابلِ شکست حنفی زکوٰۃ تملیک فائر وال",
-      oneLiner: "Database-level Shariah rules block Sayyid/Hashimi Zakat assignment, enforce Tamleek ownership, isolate Bank A, and lock Safeer cash receipts via SMS.",
-      oneLinerUr: "ڈیٹا بیس کی سطح پر شرعی قوانین سادات کو زکوٰۃ سے روکتے ہیں، تملیک یقینی بناتے ہیں، بینک اے کو الگ رکھتے ہیں اور سفیر رسید ایس ایم ایس سے لاک کرتے ہیں۔",
-      jumpTab: "portals",
+      tag: "Dignified Shariah Finance",
+      title: "Dignified Needs Board (Thanwi & Hardoi Principle) + Hanafi Zakat vs Lillah",
+      titleUr: "باعزت ضروریات بورڈ (اصولِ تھانوی و ہردوئی) اور حنفی زکوٰۃ و للہ تحفظ",
+      oneLiner: "Follows Hazrat Thanwi (RA) & Hazrat Hardoi (RA) principle of zero begging: a transparent Needs Board with strict Hanafi Zakat Tamleek vs Lillah separation and an Annual Report.",
+      oneLinerUr: "حضرت تھانوی اور حضرت ہردوئی رحمہما اللہ کے اصول کے مطابق بغیر کسی سوال و بھیک کے شفاف ضروریات بورڈ، سخت حنفی زکوٰۃ تملیک و للہ تفریق اور سالانہ رپورٹ۔",
+      jumpTab: "designs",
       jumpPortal: "admin",
       steps3: [
-        "System hard-blocks Zakat allocation to Sayyid students or non-Tamleek building costs.",
-        "Zakat funds sit in isolated Bank A ledgers, strictly separate from Sadaqah and general fees.",
-        "Safeer field receipts trigger an instant SMS serial code to the donor to stop tampering."
+        "Transparent Dignified Needs Board (Projector, Printing Machine, Student Welfare) with zero begging or donor pressure.",
+        "Strict Hanafi Zakat Tamleek firewall blocks Sayyid/Hashimi or capital/building spend, keeping Bank A Zakat isolated from Lillah.",
+        "Voluntary Bank IFSC & WhatsApp contributions generate instant sequential receipts and a one-click Annual Report."
       ],
       steps3Ur: [
-        "سسٹم سادات طلبہ یا تعمیراتی اخراجات پر زکوٰۃ خرچ ہونے سے سختی سے روکتا ہے۔",
-        "زکوٰۃ کی رقم علیحدہ بینک اے کھاتے میں رہتی ہے، صدقات اور فیس سے بالکل الگ۔",
-        "سفیر کی رسید کٹتے ہی عطیہ دہندہ کو فوری ایس ایم ایس سیریل کوڈ مل جاتا ہے۔"
+        "شفاف اور باعزت ضروریات بورڈ (پروجیکٹر، پرنٹنگ مشین، طلبہ فلاح) بغیر کسی سوال یا دباؤ کے۔",
+        "سخت حنفی زکوٰۃ تملیک فائر وال سادات یا تعمیراتی و مشینی اخراجات پر زکوٰۃ روک کر بینک اے کو للہ سے الگ رکھتا ہے۔",
+        "رضاکارانہ بینک آئی ایف ایس سی اور واٹس ایپ تعاون پر فوری رسید اور ایک کلک میں سالانہ رپورٹ۔"
       ]
     },
     {
       id: "story_hostel",
       img: "assets/art/04_hostel_matbakh_sync.jpg",
-      tag: "Hostel & Matbakh",
-      title: "Hostel Fire Muster, Gate OTP & Matbakh Sync",
-      titleUr: "ہاسٹل فائر مسٹر، گیٹ او ٹی پی اور مطبخ سنک",
-      oneLiner: "One verified Chhutti QR scan at the gate updates emergency fire headcount and recalculates kitchen rice and dal quantities automatically.",
-      oneLinerUr: "گیٹ پر رخصت کیو آر اسکین ہوتے ہی ہنگامی حاضری اور مطبخ کے کھانے کی مقدار خودکار طور پر اپڈیٹ ہو جاتی ہے۔",
-      jumpTab: "portals",
+      tag: "Darul Iqamah Hostel",
+      title: "Darul Iqamah: 3 Meals + Evening Fruit, Laundry, Medical Vehicle & 24/7 CCTV",
+      titleUr: "دارالاقامہ ہاسٹل: تین وقت کھانا، شام کا پھل، دھلائی، طبی گاڑی اور 24/7 چوکیدار",
+      oneLiner: "Complete residential care for all 34 boys: nutritious Matbakh meals plus evening fresh fruit, Laundry Caretaker, Medical-Duty Ustad & Vehicle, 24/7 Watchman/CCTV, and Annual Excursion.",
+      oneLinerUr: "تمام 34 اقامتی طلبہ کی مکمل کفالت: مطبخ کے تین وقت کھانے اور شام کا تازہ پھل، کپڑوں کی دھلائی، طبی استاد و گاڑی، 24/7 چوکیدار/سی سی ٹی وی اور سالانہ تعلیمی تفریح۔",
+      jumpTab: "designs",
       jumpPortal: "admin",
       steps3: [
-        "Parent approves leave via WhatsApp OTP and authorized guardian photo verification.",
-        "Chowkidar scans Chhutti QR at the gate, dropping live Hostel Fire Muster count by 1.",
-        "Matbakh dashboard syncs the exact headcount before cooking to eliminate food waste."
+        "Matbakh syncs live headcount for 3 nutritious meals plus evening fresh fruit, paired with Laundry Caretaker logs.",
+        "Dedicated Medical-Duty Ustad and Madrasa Vehicle ensure prompt clinic care, plus safe Annual Educational Excursion tracking.",
+        "24/7 Watchman, CCTV, and Parent WhatsApp Gate OTP verify every Chhutti exit and update live Fire Muster headcount."
       ],
       steps3Ur: [
-        "والدین واٹس ایپ او ٹی پی اور سرپرست کی تصویر کی تصدیق سے رخصت منظور کرتے ہیں۔",
-        "چوکیدار گیٹ پر کیو آر اسکین کرتا ہے اور ہاسٹل کی موجودہ تعداد فوراً کم ہو جاتی ہے۔",
-        "مطبخ کا ڈیش بورڈ پکائی سے پہلے درست تعداد دکھا کر کھانے کا ضیاع روکتا ہے۔"
+        "مطبخ تین وقت کے متوازن کھانے اور شام کے تازہ پھل کا حساب رکھتا ہے، ساتھ دھلائی نگران کا ریکارڈ۔",
+        "طبی ڈیوٹی استاد اور مدرسے کی گاڑی فوری علاج یقینی بناتے ہیں، اور سالانہ تعلیمی سفر کی حاضری بھی محفوظ رہتی ہے۔",
+        "24/7 چوکیدار، سی سی ٹی وی اور والدین واٹس ایپ گیٹ او ٹی پی ہر رخصت کی تصدیق کر کے فائر مسٹر اپڈیٹ کرتے ہیں۔"
       ]
     },
     {
       id: "story_voice",
       img: "assets/art/05_voice_whatsapp_ux.jpg",
-      tag: "Voice & WhatsApp Bot",
-      title: "64dp Urdu Voice-to-Sabaq & 2-Way WhatsApp Bot",
-      titleUr: "بڑے بٹن، اردو وائس سبق اور دو طرفہ واٹس ایپ بوٹ",
-      oneLiner: "Designed for senior Asatiza and low-literacy parents with giant 64dp touch buttons, spoken Urdu input, and 1-to-5 WhatsApp replies.",
-      oneLinerUr: "بزرگ اساتذہ اور سادہ لوح والدین کے لیے 64dp بڑے بٹن، اردو آواز سے اندراج اور 1 تا 5 واٹس ایپ جوابات کا آسان نظام۔",
-      jumpTab: "portals",
+      tag: "Offline-First & WhatsApp",
+      title: "Offline-First Sulibele Ustad App (64dp Urdu Voice) + Parent Bot (7760490593)",
+      titleUr: "آف لائن استاد ایپ (سولی بیلے کمزور سگنل کے لیے) اور والدین واٹس ایپ بوٹ",
+      oneLiner: "Works reliably even with rural Sulibele/Hoskote weak mobile signal: 64dp Urdu Voice-to-Sabaq, 5-minute Undo, and zero-app Parent WhatsApp Bot on 7760490593.",
+      oneLinerUr: "دیہی سولی بیلے اور ہوسکوٹے کے کمزور سگنل میں بھی مکمل آف لائن کام کرنے والی استاد ایپ، 64dp اردو وائس، 5 منٹ ان ڈو اور 7760490593 واٹس ایپ بوٹ۔",
+      jumpTab: "designs",
       jumpPortal: "parent",
       steps3: [
-        "Ustad taps a 64dp mic button and speaks in Urdu: 'Bilal Para 29 Mulk Ayat 1 to 10 Pass'.",
-        "Parent receives a warm Urdu audio summary directly inside WhatsApp with menu 1 to 5.",
-        "Replying '1' sends an instant green Sun Liya tick back to Ustad's attendance list."
+        "Offline-first queue saves Sabaq, attendance, and hostel logs in rural Giddappanahalli/Sulibele even with zero signal and syncs later.",
+        "Giant 64dp Urdu voice buttons and a 5-minute Undo banner make daily entry effortless and mistake-free for senior Asatiza.",
+        "Official Parent WhatsApp Bot (7760490593) sends Urdu voice updates and takes simple 1-to-5 replies with zero app install."
       ],
       steps3Ur: [
-        "استاد بڑا مائیک بٹن دبا کر اردو میں بولتے ہیں اور سبق خود درج ہو جاتا ہے۔",
-        "والدین کو واٹس ایپ میں اردو آڈیو خلاصہ اور 1 تا 5 آسان مینیو ملتا ہے۔",
-        "'1' لکھ کر جواب دینے پر استاد کی فہرست میں سبز سن لیا نشان لگ جاتا ہے۔"
+        "گڈپنہلی/سولی بیلے میں انٹرنیٹ نہ ہونے پر بھی آف لائن محفوظ ہوتا ہے اور سگنل آتے ہی خودکار سنک ہو جاتا ہے۔",
+        "بڑے 64dp اردو وائس بٹن اور پانچ منٹ کا ان ڈو بفر بزرگ اساتذہ کے لیے اندراج بے حد آسان بناتا ہے۔",
+        "آفیشل والدین واٹس ایپ بوٹ (7760490593) بغیر کسی ایپ کے اردو آڈیو رپورٹ اور 1 تا 5 سادہ جوابات فراہم کرتا ہے۔"
       ]
     },
     {
       id: "story_purdah",
       img: "assets/art/06_purdah_safety_library.jpg",
-      tag: "Purdah & Safeguarding",
-      title: "Niswan Purdah Shield, Safeguarding & 3-Way Clearance",
-      titleUr: "شعبہ نسواں پردہ شیلڈ، تحفظ اور تین طرفہ کلیئرنس",
-      oneLiner: "Strict column-level database masking protects female students, mother-only audio routing respects Purdah, and Sha'ban clearance verifies OBv3 QR Sanads.",
-      oneLinerUr: "ڈیٹا بیس ماسکنگ طالبات کی مکمل حفاظت کرتی ہے، آڈیو صرف والدہ تک پہنچتا ہے اور شعبان کلیئرنس کے بعد کیو آر سند جاری ہوتی ہے۔",
-      jumpTab: "portals",
-      jumpPortal: "muhtamim",
+      tag: "Tarbiyah & Phase 2 Vision",
+      title: "Physical Library, Sports Day, Islahi Majlis, Safeguarding & Phase 2 Vision",
+      titleUr: "لائبریری، کھیل کا دن، اصلاحی مجلس، کیمپس تحفظ اور فیز 2 مستقبل کا وژن",
+      oneLiner: "Holistic Tarbiyah with physical Urdu/English Library, Sports Day, Weekly Islahi Majlis, strict outdoor safeguarding, and future Phase 2 readiness (Alimiyyat, Ifta, Science/Computer Lab).",
+      oneLinerUr: "مکمل تربیت: اردو/انگریزی کتب خانہ، اسپورٹس ڈے، ہفتہ وار اصلاحی مجلس، سخت کیمپس تحفظ اور مستقبل کا فیز 2 وژن (عالمیت، افتاء، سائنس و کمپیوٹر لیب)۔",
+      jumpTab: "designs",
+      jumpPortal: "public",
       steps3: [
-        "Database RLS masks Niswan photos, voice logs, and contact numbers from all male staff.",
-        "Ustaza voice feedback routes exclusively to the verified mother's WhatsApp number.",
-        "Sha'ban 3-way clearance (Library, Hostel, Accounts) unlocks Blind Mumtahin exam and QR Sanad."
+        "Tracks Physical Urdu/English Library book lending, Sports Day participation, and Weekly Islahi Majlis at Khanqah Darul Ehsan.",
+        "Enforces strict Campus Safeguarding: 24/7 Watchman gate rules, Supervising Ustad outdoor accompaniment, and future Niswan Purdah RLS.",
+        "Architected for Phase 2 expansion: Alimiyyat, Ifta, and a dedicated Science & Computer Lab with zero software rebuild."
       ],
       steps3Ur: [
-        "ڈیٹا بیس سیکیورٹی طالبات کی تصاویر، آواز اور نمبر تمام مرد عملے سے مکمل چھپا دیتی ہے۔",
-        "استاذہ کے صوتی پیغامات صرف تصدیق شدہ والدہ کے واٹس ایپ پر جاتے ہیں۔",
-        "لائبریری، ہاسٹل اور اکاؤنٹس کلیئرنس کے بعد خفیہ امتحان اور کیو آر سند جاری ہوتی ہے۔"
+        "اردو و انگریزی کتب خانے، اسپورٹس ڈے اور خانقاہ دارالاحسان کی ہفتہ وار اصلاحی مجلس کا مکمل ریکارڈ۔",
+        "کیمپس تحفظ کے سخت اصول: 24/7 چوکیدار، باہر جاتے وقت نگران استاد کی معیت اور مستقبل کے شعبہ نسواں پردہ شیلڈ۔",
+        "فیز 2 وسعت کے لیے پہلے سے تیار: عالمیت، افتاء اور سائنس و کمپیوٹر لیب بغیر سافٹ ویئر بدلے شامل ہو سکتے ہیں۔"
       ]
     }
   ],
@@ -136,465 +137,468 @@ window.MAKTAB_WORKFLOWS = {
   workflows: [
     {
       id: "wf_hifz",
-      title: "Daily Hifz Sabaq -> 5-Min Undo -> FSRS-6 -> Parent Urdu Audio",
-      titleUr: "روزانہ حفظ سبق سے والدین کو اردو آڈیو پیغام تک",
+      title: "Offline Sulibele Sync -> 5-Min Undo -> Monthly Review & N.I.O.S. -> Parent Urdu Audio",
+      titleUr: "آف لائن سولی بیلے سنک، 5 منٹ ان ڈو، ماہانہ جائزہ و این آئی او ایس اور والدین اردو آڈیو",
       steps: [
         {
           stepNum: 1,
-          actor: "Ustad (Hifz Teacher)",
-          actorBadge: "USTAD PORTAL",
-          title: "Log Sabaq, Sabqi & Manzil via 64dp Urdu Voice or Mushaf Tap",
-          titleUr: "64dp اردو آواز یا مصحف ٹیپ سے سبق، سبقی اور منزل کا اندراج",
-          plainWhat: "Ustad taps Bilal's card, speaks the daily Sabaq in Urdu or taps mistake words directly on Surah Al-Mulk, and hits Save.",
-          plainWhatUr: "استاد بلال کا کارڈ کھول کر اردو میں سبق بولتے ہیں یا مصحف پر غلط لفظ کو چھو کر محفوظ کرتے ہیں۔",
+          actor: "Ustad (Hifz / Nazirah / Tajweed)",
+          actorBadge: "OFFLINE-FIRST APP",
+          title: "Log Sabaq Offline in Sulibele via 64dp Urdu Voice or Mushaf Tap",
+          titleUr: "سولی بیلے میں کمزور سگنل کے باوجود 64dp اردو آواز یا مصحف ٹیپ سے اندراج",
+          plainWhat: "Ustad taps Bilal's card inside Khanqah Darul Ehsan campus, speaks daily Hifz Sabaq/Sabqi/Manzil (or Nazirah/Qaida & Tajweed) in Urdu, or pins Surah Al-Mulk mistakes directly on the digital Mushaf - even when rural Sulibele/Hoskote signal drops.",
+          plainWhatUr: "استاد خانقاہ دارالاحسان کیمپس میں بلال کا کارڈ کھول کر اردو میں سبق/سبقی/منزل (یا ناظرہ/تجوید) بولتے ہیں یا مصحف پر غلطی نشان زد کرتے ہیں، چاہے سولی بیلے/ہوسکوٹے میں سگنل کمزور ہو۔",
           fieldsUsed: [
             "hifz_logs.student_id",
+            "hifz_logs.program_track",
             "hifz_logs.sabaq_surah_ayah",
-            "hifz_logs.sabqi_grade",
-            "hifz_logs.manzil_juz",
-            "hifz_logs.mushaf_mistake_pins"
+            "hifz_logs.mushaf_mistake_pins",
+            "offline_queue.sync_status"
           ],
-          systemRule: "Offline-first IndexedDB queue accepts entry even with zero Wi-Fi and syncs once signal returns.",
-          outcome: "Draft Hifz record created with timestamp and mistake coordinates pinned to the Mushaf."
+          systemRule: "Offline-first IndexedDB queue accepts entries with zero internet in Giddappanahalli/Sulibele and auto-syncs as soon as signal returns.",
+          outcome: "Draft daily Deeni log saved safely offline with pinned Mushaf coordinates."
         },
         {
           stepNum: 2,
-          actor: "System Grace Buffer",
-          actorBadge: "UNDO ENGINE",
-          title: "5-Minute Undo Window Before Permanent Lock",
-          titleUr: "مستقل لاک سے پہلے پانچ منٹ کا ان ڈو بفر",
-          plainWhat: "If Ustad accidentally tapped the wrong student or wrong Ayah number, a bright 5-minute Undo banner allows instant one-tap correction.",
-          plainWhatUr: "اگر غلطی سے کسی اور طالب علم یا غلط آیت کا اندراج ہو جائے تو پانچ منٹ کے اندر ایک کلک پر درست کیا جا سکتا ہے۔",
+          actor: "System Grace Buffer & N.I.O.S. Desk",
+          actorBadge: "UNDO + N.I.O.S.",
+          title: "5-Minute Undo Window & N.I.O.S. Class 1-10 Coordination",
+          titleUr: "پانچ منٹ کا ان ڈو بفر اور این آئی او ایس کلاس 1 تا 10 ہم آہنگی",
+          plainWhat: "A bright 5-minute Undo banner lets Ustad fix any accidental tap before locking, while linking today's attendance and study slot with Bilal's integrated N.I.O.S. Class 1-10 modern subjects.",
+          plainWhatUr: "پانچ منٹ کا واضح ان ڈو بفر استاد کو ریکارڈ لاک ہونے سے پہلے فوری تصحیح کا موقع دیتا ہے، ساتھ ہی بلال کے مربوط این آئی او ایس کلاس 1 تا 10 شیڈول سے ہم آہنگ کرتا ہے۔",
           fieldsUsed: [
             "hifz_logs.log_status",
             "hifz_logs.undo_expires_at",
-            "hifz_logs.locked_at",
-            "audit_logs.edit_reason"
+            "nios_progress.class_level",
+            "nios_progress.daily_period_done"
           ],
-          systemRule: "WhatsApp dispatch is held for 300 seconds so parents never receive an accidental or duplicate mistake alert.",
-          outcome: "After 5 minutes, log transitions from DRAFT to LOCKED and triggers downstream engines."
+          systemRule: "Parent WhatsApp dispatch waits 300 seconds so accidental entries are never sent; N.I.O.S. periods stay balanced with Hifz hours.",
+          outcome: "Verified daily Deeni and N.I.O.S. progress locks cleanly without duplicates."
         },
         {
           stepNum: 3,
-          actor: "FSRS-6 Memory Engine",
-          actorBadge: "AI SCHEDULER",
-          title: "Recalculate Retention Stability & Flag Weak Paras",
-          titleUr: "یادداشت کی مضبوطی کا حساب اور کمزور پاروں کی نشاندہی",
-          plainWhat: "FSRS-6 reads today's Lahn and Mutashabihat count to update how strongly Bilal remembers Para 29 and sets the exact next Manzil date.",
-          plainWhatUr: "FSRS-6 آج کی غلطیوں کے مطابق پارہ 29 کی پختگی کا اندازہ لگاتا ہے اور اگلی منزل کی تاریخ طے کرتا ہے۔",
+          actor: "Senior Reviewing Ustad & FSRS-6",
+          actorBadge: "MONTHLY REVIEW",
+          title: "FSRS-6 Revision Queue & Senior Ustad Monthly General Review",
+          titleUr: "FSRS-6 دہرائی شیڈول اور سینئر نگران استاد کا ماہانہ عمومی جائزہ",
+          plainWhat: "FSRS-6 flags weak Paras and Mutashabihat automatically and prepares each boy's folder for the Senior Reviewing Ustad's Monthly General Review (Mahana Umumi Jaiza) and Weekly Anjuman progress check.",
+          plainWhatUr: "FSRS-6 کمزور پاروں اور متشابہات کی خود نشاندہی کرتا ہے اور سینئر نگران استاد کے ماہانہ عمومی جائزے اور ہفتہ وار انجمن کے لیے ہر طالب علم کی رپورٹ تیار رکھتا ہے۔",
           fieldsUsed: [
-            "fsrs_cards.juz_number",
             "fsrs_cards.stability_days",
-            "fsrs_cards.difficulty_score",
-            "fsrs_cards.next_review_date",
-            "fsrs_cards.weak_ayah_flags"
+            "fsrs_cards.weak_ayah_flags",
+            "monthly_reviews.senior_ustad_id",
+            "monthly_reviews.jaiza_grade",
+            "anjuman_logs.weekly_participation"
           ],
-          systemRule: "Any Juz dropping below 85% predicted recall is automatically prioritized into tomorrow's Manzil queue.",
-          outcome: "Personalized revision schedule updated; Ustad sees amber alert badge on weak Mutashabihat."
+          systemRule: "Any student scoring below 85% recall or flagged during Monthly General Review is prioritized in next week's Manzil and Tajweed clinic.",
+          outcome: "Continuous quality control across all 14 Hifz, 13 Nazirah/Qaida, and 7 Tajweed boys."
         },
         {
           stepNum: 4,
-          actor: "Urdu Audio & WhatsApp Gateway",
-          actorBadge: "2-WAY BOT",
-          title: "Generate Urdu Voice Summary & Send to Parent WhatsApp",
-          titleUr: "اردو صوتی خلاصہ تیار کر کے والدین کو واٹس ایپ بھیجنا",
-          plainWhat: "System renders a clear 18-second Urdu voice note summarizing Bilal's Sabaq and sends it on WhatsApp with simple numeric reply options 1 to 5.",
-          plainWhatUr: "سسٹم بلال کے سبق کا اٹھارہ سیکنڈ کا صاف اردو آڈیو پیغام بنا کر 1 تا 5 مینیو کے ساتھ واٹس ایپ پر بھیجتا ہے۔",
+          actor: "WhatsApp Bot (7760490593)",
+          actorBadge: "URDU AUDIO BOT",
+          title: "Generate Urdu Voice Summary & Send From 7760490593",
+          titleUr: "7760490593 سے والدین کو اردو صوتی خلاصہ بھیجنا",
+          plainWhat: "System renders a warm 18-second Urdu voice note summarizing Bilal's Hifz Sabaq, N.I.O.S. class note, and Monthly Review status, delivering it via Madrasa Markazul Quran Was Sunnah's official WhatsApp (7760490593) with reply options 1 to 5.",
+          plainWhatUr: "سسٹم بلال کے سبق، این آئی او ایس کلاس اور ماہانہ جائزے کا صاف اردو آڈیو پیغام تیار کر کے مدرسہ مرکز القرآن والسنہ کے آفیشل واٹس ایپ (7760490593) پر 1 تا 5 مینیو کے ساتھ بھیجتا ہے۔",
           fieldsUsed: [
             "parents.whatsapp_e164",
+            "wa_outbox.sender_number",
             "wa_outbox.audio_note_url",
-            "wa_outbox.template_id",
             "wa_outbox.delivery_status"
           ],
-          systemRule: "Zero app install needed for parents; audio plays inside native WhatsApp even on 2G/3G networks.",
-          outcome: "Parent listens to Bilal's progress in warm Urdu and sees quick reply prompt."
+          systemRule: "Zero app install needed for parents; low-bandwidth Opus Urdu audio plays cleanly on basic rural mobile connections.",
+          outcome: "Parents listen to authentic daily progress in Urdu from anywhere."
         },
         {
           stepNum: 5,
-          actor: "Parent & Ustad Loop",
-          actorBadge: "CLOSED LOOP",
+          actor: "Parent & Ustad Closed Loop",
+          actorBadge: "SUN LIYA TICK",
           title: "Parent Replies '1' (Sun Liya) -> Green Tick Syncs to Ustad",
           titleUr: "والدین کا '1' (سن لیا) جواب اور استاد کے پاس سبز نشان",
-          plainWhat: "Father replies '1' on WhatsApp; Ustad's roster immediately shows a green Sun Liya tick next to Bilal, proving home follow-up happened.",
-          plainWhatUr: "والد کے '1' لکھتے ہی استاد کی فہرست میں بلال کے نام کے آگے سبز سن لیا نشان آ جاتا ہے۔",
+          plainWhat: "Father replies '1' on WhatsApp; Ustad's roster immediately shows a green Sun Liya tick next to Bilal, confirming family engagement without ever handing phones to students.",
+          plainWhatUr: "والد کے '1' لکھتے ہی استاد کی فہرست میں بلال کے نام کے آگے سبز سن لیا نشان لگ جاتا ہے، طلبہ کو موبائل دیے بغیر والدین جڑے رہتے ہیں۔",
           fieldsUsed: [
             "wa_inbox.reply_digit",
             "hifz_logs.parent_ack_at",
             "hifz_logs.parent_ack_status",
             "muhtamim_kpi.parent_engagement_pct"
           ],
-          systemRule: "Three consecutive unacknowledged alerts escalate politely to the class supervisor for a wellness call.",
-          outcome: "Parent-Ustad accountability loop closes with zero paper diaries lost."
+          systemRule: "Three consecutive unacknowledged updates alert the office to make a polite wellness call to the parent.",
+          outcome: "Closed parent-Ustad accountability loop across all 34 residential students."
         }
       ]
     },
     {
       id: "wf_zakat",
-      title: "Zakat Donation -> Sayyid Block & Tamleek -> Bank A -> Safeer SMS Lock",
-      titleUr: "زکوٰۃ عطیہ، تملیک فائر وال اور سفیر تحفظ",
+      title: "Dignified Needs Board (Thanwi & Hardoi Principle) -> Bank IFSC -> Hanafi Zakat vs Lillah -> Annual Report",
+      titleUr: "باعزت ضروریات بورڈ (اصولِ تھانوی و ہردوئی)، بینک تعاون، حنفی زکوٰۃ تملیک اور سالانہ رپورٹ",
       steps: [
         {
           stepNum: 1,
-          actor: "Donor / Safeer (Collector)",
-          actorBadge: "COLLECTION",
-          title: "Record Zakat Receipt via UPI, Counter, or Safeer App",
-          titleUr: "یو پی آئی، کاؤنٹر یا سفیر ایپ پر زکوٰۃ رسید کا اندراج",
-          plainWhat: "Donor gives Rs. 15,000 earmarked strictly as Zakat; system tags the transaction as ZAKAT before a single rupee touches any ledger.",
-          plainWhatUr: "عطیہ دہندہ پندرہ ہزار روپے زکوٰۃ کی مد میں دیتے ہیں اور سسٹم فوراً اس رقم پر زکوٰۃ کا لیبل لگا دیتا ہے۔",
+          actor: "Muhtamim & Needs Board",
+          actorBadge: "NO BEGGING RULE",
+          title: "Publish Transparent Dignified Needs List (Hazrat Thanwi & Hardoi Principle)",
+          titleUr: "حضرت تھانوی و ہردوئی کے اصول پر شفاف اور باعزت ضروریات کی فہرست",
+          plainWhat: "Honoring the principle of Hazrat Maulana Ashraf Ali Thanwi (RA) and Hazrat Maulana Abrarul Haq Hardoi (RA), Madrasa Markazul Quran Was Sunnah never begs or sends nagging appeals; it quietly displays genuine institutional needs (Projector, Printing Machine, Student Welfare) on the Dignified Needs Board.",
+          plainWhatUr: "حضرت تھانوی اور حضرت ہردوئی رحمہما اللہ کے باوقار اصول پر عمل کرتے ہوئے مدرسہ کبھی سوال یا تقاضا نہیں کرتا، بلکہ صرف حقیقی ضروریات (پروجیکٹر، پرنٹنگ مشین، طلبہ کی کفالت) شفاف بورڈ پر درج کر دیتا ہے۔",
           fieldsUsed: [
-            "donations.donation_id",
-            "donations.fund_type",
-            "donations.amount_inr",
-            "donations.donor_mobile",
-            "donations.safeer_id"
+            "needs_board.need_id",
+            "needs_board.item_title",
+            "needs_board.eligible_fund_type",
+            "needs_board.target_inr",
+            "needs_board.fulfilled_inr"
           ],
-          systemRule: "Once fund_type is saved as ZAKAT, no user (not even Admin) can reclassify it to General or Construction.",
-          outcome: "Immutable donation row created with sequential Shariah receipt number."
+          systemRule: "Capital equipment needs (Projector, Printing Machine) are locked as LILLAH_ONLY and can never display or accept Zakat allocation.",
+          outcome: "Dignified, zero-begging transparency that inspires sincere well-wishers."
         },
         {
           stepNum: 2,
-          actor: "Hanafi Tamleek Firewall",
-          actorBadge: "SHARIAH ENGINE",
-          title: "Hard-Block Sayyid/Hashimi & Enforce Tamleek Ownership",
-          titleUr: "سادات کے لیے زکوٰۃ بلاک اور تملیک کی لازمی شرط",
-          plainWhat: "When allocating aid to a student, the database checks Nasab (Sayyid/Hashimi flag), Nisab poverty status, and signed Guardian Wakalah form.",
-          plainWhatUr: "طالب علم کو امداد دیتے وقت ڈیٹا بیس خودکار طور پر سادات ہونے، مستحق ہونے اور سرپرست کے وکالت نامے کی جانچ کرتا ہے۔",
+          actor: "Voluntary Well-Wisher",
+          actorBadge: "BANK IFSC / WA",
+          title: "Voluntary Bank IFSC Transfer & WhatsApp (7760490593) Confirmation",
+          titleUr: "رضاکارانہ بینک آئی ایف ایس سی تعاون اور واٹس ایپ تصدیق",
+          plainWhat: "A well-wisher voluntarily sends funds via official Madrasa Bank IFSC and shares the reference on WhatsApp (7760490593), clearly specifying Zakat, Lillah, or a specific Needs Board item.",
+          plainWhatUr: "کوئی بھی خیر خواہ اپنی خوشی سے آفیشل بینک آئی ایف ایس سی پر تعاون بھیج کر واٹس ایپ (7760490593) پر مد (زکوٰۃ، للہ یا مخصوص ضرورت) کی اطلاع دے دیتا ہے۔",
           fieldsUsed: [
-            "students.is_sayyid_hashimi",
-            "students.zakat_eligible_verified",
-            "tamleek_forms.wakalah_signed_at",
-            "zakat_allocations.firewall_verdict"
+            "donations.donation_id",
+            "donations.fund_type",
+            "donations.bank_utr_ref",
+            "donations.amount_inr",
+            "donations.donor_whatsapp"
           ],
-          systemRule: "PostgreSQL CHECK constraint rejects any Zakat insert where is_sayyid_hashimi = true or wakalah_signed_at IS NULL.",
-          outcome: "Sayyid students are automatically routed to Sadaqah/Lillah scholarships; Zakat stays 100% Hanafi-valid."
+          systemRule: "Once fund_type is recorded as ZAKAT or LILLAH, no staff member can retroactively swap or reclassify the donor's intention.",
+          outcome: "Immutable contribution entry linked to exact Shariah fund intent."
         },
         {
           stepNum: 3,
-          actor: "Bank A Segregated Ledger",
-          actorBadge: "FUND ISOLATION",
-          title: "Isolate Cash in Dedicated Bank A Zakat Account",
-          titleUr: "رقم کو علیحدہ بینک اے زکوٰۃ کھاتے میں محفوظ رکھنا",
-          plainWhat: "Zakat funds flow exclusively into Bank A and can only pay direct Tamleek student stipends, food, books, or clothing - never bricks, bills, or salaries.",
-          plainWhatUr: "زکوٰۃ کی رقم صرف بینک اے میں جاتی ہے اور صرف مستحق طلبہ کی تملیک، خوراک اور کتب پر خرچ ہو سکتی ہے، عمارت یا تنخواہ پر نہیں۔",
+          actor: "Hanafi Zakat Tamleek Firewall",
+          actorBadge: "SHARIAH ENGINE",
+          title: "Strictly Separate Hanafi Zakat Tamleek From Lillah & General Spend",
+          titleUr: "حنفی زکوٰۃ تملیک کو للہ اور تعمیراتی/مشینی اخراجات سے مکمل الگ رکھنا",
+          plainWhat: "Zakat enters isolated Bank A strictly for verified Mustahiq non-Sayyid student Tamleek (food, clothing, books, stipends with signed Wakalah); Lillah covers Projector, Printing Machine, campus upkeep, and Sayyid student scholarships.",
+          plainWhatUr: "زکوٰۃ صرف علیحدہ بینک اے میں مستحق غیر سادات طلبہ کی تملیک (خوراک، لباس، کتب اور وکالت نامے کے ساتھ) کے لیے محفوظ رہتی ہے، جبکہ پروجیکٹر، پرنٹنگ مشین، عمارت اور سادات طلبہ کے وظائف صرف للہ سے ادا ہوتے ہیں۔",
           fieldsUsed: [
+            "students.is_sayyid_hashimi",
+            "tamleek_forms.wakalah_signed_at",
             "ledger_entries.bank_bucket",
-            "ledger_entries.expense_category",
-            "ledger_entries.debit_inr",
-            "ledger_entries.credit_inr"
+            "ledger_entries.expense_category"
           ],
-          systemRule: "Expense categories BUILDING, ELECTRICITY, and STAFF_SALARY are hard-blocked at SQL trigger level on BANK_A.",
-          outcome: "Zero co-mingling between Zakat, Sadaqah, Waqf, and General Fee balances."
+          systemRule: "PostgreSQL CHECK constraints hard-block Sayyid Zakat assignment and block BUILDING, PROJECTOR, PRINTING_MACHINE, or SALARY expenses on Bank A.",
+          outcome: "100% Hanafi-compliant Zakat Tamleek with zero co-mingling with Lillah."
         },
         {
           stepNum: 4,
-          actor: "Safeer Anti-Fraud SMS Lock",
-          actorBadge: "FRAUD SHIELD",
-          title: "Send Instant Serial SMS & GPS Stamp to Donor",
-          titleUr: "عطیہ دہندہ کو فوری سیریل ایس ایم ایس اور جی پی ایس تصدیق",
-          plainWhat: "Within 3 seconds of a Safeer issuing a receipt in the field, the donor receives an official Jamia SMS stating the exact amount and receipt serial.",
-          plainWhatUr: "سفیر کے رسید کاٹنے کے تین سیکنڈ کے اندر عطیہ دہندہ کو جامعہ کی جانب سے درست رقم اور سیریل نمبر کا ایس ایم ایس ملتا ہے۔",
+          actor: "Receipt & Tamleek Verification",
+          actorBadge: "INSTANT RECEIPT",
+          title: "Auto-Send Official Serial Receipt & Seal Tamleek Handover",
+          titleUr: "فوری آفیشل سیریل رسید اور تملیک کی تصدیق",
+          plainWhat: "Within seconds of office verification, the contributor receives a numbered official Madrasa Markazul Quran Was Sunnah receipt on WhatsApp/SMS showing exact fund type, while student Tamleek vouchers record guardian sign-off.",
+          plainWhatUr: "دفتر کی تصدیق کے چند سیکنڈ میں معاون کو مدرسہ مرکز القرآن والسنہ کی سیریل نمبر رسید واٹس ایپ پر مل جاتی ہے اور تملیک واؤچرز پر سرپرست کی تصدیق محفوظ ہوتی ہے۔",
           fieldsUsed: [
-            "safeer_receipts.receipt_serial",
-            "safeer_receipts.sms_sent_at",
-            "safeer_receipts.gps_coords",
-            "safeer_receipts.cash_deposited_at"
+            "receipts.serial_no",
+            "receipts.wa_sent_at",
+            "tamleek_vouchers.guardian_verified",
+            "tamleek_vouchers.mufti_approved_by"
           ],
-          systemRule: "Safeer cannot issue more than 10 offline receipts without syncing cash tally; voided receipts require Muhtamim OTP.",
-          outcome: "Eliminates fake duplicate receipt books and builds 100% donor trust."
+          systemRule: "Voiding or editing any issued receipt requires Muhtamim 2FA approval and leaves a permanent audit trail.",
+          outcome: "Complete trust for donors with zero manual receipt-book errors."
         },
         {
           stepNum: 5,
-          actor: "Mufti & Muhtamim Audit",
-          actorBadge: "AUDIT TRAIL",
-          title: "Seal Tamleek Handover Proof with Mufti Sign-Off",
-          titleUr: "تملیک کی رسید اور مفتی صاحب کی توثیق کا مکمل ریکارڈ",
-          plainWhat: "Guardian confirms Tamleek receipt via OTP or thumbprint voucher, producing a one-click Ramadan audit report for Mufti and donors.",
-          plainWhatUr: "سرپرست او ٹی پی یا رسید سے تملیک کی تصدیق کرتا ہے جس سے مفتی صاحب اور عطیہ دہندگان کے لیے مکمل آڈٹ رپورٹ تیار ہو جاتی ہے۔",
+          actor: "Muhtamim & Annual Audit",
+          actorBadge: "ANNUAL REPORT",
+          title: "Generate Transparent Annual Report Summary in One Click",
+          titleUr: "ایک کلک میں شفاف سالانہ مالیاتی و تعلیمی رپورٹ تیار کرنا",
+          plainWhat: "At the close of the academic year (18 Ramadan), the Muhtamim publishes the clean Annual Report summarizing Zakat Tamleek utilized, Lillah student welfare, and fulfilled Needs Board items.",
+          plainWhatUr: "18 رمضان کو تعلیمی سال کے اختتام پر مہتمم ایک کلک میں مکمل سالانہ رپورٹ تیار کرتے ہیں جس میں زکوٰۃ تملیک، للہ فلاح اور مکمل شدہ ضروریات کی صاف تفصیل ہوتی ہے۔",
           fieldsUsed: [
-            "tamleek_vouchers.voucher_id",
-            "tamleek_vouchers.guardian_otp_verified",
-            "tamleek_vouchers.mufti_approved_by",
-            "tamleek_vouchers.audit_sha256"
+            "annual_reports.hijri_year",
+            "annual_reports.zakat_tamleek_total",
+            "annual_reports.lillah_needs_total",
+            "annual_reports.audit_sha256"
           ],
-          systemRule: "Append-only cryptographic hash chain prevents retroactive editing of closed Ramadan Zakat statements.",
-          outcome: "Complete Hanafi Zakat audit ready anytime in 1 click."
+          systemRule: "Append-only cryptographic hash chain locks closed Annual Reports against retroactive edits.",
+          outcome: "Dignified, Shariah-sound stewardship visible to trustees and well-wishers."
         }
       ]
     },
     {
       id: "wf_hostel",
-      title: "Hostel Chhutti OTP -> Gate QR Scan -> Fire Muster (-1) -> Matbakh Meal Sync",
-      titleUr: "ہاسٹل رخصت او ٹی پی، گیٹ اسکین اور مطبخ سنک",
+      title: "Darul Iqamah & Matbakh (3 Meals + Fruit) -> Medical Vehicle -> 24/7 Watchman/CCTV Gate OTP",
+      titleUr: "دارالاقامہ و مطبخ (تین وقت کھانا و پھل)، طبی گاڑی اور 24/7 چوکیدار/سی سی ٹی وی گیٹ او ٹی پی",
       steps: [
         {
           stepNum: 1,
-          actor: "Parent (WhatsApp / Portal)",
-          actorBadge: "PARENT AUTH",
-          title: "Request Chhutti & Verify Guardian OTP",
-          titleUr: "رخصت کی درخواست اور سرپرست او ٹی پی کی تصدیق",
-          plainWhat: "Bilal's father replies '2' on WhatsApp to request Friday-to-Sunday leave and enters the 6-digit OTP naming Uncle Tariq as the pickup guardian.",
-          plainWhatUr: "بلال کے والد واٹس ایپ پر '2' لکھ کر جمعہ تا اتوار رخصت مانگتے ہیں اور چھ ہندسوں کے او ٹی پی سے لینے آنے والے سرپرست کی تصدیق کرتے ہیں۔",
+          actor: "Matbakh & Laundry Caretaker",
+          actorBadge: "HOSTEL CARE",
+          title: "Sync 3 Daily Meals + Evening Fresh Fruit & Laundry Caretaker Logs",
+          titleUr: "تین وقت کھانے، شام کے تازہ پھل اور کپڑوں کی دھلائی کا روزانہ ریکارڈ",
+          plainWhat: "Darul Iqamah's live residential headcount (34 boys) syncs automatically with Matbakh for 3 wholesome meals plus evening fresh fruit, while the dedicated Laundry Caretaker tracks weekly uniform and bedding washes.",
+          plainWhatUr: "دارالاقامہ کے تمام 34 اقامتی طلبہ کی موجودہ تعداد مطبخ سے جڑی رہتی ہے تاکہ تین وقت کا معیاری کھانا اور شام کا تازہ پھل تیار ہو، اور دھلائی نگران ہفتہ وار کپڑوں و بستروں کا ریکارڈ رکھتا ہے۔",
+          fieldsUsed: [
+            "matbakh_meals.meal_slot",
+            "matbakh_meals.evening_fruit_item",
+            "matbakh_meals.active_diners",
+            "laundry_logs.caretaker_id",
+            "laundry_logs.student_batch_done"
+          ],
+          systemRule: "Meal rations recalculate automatically before cooking cutoff whenever a student checks out on verified leave, preventing food waste.",
+          outcome: "Healthy residential nutrition and clean clothing managed with zero guesswork."
+        },
+        {
+          stepNum: 2,
+          actor: "Medical-Duty Ustad & Driver",
+          actorBadge: "MEDICAL CARE",
+          title: "Log Health Check & Dispatch Dedicated Madrasa Vehicle if Needed",
+          titleUr: "طبی ڈیوٹی استاد کا معائنہ اور ضرورت پر مدرسے کی گاڑی سے فوری علاج",
+          plainWhat: "If any boy has fever or injury, the assigned Medical-Duty Ustad logs symptoms, dispatches the dedicated Madrasa Vehicle to a Sulibele/Hoskote doctor, records medicines, and alerts parents on WhatsApp.",
+          plainWhatUr: "کسی طالب علم کی طبیعت خراب ہونے پر طبی ڈیوٹی استاد علامات درج کرتے ہیں، مدرسے کی مخصوص گاڑی سے سولی بیلے/ہوسکوٹے کلینک لے جاتے ہیں اور والدین کو فوری واٹس ایپ اطلاع دیتے ہیں۔",
+          fieldsUsed: [
+            "medical_logs.student_id",
+            "medical_logs.medical_ustad_id",
+            "medical_logs.vehicle_dispatched",
+            "medical_logs.clinic_prescription",
+            "medical_logs.parent_notified_at"
+          ],
+          systemRule: "Every clinic trip requires both Medical-Duty Ustad sign-out and return confirmation back inside Khanqah Darul Ehsan campus.",
+          outcome: "Parents have complete peace of mind knowing their child's health is cared for promptly."
+        },
+        {
+          stepNum: 3,
+          actor: "Parent (WhatsApp 7760490593)",
+          actorBadge: "GATE OTP AUTH",
+          title: "Request Chhutti & Confirm Pickup Guardian via 6-Digit OTP",
+          titleUr: "واٹس ایپ پر رخصت کی درخواست اور 6 ہندسوں کے او ٹی پی سے سرپرست کی تصدیق",
+          plainWhat: "Father replies '2' on Madrasa WhatsApp (7760490593) to request weekend leave and verifies the authorized pickup guardian (with pre-registered ID photo) using a 6-digit Gate OTP.",
+          plainWhatUr: "والد واٹس ایپ (7760490593) پر '2' لکھ کر رخصت کی درخواست دیتے ہیں اور چھ ہندسوں کے گیٹ او ٹی پی سے پہلے سے رجسٹرڈ سرپرست کی تصدیق کرتے ہیں۔",
           fieldsUsed: [
             "hostel_leaves.leave_id",
-            "hostel_leaves.student_id",
             "hostel_leaves.parent_otp_verified",
             "hostel_leaves.authorized_pickup_id",
             "hostel_leaves.return_due_at"
           ],
-          systemRule: "Leave request cannot proceed unless the pickup guardian is pre-registered with verified ID photo on file.",
-          outcome: "Verified leave request appears in Hostel Warden's approval queue."
-        },
-        {
-          stepNum: 2,
-          actor: "Hostel Warden",
-          actorBadge: "WARDEN CHECK",
-          title: "Approve Leave & Issue Time-Bound Chhutti QR Pass",
-          titleUr: "وارڈن کی منظوری اور محدود وقت کا رخصت کیو آر پاس",
-          plainWhat: "Warden checks that Bilal completed today's Sabaq, visually matches Uncle Tariq's ID photo, and taps Approve to issue a single-use QR exit pass.",
-          plainWhatUr: "وارڈن آج کا سبق مکمل ہونے اور سرپرست کی تصویر کی تصدیق کر کے ایک بار استعمال ہونے والا کیو آر پاس جاری کرتا ہے۔",
-          fieldsUsed: [
-            "hostel_leaves.warden_id",
-            "hostel_leaves.approved_at",
-            "hostel_leaves.qr_token_hash",
-            "hostel_leaves.qr_expires_at"
-          ],
-          systemRule: "Chhutti QR expires automatically after 4 hours if unused and cannot be reused after exit scan.",
-          outcome: "Signed Chhutti QR pass ready for main gate checkout."
-        },
-        {
-          stepNum: 3,
-          actor: "Gate Chowkidar",
-          actorBadge: "GATE SECURITY",
-          title: "Scan Student ID + Chhutti QR at Main Gate",
-          titleUr: "مین گیٹ پر طالب علم کارڈ اور رخصت کیو آر اسکین",
-          plainWhat: "Chowkidar scans the QR pass on his rugged gate tablet, sees Bilal's and Uncle Tariq's photos side by side, and taps Confirm Exit.",
-          plainWhatUr: "چوکیدار گیٹ ٹیبلیٹ پر کیو آر اسکین کر کے بلال اور سرپرست کی تصاویر ملا کر روانگی کی تصدیق کرتا ہے۔",
-          fieldsUsed: [
-            "gate_logs.gate_event_id",
-            "gate_logs.direction",
-            "gate_logs.scanned_at",
-            "gate_logs.chowkidar_id"
-          ],
-          systemRule: "Gate exit instantly fires an SMS and WhatsApp timestamp alert to the father: 'Bilal exited Gate 1 with Uncle Tariq at 2:15 PM.'",
-          outcome: "Safe, verified handoff logged with zero unrecorded departures."
+          systemRule: "No student can be handed over to an unregistered person; pickup guardian ID photo must exist on file before OTP unlocks.",
+          outcome: "Verified leave request reaches the Darul Iqamah Warden instantly."
         },
         {
           stepNum: 4,
-          actor: "Live Fire Muster Board",
-          actorBadge: "SAFETY MUSTER",
-          title: "Decrement On-Campus Fire Muster Headcount (-1)",
-          titleUr: "ہاسٹل فائر مسٹر میں موجود طلبہ کی تعداد فوراً کم ہونا",
-          plainWhat: "The emergency Hostel Fire Muster instantly updates Room 14 from 8/8 to 7/8 present and campus headcount from 420 to 419.",
-          plainWhatUr: "ہنگامی فائر مسٹر بورڈ پر کمرہ 14 اور مجموعی ہاسٹل حاضری فوراً 420 سے 419 ہو جاتی ہے۔",
+          actor: "24/7 Watchman & CCTV Gate",
+          actorBadge: "24/7 SECURITY",
+          title: "Verify Chhutti QR Pass at CCTV-Monitored Main Gate",
+          titleUr: "سی سی ٹی وی نگرانی میں 24/7 چوکیدار کے ذریعے گیٹ کیو آر کی تصدیق",
+          plainWhat: "Warden issues a single-use Chhutti QR pass; the 24/7 Watchman at Quba Colony main gate (under CCTV) scans the QR, matches student and guardian photos side-by-side, and taps Confirm Exit.",
+          plainWhatUr: "وارڈن ایک بار استعمال ہونے والا کیو آر پاس جاری کرتے ہیں؛ قباء کالونی مین گیٹ پر سی سی ٹی وی کی نگرانی میں 24/7 چوکیدار کیو آر اسکین کر کے تصاویر کی تصدیق کے بعد روانگی درج کرتا ہے۔",
           fieldsUsed: [
-            "hostel_occupancy.room_id",
-            "hostel_occupancy.is_on_campus",
-            "fire_muster_live.total_present",
-            "fire_muster_live.on_leave_count"
+            "gate_logs.gate_event_id",
+            "gate_logs.watchman_id",
+            "gate_logs.cctv_camera_ref",
+            "gate_logs.scanned_at"
           ],
-          systemRule: "Fire Muster stays cached offline on Warden and Muhtamim phones so emergency roll call works even during power/internet outage.",
-          outcome: "100% accurate live headcount for night roll call and emergency safety."
+          systemRule: "Gate scan instantly sends a timestamped WhatsApp message to the father confirming exact exit time and guardian name.",
+          outcome: "Zero unrecorded departures from Darul Iqamah campus."
         },
         {
           stepNum: 5,
-          actor: "Matbakh (Kitchen) Engine",
-          actorBadge: "MATBAKH SYNC",
-          title: "Recalculate Dinner & Next-Day Ration Quantities",
-          titleUr: "مطبخ کے کھانے اور راشن کی درست مقدار کا خودکار حساب",
-          plainWhat: "Matbakh screen drops tonight's dinner plates by 1 and recalculates exact kg of rice, dal, and flour before the 4:00 PM cooking cutoff.",
-          plainWhatUr: "مطبخ اسکرین پر رات کے کھانے کی تعداد ایک کم ہو جاتی ہے اور چار بجے پکائی سے پہلے چاول، دال اور آٹے کا درست وزن اپڈیٹ ہو جاتا ہے۔",
+          actor: "Fire Muster & Annual Excursion",
+          actorBadge: "LIVE HEADCOUNT",
+          title: "Update Offline Fire Muster (-1), Matbakh & Annual Excursion Roster",
+          titleUr: "آف لائن فائر مسٹر، مطبخ تعداد اور سالانہ تعلیمی سفر کی حاضری اپڈیٹ",
+          plainWhat: "Exit immediately updates the offline-cached Fire Muster headcount (34 to 33 present) and adjusts dinner + evening fruit counts; the same roster tool tracks every boy safely during the Annual Educational Excursion.",
+          plainWhatUr: "روانگی درج ہوتے ہی آف لائن فائر مسٹر تعداد (34 سے 33) اور رات کے کھانے و پھل کا حساب اپڈیٹ ہو جاتا ہے، اور یہی نظام سالانہ تعلیمی سفر میں ہر طالب علم کی حفاظت یقینی بناتا ہے۔",
           fieldsUsed: [
-            "matbakh_meals.meal_date",
-            "matbakh_meals.meal_slot",
-            "matbakh_meals.active_diners",
-            "matbakh_meals.ration_calc_json"
+            "fire_muster_live.total_present",
+            "fire_muster_live.on_leave_count",
+            "excursion_rosters.trip_id",
+            "excursion_rosters.supervising_ustad_id"
           ],
-          systemRule: "Leave scans before meal cutoff auto-adjust rations; students returning early scan back in to re-add their meal slot.",
-          outcome: "Saves thousands of rupees monthly and respects the Sunnah of zero food waste."
+          systemRule: "Offline-cached Fire Muster stays accessible on Warden and Muhtamim devices during power or internet outages.",
+          outcome: "100% live residential safety day and night, on campus and on annual excursions."
         }
       ]
     },
     {
       id: "wf_purdah",
-      title: "Niswan Purdah Firewall -> DB Column Mask -> Mother-Only Audio Routing",
-      titleUr: "شعبہ نسواں پردہ فائر وال اور والدہ تک آڈیو",
+      title: "Campus Safeguarding -> Watchman & Ustad Outdoor Rules -> Anjuman/Islahi -> Future Niswan Purdah",
+      titleUr: "کیمپس تحفظ، چوکیدار و نگران استاد اصول، ہفتہ وار انجمن/اصلاحی مجلس اور مستقبل کا شعبہ نسواں",
       steps: [
         {
           stepNum: 1,
-          actor: "Niswan Admission Desk",
-          actorBadge: "NISWAN WING",
-          title: "Tag Student Inside Isolated Shoba-e-Niswan Partition",
-          titleUr: "طالبہ کو علیحدہ شعبہ نسواں پارٹیشن میں محفوظ کرنا",
-          plainWhat: "When Ayesha enrolls in Shoba-e-Niswan, her record is tagged with PURDAH_STRICT and assigned exclusively to a female Ustaza and female hostel supervisor.",
-          plainWhatUr: "عائشہ کے شعبہ نسواں میں داخلے پر اس کا ریکارڈ سخت پردہ شیلڈ میں رکھا جاتا ہے اور صرف استاذہ اور خاتون نگران سے جوڑا جاتا ہے۔",
+          actor: "Campus Safeguarding Desk",
+          actorBadge: "SAFE SANCTUARY",
+          title: "Enforce Zero Student Phones & 24/7 Watchman/CCTV Perimeter",
+          titleUr: "زیرو اسٹوڈنٹ موبائل پالیسی اور 24/7 چوکیدار و سی سی ٹی وی تحفظ",
+          plainWhat: "Madrasa Markazul Quran Was Sunnah maintains a peaceful, phone-free offline residential campus inside Khanqah Darul Ehsan, Quba Colony, protected by 24/7 Watchman visitor logs and perimeter CCTV.",
+          plainWhatUr: "مدرسہ مرکز القرآن والسنہ خانقاہ دارالاحسان، قباء کالونی میں طلبہ کے لیے مکمل موبائل فری پرسکون ماحول رکھتا ہے، جہاں 24/7 چوکیدار اور سی سی ٹی وی کی مسلسل نگرانی رہتی ہے۔",
           fieldsUsed: [
-            "students.campus_wing",
-            "students.purdah_shield_level",
-            "students.assigned_ustaza_id",
-            "students.hostel_wing_gender"
+            "campus_visitors.visitor_name",
+            "campus_visitors.id_verified_by",
+            "campus_visitors.entry_exit_at",
+            "safeguarding_policies.zero_phone_ack"
           ],
-          systemRule: "System blocks assigning any male teacher, male warden, or male exam invigilator to a NISWAN record.",
-          outcome: "Structural separation enforced from day one of admission."
+          systemRule: "Every non-staff visitor is logged at the gate with purpose and host approval before entering residential blocks.",
+          outcome: "Protected spiritual environment free from digital distractions and unverified entry."
         },
         {
           stepNum: 2,
-          actor: "Database RLS & Column Mask",
-          actorBadge: "DB FIREWALL",
-          title: "Mask Photos, Voice Notes & Numbers From Male Accounts",
-          titleUr: "تصاویر، آواز اور ذاتی نمبر مرد عملے سے ڈیٹا بیس میں چھپانا",
-          plainWhat: "If a male Accountant or IT Admin opens a fee report, Ayesha's photo, voice logs, and personal details render as masked placeholders while only her Roll ID and fee balance appear.",
-          plainWhatUr: "اگر کوئی مرد اکاؤنٹنٹ فیس رپورٹ کھولے تو طالبہ کی تصویر، آواز اور ذاتی تفصیلات چھپی رہتی ہیں اور صرف رول نمبر اور فیس نظر آتی ہے۔",
+          actor: "Watchman & Supervising Ustad",
+          actorBadge: "OUTDOOR RULE",
+          title: "Enforce Mandatory Supervising Ustad for Every Outdoor Activity",
+          titleUr: "کیمپس سے باہر ہر سرگرمی کے لیے نگران استاد کی لازمی معیت",
+          plainWhat: "No student leaves campus alone; whether heading for Sports Day ground, Medical Vehicle clinic visit, or the Annual Excursion, an assigned Supervising Ustad signs out the group with the Watchman and checks everyone back in.",
+          plainWhatUr: "کوئی طالب علم اکیلا کیمپس سے باہر نہیں جا سکتا؛ اسپورٹس ڈے، طبی گاڑی کے سفر یا سالانہ تعلیمی تفریح کے لیے مقررہ نگران استاد چوکیدار کے پاس روانگی اور واپسی کی مکمل حاضری درج کرواتے ہیں۔",
           fieldsUsed: [
-            "users.staff_gender",
-            "rls_policies.niswan_mask_rule",
-            "students.photo_blob_masked",
-            "hifz_audio.voice_url_masked"
+            "outdoor_passes.pass_id",
+            "outdoor_passes.supervising_ustad_id",
+            "outdoor_passes.student_count",
+            "outdoor_passes.watchman_verified_return"
           ],
-          systemRule: "PostgreSQL Row-Level Security + dynamic column masking strips sensitive fields before JSON ever leaves the server.",
-          outcome: "Zero accidental exposure of female student media, even in admin tables or exports."
+          systemRule: "Gate tablet blocks group exit if no Supervising Ustad is assigned or if headcount differs from approved roster.",
+          outcome: "Full accountability for every outdoor movement around Sulibele and beyond."
         },
         {
           stepNum: 3,
-          actor: "Ustaza (Female Teacher)",
-          actorBadge: "USTAZA PORTAL",
-          title: "Record Daily Sabaq & Private Tajweed Voice Note",
-          titleUr: "روزانہ سبق اور تجوید کا صوتی پیغام محفوظ کرنا",
-          plainWhat: "Ustaza records a 20-second Tajweed tip in Urdu for Ayesha inside the encrypted Niswan audio vault.",
-          plainWhatUr: "استاذہ عائشہ کے لیے تجوید کی رہنمائی کا بیس سیکنڈ کا اردو آڈیو پیغام خفیہ نسواں والٹ میں ریکارڈ کرتی ہیں۔",
+          actor: "Tarbiyah & Library Coordinators",
+          actorBadge: "ISLAHI TARBIYAH",
+          title: "Track Weekly Anjuman, Islahi Majlis, Library & Sports Day",
+          titleUr: "ہفتہ وار انجمن، اصلاحی مجلس، کتب خانہ اور اسپورٹس ڈے کا ریکارڈ",
+          plainWhat: "Staff log each boy's Weekly Anjuman speeches, Physical Urdu/English Library book borrowing, Annual Sports Day teamwork, and attendance in the Weekly Islahi Majlis at Khanqah Darul Ehsan.",
+          plainWhatUr: "اساتذہ ہر طالب علم کی ہفتہ وار انجمن تقریر، اردو/انگریزی کتب خانے سے مطالعہ، اسپورٹس ڈے اور خانقاہ دارالاحسان کی ہفتہ وار اصلاحی مجلس میں شرکت درج کرتے ہیں۔",
           fieldsUsed: [
-            "niswan_hifz_logs.log_id",
-            "niswan_hifz_logs.ustaza_audio_key",
-            "niswan_hifz_logs.encryption_scope",
-            "niswan_hifz_logs.male_viewable"
+            "tarbiyah_logs.weekly_anjuman_topic",
+            "tarbiyah_logs.islahi_majlis_present",
+            "library_loans.book_lang",
+            "sports_day.activity_badge"
           ],
-          systemRule: "Niswan voice files use signed 24-hour single-recipient URLs and have male_viewable permanently hardcoded to FALSE.",
-          outcome: "Ustaza feedback stays private, dignified, and strictly inside Shariah Purdah bounds."
+          systemRule: "Library loans link into end-of-year clearance so physical Urdu and English books stay preserved for every batch.",
+          outcome: "Balanced spiritual, intellectual, and physical upbringing (Tarbiyah)."
         },
         {
           stepNum: 4,
-          actor: "Mother-Only Audio Router",
-          actorBadge: "PURDAH ROUTER",
-          title: "Route Ustaza Voice Note Exclusively to Mother's WhatsApp",
-          titleUr: "استاذہ کا صوتی پیغام صرف والدہ کے واٹس ایپ پر بھیجنا",
-          plainWhat: "Ustaza's human voice note is sent strictly to Ayesha's verified mother's WhatsApp; if the father is primary contact, he receives a clean text-only summary instead.",
-          plainWhatUr: "استاذہ کی آواز صرف والدہ کے تصدیق شدہ واٹس ایپ پر بھیجی جاتی ہے، جبکہ والد کو صرف تحریری خلاصہ موصول ہوتا ہے۔",
+          actor: "Future Niswan Purdah Shield",
+          actorBadge: "PHASE 2 PURDAH",
+          title: "Database Column Masking Ready for Future Shoba-e-Niswan",
+          titleUr: "مستقبل کے شعبہ نسواں کے لیے ڈیٹا بیس پردہ شیلڈ پہلے سے تیار",
+          plainWhat: "As Madrasa Markazul Quran Was Sunnah expands in Phase 2, built-in PostgreSQL Row-Level Security and dynamic column masking automatically hide female student photos, voice notes, and numbers from all male staff accounts.",
+          plainWhatUr: "فیز 2 میں شعبہ نسواں کے آغاز کے لیے ڈیٹا بیس میں پہلے سے سخت پردہ شیلڈ موجود ہے جو طالبات کی تصاویر، آواز اور ذاتی نمبر تمام مرد عملے سے خودکار چھپا دے گی۔",
           fieldsUsed: [
-            "parents.mother_whatsapp_e164",
-            "parents.father_whatsapp_e164",
-            "wa_router.voice_allowed_gender",
-            "wa_router.fallback_mode"
+            "students.campus_wing",
+            "students.purdah_shield_level",
+            "rls_policies.niswan_mask_rule",
+            "users.staff_gender"
           ],
-          systemRule: "If mother_whatsapp_e164 is absent, router auto-converts the update to text-only and never forwards Ustaza voice to a male number.",
-          outcome: "100% Purdah-compliant parent communication without losing teaching quality."
+          systemRule: "Sensitive Niswan columns are masked at database query level before JSON ever leaves the server.",
+          outcome: "Zero-leak Purdah architecture ready from day one of future expansion."
         },
         {
           stepNum: 5,
-          actor: "Safeguarding & Audit Shield",
+          actor: "Mother-Only Router & Audit",
           actorBadge: "ZERO-LEAK AUDIT",
-          title: "Log Every Access & Alert Muhtamim on Unauthorized Attempt",
-          titleUr: "ہر رسائی کا ریکارڈ اور غیر مجاز کوشش پر فوری الرٹ",
-          plainWhat: "Every query touching Niswan records is logged; any attempt to bypass masking or export Niswan media triggers an immediate red safeguarding alert to the Muhtamim and Head Ustaza.",
-          plainWhatUr: "شعبہ نسواں کے ڈیٹا تک ہر رسائی ریکارڈ ہوتی ہے اور کسی بھی غیر مجاز کوشش پر مہتمم اور صدر استاذہ کو فوری الرٹ چلا جاتا ہے۔",
+          title: "Mother-Only Voice Routing & Immutable Safeguarding Audit Log",
+          titleUr: "صرف والدہ تک آڈیو ترسیل اور تحفظ کا مستقل آڈٹ ریکارڈ",
+          plainWhat: "In future Niswan classes, Ustaza voice notes route exclusively to the verified mother's WhatsApp (text-only for fathers), while every safeguarding check and restricted-data query logs permanently for the Muhtamim.",
+          plainWhatUr: "مستقبل کے شعبہ نسواں میں استاذہ کے صوتی پیغامات صرف تصدیق شدہ والدہ کے واٹس ایپ پر جائیں گے (والد کو صرف تحریری خلاصہ)، اور ہر حفاظتی رسائی مہتمم کے آڈٹ لاگ میں محفوظ ہوگی۔",
           fieldsUsed: [
-            "safeguarding_audit.event_id",
+            "wa_router.voice_allowed_gender",
+            "wa_router.fallback_mode",
             "safeguarding_audit.actor_user_id",
-            "safeguarding_audit.blocked_columns",
             "safeguarding_audit.alert_escalated"
           ],
-          systemRule: "Zero bulk media export allowed from Niswan partition; Head Ustaza holds sole co-approval key.",
-          outcome: "Complete institutional peace of mind for families enrolling daughters."
+          systemRule: "Any unauthorized attempt to access restricted records or export student media triggers an immediate red alert to the Muhtamim.",
+          outcome: "Complete institutional safeguarding today and full Purdah readiness for tomorrow."
         }
       ]
     },
     {
       id: "wf_sanad",
-      title: "Sha'ban 3-Way Clearance -> Blind Mumtahin -> QR Verified Sanad (OBv3)",
-      titleUr: "شعبان کلیئرنس، خفیہ ممتحن اور کیو آر سند",
+      title: "10 Shawwal - 18 Ramadan Year -> Monthly Reviews -> Shashmahi & Salana Exams -> N.I.O.S. 10th + Sanad",
+      titleUr: "10 شوال تا 18 رمضان تعلیمی سال، ماہانہ جائزے، ششماہی و سالانہ امتحانات اور این آئی او ایس و سند",
       steps: [
         {
           stepNum: 1,
-          actor: "Library, Hostel & Accounts",
-          actorBadge: "3-WAY CLEARANCE",
-          title: "Verify Sha'ban 3-Way Clearance Before Annual Exam",
-          titleUr: "سالانہ امتحان سے پہلے لائبریری، ہاسٹل اور فیس کلیئرنس",
-          plainWhat: "Before Sha'ban annual exams, the system checks three green boxes: all Kutub Khana books returned, hostel bed/locker inspected, and fee/canteen dues settled or Zakat-waived.",
-          plainWhatUr: "شعبان کے سالانہ امتحان سے پہلے سسٹم تینوں شعبوں کی تصدیق کرتا ہے: کتب خانے کی کتب واپسی، ہاسٹل سامان اور فیس یا کینٹین حساب۔",
+          actor: "Academic Registrar",
+          actorBadge: "10 SHAWWAL - 18 RAMADAN",
+          title: "Open Classical Hijri Academic Year (10 Shawwal to 18 Ramadan)",
+          titleUr: "10 شوال تا 18 رمضان کے اسلامی تعلیمی سال کا آغاز اور اندراج",
+          plainWhat: "Each academic year opens on 10 Shawwal and runs until 18 Ramadan, placing all 34 residential boys into their exact Deeni track (14 Hifz, 13 Nazirah/Qaida, 7 Tajweed) and corresponding N.I.O.S. Class 1-10 level.",
+          plainWhatUr: "تعلیمی سال ہر سال 10 شوال سے شروع ہو کر 18 رمضان تک چلتا ہے، جس میں تمام 34 طلبہ (14 حفظ، 13 ناظرہ/قاعدہ، 7 تجوید) اپنے دینی شعبے اور این آئی او ایس کلاس 1 تا 10 میں رجسٹر ہوتے ہیں۔",
           fieldsUsed: [
-            "shaban_clearance.student_id",
-            "shaban_clearance.library_cleared",
-            "shaban_clearance.hostel_cleared",
-            "shaban_clearance.accounts_cleared"
+            "academic_terms.start_hijri",
+            "academic_terms.end_hijri",
+            "enrollments.deeni_track",
+            "enrollments.nios_class_level"
           ],
-          systemRule: "Exam hall ticket generates automatically the instant all 3 department clearances turn green.",
-          outcome: "Zero lost library Kitabs and stress-free Sha'ban exam prep."
+          systemRule: "Hijri calendar milestones (10 Shawwal opening, Shashmahi window, Salana exams, 18 Ramadan closing) auto-schedule all review checklists.",
+          outcome: "Structured annual roadmap uniting classical madrasa rhythm with N.I.O.S. schooling."
         },
         {
           stepNum: 2,
-          actor: "Blind Exam Allocator",
-          actorBadge: "BLIND MUMTAHIN",
-          title: "Assign Anonymous Roll Token to External Mumtahin",
-          titleUr: "خارجی ممتحن کو خفیہ رول ٹوکن کی تفویض",
-          plainWhat: "External examiner (Mumtahin) sees only anonymous token 'HIFZ-29-047' and random Juz prompts, hiding student name, family, and Ustad name to guarantee pure fairness.",
-          plainWhatUr: "خارجی ممتحن کو طالب علم کا نام یا استاد کا نام دکھائے بغیر صرف خفیہ کوڈ 'HIFZ-29-047' اور قرعہ اندازی کے پارے دکھائے جاتے ہیں۔",
+          actor: "Senior Reviewing Ustad",
+          actorBadge: "MONTHLY REVIEW",
+          title: "Conduct Monthly General Reviews (Mahana Umumi Jaiza)",
+          titleUr: "سینئر نگران استاد کے زیرِ نگرانی ماہانہ عمومی جائزے",
+          plainWhat: "Every month between Shawwal and Sha'ban, a Senior Reviewing Ustad independently hears each student's Sabaq, Manzil, and Tajweed Makharij so weak areas are strengthened long before formal exams.",
+          plainWhatUr: "شوال سے شعبان تک ہر ماہ ایک سینئر نگران استاد ہر طالب علم کا سبق، منزل اور تجوید مخارج کا عمومی جائزہ لیتے ہیں تاکہ کمزوری امتحان سے پہلے ہی دور ہو جائے۔",
           fieldsUsed: [
-            "exam_sessions.session_id",
-            "exam_sessions.blind_roll_token",
-            "exam_sessions.mumtahin_id",
-            "exam_sessions.drawn_juz_list"
+            "monthly_reviews.review_month_hijri",
+            "monthly_reviews.senior_ustad_id",
+            "monthly_reviews.tajweed_score",
+            "monthly_reviews.manzil_score"
           ],
-          systemRule: "Identity mapping stays encrypted until all Mumtahin scores are finalized and locked.",
-          outcome: "100% bias-free oral examination worthy of classical Deoband/Nadwa standards."
+          systemRule: "Monthly Review summaries sync directly into the student's parent WhatsApp report and annual cumulative record.",
+          outcome: "Consistent year-round mastery with zero last-minute exam surprises."
         },
         {
           stepNum: 3,
-          actor: "Mumtahin Scoring Pad",
-          actorBadge: "ORAL RUBRIC",
-          title: "Score Hifz Accuracy, Tajweed Makharij & Mutashabihat",
-          titleUr: "حفظ کی پختگی، تجوید مخارج اور متشابہات کی نمبرنگ",
-          plainWhat: "Mumtahin taps weighted rubric sliders for Hifz recall (60%), Tajweed and Makharij (25%), and Mutashabihat precision (15%), then locks the result.",
-          plainWhatUr: "ممتحن حفظ کی پختگی (60%)، تجوید و مخارج (25%) اور متشابہات (15%) کے نمبر درج کر کے نتیجہ لاک کرتے ہیں۔",
+          actor: "Exam Board & Mumtahin",
+          actorBadge: "SHASHMAHI & SALANA",
+          title: "Run Half-Yearly (Shashmahi) & Annual (Salana) Examinations",
+          titleUr: "ششماہی (نصف سالانہ) اور سالانہ امتحانات کا شفاف انعقاد",
+          plainWhat: "After verifying Physical Library, Darul Iqamah Hostel, and Accounts clearance, examiners conduct Half-Yearly (ششماہی) and Annual (سالانہ) exams using anonymous Blind Mumtahin tokens scored on Hifz recall, Tajweed Makharij, and Mutashabihat.",
+          plainWhatUr: "کتب خانہ، دارالاقامہ اور دفتر کلیئرنس کے بعد ششماہی اور سالانہ امتحانات میں خفیہ رول ٹوکن کے ذریعے حفظ کی پختگی، تجوید و مخارج اور متشابہات کی منصفانہ نمبرنگ کی جاتی ہے۔",
           fieldsUsed: [
+            "exam_sessions.exam_type",
+            "exam_sessions.blind_roll_token",
             "exam_scores.hifz_pct",
             "exam_scores.tajweed_pct",
-            "exam_scores.mutashabihat_pct",
             "exam_scores.grade_tier"
           ],
-          systemRule: "Scores >= 90% earn Mumtaz (Distinction); any student below 70% gets an automatic FSRS-6 30-day revision plan.",
-          outcome: "Objective, transparent marks unsealed into the student's permanent transcript."
+          systemRule: "Scores >= 90% earn Mumtaz (Distinction); examiner identities and student names stay unlinked until all marks lock.",
+          outcome: "Fair, respected Shashmahi and Salana examination results."
         },
         {
           stepNum: 4,
-          actor: "Muhtamim & Nazim-e-Talimat",
-          actorBadge: "DUAL SIGN-OFF",
-          title: "Dual Digital Approval Locks Dastarbandi Sanad",
-          titleUr: "مہتمم اور ناظمِ تعلیمات کی دوہری منظوری سے سند لاک",
-          plainWhat: "Both the Muhtamim and Nazim-e-Talimat review the final merit list and sign with 2FA PIN, authorizing official Sanad issuance for Dastarbandi.",
-          plainWhatUr: "مہتمم اور ناظمِ تعلیمات حتمی فہرست دیکھ کر دوہری ڈیجیٹل تصدیق کرتے ہیں جس سے دستار بندی کی سند کی منظوری ملتی ہے۔",
+          actor: "N.I.O.S. Desk & Muhtamim",
+          actorBadge: "N.I.O.S. + DUAL SIGN",
+          title: "Pair N.I.O.S. Class 10 Board Readiness With Dual Digital Approval",
+          titleUr: "این آئی او ایس دسویں بورڈ کی تیاری اور مہتمم و ناظمِ تعلیمات کی دوہری منظوری",
+          plainWhat: "Deeni Shashmahi and Salana transcripts are combined with each student's N.I.O.S. Class 1-10 progress (preparing boys for recognized Class 10 board certification), then sealed via dual 2FA approval by the Muhtamim and Nazim-e-Talimat.",
+          plainWhatUr: "دینی ششماہی اور سالانہ نتائج کے ساتھ طالب علم کا این آئی او ایس کلاس 1 تا 10 (اور دسویں بورڈ) ریکارڈ یکجا کر کے مہتمم اور ناظمِ تعلیمات دوہری ڈیجیٹل منظوری دیتے ہیں۔",
           fieldsUsed: [
-            "sanads.sanad_serial_no",
+            "nios_records.nios_enrollment_no",
+            "nios_records.class10_status",
             "sanads.muhtamim_sign_hash",
-            "sanads.nazim_sign_hash",
-            "sanads.hijri_issue_date"
+            "sanads.nazim_sign_hash"
           ],
-          systemRule: "Neither role can unilaterally issue a Sanad; both cryptographic approvals are mandatory.",
-          outcome: "Tamper-proof graduation record permanently bound to Jamia Al-Ehsan's registry."
+          systemRule: "Neither role can issue an official certificate unilaterally; both cryptographic sign-offs are mandatory.",
+          outcome: "Graduates earn both strong Deeni qualifications and recognized modern schooling."
         },
         {
           stepNum: 5,
-          actor: "OBv3 QR Verifier",
-          actorBadge: "QR SANAD (OBv3)",
-          title: "Issue Open Badges v3 Cryptographic QR Sanad",
-          titleUr: "عالمی معیار کی اوپن بیج کیو آر تصدیق شدہ سند کا اجراء",
-          plainWhat: "Printed Sanad and PDF carry a signed Open Badges v3 QR code; any university or masjid worldwide can scan it to verify Bilal's Hifz Sanad in 1 second.",
-          plainWhatUr: "پرنٹ سند اور پی ڈی ایف پر کیو آر کوڈ موجود ہوتا ہے جسے دنیا بھر کی کوئی بھی یونیورسٹی یا مسجد ایک سیکنڈ میں تصدیق کر سکتی ہے۔",
+          actor: "QR Sanad & Phase 2 Pathway",
+          actorBadge: "SANAD & PHASE 2",
+          title: "Issue Verifiable Hifz/Tajweed Sanad (سند) & Alimiyyat Pathway",
+          titleUr: "کیو آر تصدیق شدہ حفظ/تجوید سند اور مستقبل کے عالمیت/افتاء کی راہ",
+          plainWhat: "Graduating students receive an official Madrasa Markazul Quran Was Sunnah Hifz or Tajweed Certificate (سند) carrying a globally verifiable Open Badges v3 QR code, with full transcripts ready for Phase 2 Alimiyyat, Ifta, and Science/Computer Lab.",
+          plainWhatUr: "فارغ التحصیل طلبہ کو مدرسہ مرکز القرآن والسنہ کی جانب سے کیو آر تصدیق شدہ حفظ یا تجوید کی سند ملتی ہے، اور ان کا مکمل ریکارڈ فیز 2 عالمیت، افتاء اور سائنس/کمپیوٹر لیب کے لیے محفوظ رہتا ہے۔",
           fieldsUsed: [
+            "sanads.sanad_serial_no",
             "sanads.obv3_credential_id",
-            "sanads.ed25519_signature",
             "sanads.public_verify_url",
-            "sanads.revocation_status"
+            "alumni_pathway.phase2_track"
           ],
-          systemRule: "Public verification endpoint confirms authenticity without exposing private family phone numbers or Niswan photos.",
-          outcome: "Fake certificates become impossible and graduates carry globally verifiable credentials."
+          systemRule: "Public QR verification confirms authenticity in 1 second without exposing private family phone numbers.",
+          outcome: "Tamper-proof Hifz/Tajweed Sanads and N.I.O.S. Class 10 readiness that honor lifelong Ilm."
         }
       ]
     }
@@ -602,39 +606,39 @@ window.MAKTAB_WORKFLOWS = {
 
   whatsappBotReplies: {
     "1": {
-      label: "1 - Sun Liya (Acknowledge)",
+      label: "1 - Sun Liya (Acknowledge Hifz + N.I.O.S.)",
       userMsg: "1",
-      botReply: "JazakAllah Khair! Acknowledgment recorded for Bilal Ahmad (Para 29, Surah Al-Mulk 67:1-10 - Mumtaz). Ustad Qari Abdul Rahman now sees your green Sun Liya tick.",
-      botReplyUr: "جزاک اللہ خیر! بلال احمد (پارہ 29، سورۃ الملک آیات 1 تا 10 - ممتاز) کی رپورٹ سننے کی تصدیق ہو گئی ہے۔ استاد قاری عبدالرحمٰن کے پاس سبز نشان لگ گیا ہے۔",
-      systemEffect: "Ustad sees green 'Sun Liya' tick next to Bilal's name; closes parent engagement loop and updates Muhtamim weekly engagement KPI."
+      botReply: "JazakAllah Khair from Madrasa Markazul Quran Was Sunnah (Sulibele, Bengaluru)! Acknowledgment recorded for Bilal Ahmad: Hifz Para 29 (Surah Al-Mulk 67:1-10 - Mumtaz) & N.I.O.S. Class 7 Maths/English complete. Ustad now sees your green Sun Liya tick.",
+      botReplyUr: "مدرسہ مرکز القرآن والسنہ (سولی بیلے، بنگلورو) کی جانب سے جزاک اللہ خیر! بلال احمد (حفظ پارہ 29، سورۃ الملک آیات 1 تا 10 - ممتاز اور این آئی او ایس کلاس 7 مکمل) کی رپورٹ سننے کی تصدیق ہو گئی۔ استاد کے پاس سبز نشان لگ گیا ہے۔",
+      systemEffect: "Ustad sees green 'Sun Liya' tick next to Bilal's name; closes daily Hifz/Nazirah + N.I.O.S. accountability loop with zero student phones."
     },
     "2": {
-      label: "2 - Approve Chhutti OTP",
+      label: "2 - Hostel Gate OTP (Darul Iqamah)",
       userMsg: "2",
-      botReply: "Chhutti OTP Sent: Your 6-digit verification code for Bilal's Friday-Sunday leave (Pickup: Uncle Tariq) is 482916. Share this with Hostel Warden only if you approve.",
-      botReplyUr: "رخصت او ٹی پی: بلال کی جمعہ تا اتوار رخصت (سرپرست: چچا طارق) کا کوڈ 482916 ہے۔ صرف منظوری کی صورت میں ہاسٹل وارڈن کو بتائیں۔",
-      systemEffect: "Unlocks Warden Chhutti QR pass; once Chowkidar scans at Gate 1, Hostel Fire Muster drops (-1) and Matbakh dinner count syncs automatically."
+      botReply: "Darul Iqamah Hostel Gate OTP (Markazul Quran Was Sunnah, Quba Colony): Your 6-digit code for Bilal's weekend leave (Pickup: Uncle Tariq) is 482916. Share with Warden only if you approve; 24/7 Watchman will scan QR under CCTV at the main gate.",
+      botReplyUr: "دارالاقامہ ہاسٹل گیٹ او ٹی پی (مرکز القرآن والسنہ، قباء کالونی): بلال کی رخصت (سرپرست: چچا طارق) کا کوڈ 482916 ہے۔ صرف منظوری کی صورت میں وارڈن کو بتائیں؛ 24/7 چوکیدار سی سی ٹی وی میں کیو آر اسکین کریں گے۔",
+      systemEffect: "Unlocks Warden Chhutti QR pass; once 24/7 Watchman scans at main gate, offline Fire Muster drops (-1) and Matbakh 3-meals + evening fruit count syncs."
     },
     "3": {
-      label: "3 - Play Urdu Audio Summary",
+      label: "3 - Urdu Audio & Monthly Review Report",
       userMsg: "3",
-      botReply: "[Voice Note 0:18 - Urdu] Assalamu Alaikum! Aaj Bilal ne Surah Al-Mulk ki aayaat 1 se 10 sunayin. Sabaq: Pass (1 minor Harkat note on 'Al-Mawta'). Sabqi: Strong. Manzil: Para 28 complete.",
-      botReplyUr: "[آڈیو پیغام 0:18 - اردو] السلام علیکم! آج بلال نے سورۃ الملک کی آیات 1 تا 10 سنائیں۔ سبق: پاس ('الْمَوْتَ' پر معمولی حرکت کی نشاندہی)۔ سبقی: بہترین۔ منزل: پارہ 28 مکمل۔",
-      systemEffect: "Re-sends low-bandwidth 18KB Opus Urdu voice note via WhatsApp; accessible for parents who prefer listening over reading."
+      botReply: "[Voice Note 0:20 - Urdu from 7760490593] Assalamu Alaikum from Markazul Quran Was Sunnah! Aaj Bilal ne Surah Al-Mulk (67:1-10) Pass sunaya. Senior Ustad Monthly General Review (Mahana Jaiza): 94% Mumtaz. N.I.O.S. Class 7 & Weekly Anjuman: Active.",
+      botReplyUr: "[آڈیو پیغام 0:20 - اردو] مرکز القرآن والسنہ (7760490593) سے السلام علیکم! آج بلال نے سورۃ الملک آیات 1 تا 10 پاس سنائیں۔ سینئر استاد کا ماہانہ عمومی جائزہ: 94% ممتاز۔ این آئی او ایس کلاس 7 اور ہفتہ وار انجمن: بہترین۔",
+      systemEffect: "Re-sends low-bandwidth Opus Urdu voice note covering daily Hifz/Nazirah, Senior Reviewing Ustad Monthly General Review, and N.I.O.S. progress."
     },
     "4": {
-      label: "4 - Pay Fee / Canteen UPI",
+      label: "4 - Dignified Needs Board / Bank IFSC",
       userMsg: "4",
-      botReply: "Bilal Ahmad (Roll #H-104) Dues: Monthly Hostel Fee Rs. 2,500 + Canteen Top-Up Rs. 500 = Rs. 3,000. Tap verified Jamia General Account UPI link (strictly separate from Bank A Zakat). Instant receipt auto-sent.",
-      botReplyUr: "بلال احمد (رول نمبر H-104) واجبات: ماہانہ ہاسٹل فیس 2,500 روپے + کینٹین 500 روپے = کل 3,000 روپے۔ جامعہ کے تصدیق شدہ جنرل اکاؤنٹ یو پی آئی لنک پر ادائیگی کریں، رسید فوراً مل جائے گی۔",
-      systemEffect: "Generates signed UPI intent into General Bank B ledger (never Zakat Bank A); auto-clears dues and updates Sha'ban 3-way clearance."
+      botReply: "Madrasa Markazul Quran Was Sunnah (Hazrat Thanwi & Hardoi Principle - strictly voluntary, zero pressure): Current Lillah Needs Board includes Projector, Printing Machine & Student Welfare. Official Bank IFSC details sent below (Lillah strictly separate from Hanafi Zakat Bank A). Share transfer ref here on 7760490593 for an instant receipt.",
+      botReplyUr: "مدرسہ مرکز القرآن والسنہ (اصولِ حضرت تھانوی و ہردوئی - مکمل رضاکارانہ، بغیر کسی دباؤ کے): موجودہ للہ ضروریات بورڈ میں پروجیکٹر، پرنٹنگ مشین اور طلبہ کی کفالت شامل ہے۔ آفیشل بینک آئی ایف ایس سی تفصیل نیچے ہے (للہ اور حنفی زکوٰۃ بینک اے مکمل الگ ہیں)۔ رسید کے لیے 7760490593 پر اطلاع دیں۔",
+      systemEffect: "Shares verified Bank IFSC details respecting strict Hanafi Zakat Tamleek vs Lillah isolation; auto-issues serial receipt and updates Annual Report."
     },
     "5": {
-      label: "5 - Request Ustad Callback",
+      label: "5 - Request Ustad / Office Callback",
       userMsg: "5",
-      botReply: "Callback Requested! Qari Abdul Rahman has been notified to call you during Parent Office Hours (Asr to Maghrib, 5:15 PM - 6:00 PM) so class teaching is never interrupted.",
-      botReplyUr: "کال بیک درخواست موصول ہو گئی! قاری عبدالرحمٰن کو اطلاع دے دی گئی ہے، وہ عصر تا مغرب (5:15 تا 6:00 بجے) والدین کے مقررہ وقت میں آپ سے رابطہ کریں گے۔",
-      systemEffect: "Creates a polite callback ticket in Ustad Portal scheduled after class hours; keeps Ustad's personal phone number private."
+      botReply: "Callback Scheduled with Madrasa Markazul Quran Was Sunnah (7760490593)! Bilal's Hifz Ustad & N.I.O.S. Coordinator have been notified to call you during Parent Hours (Asr to Maghrib, 5:15 PM - 6:00 PM) so Deeni and N.I.O.S. classes are never interrupted.",
+      botReplyUr: "مدرسہ مرکز القرآن والسنہ (7760490593) میں کال بیک درج ہو گیا! بلال کے استادِ حفظ اور این آئی او ایس کوآرڈینیٹر کو اطلاع دے دی گئی ہے، وہ عصر تا مغرب (5:15 تا 6:00 بجے) آپ سے رابطہ کریں گے تاکہ تعلیمی اوقات متاثر نہ ہوں۔",
+      systemEffect: "Logs a scheduled callback ticket in Ustad Portal outside class hours while protecting Ustad's personal phone number."
     }
   },
 

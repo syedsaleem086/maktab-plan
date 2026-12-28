@@ -74,92 +74,93 @@
               <div style="display:flex;align-items:center;gap:10px;">
                 <img src="assets/logo.jpg" alt="Logo" style="width:36px;height:36px;border-radius:8px;border:1.5px solid #E0B04B;"/>
                 <div>
-                  <div style="font-weight:800;font-size:15px;">Jamia Al-Ehsan Islamic Seminary</div>
-                  <div style="font-size:11.5px;color:#A7F3D0;">17 Rajab 1448 AH &bull; 28 Dec 2026 &bull; Admissions Open (Shawwal)</div>
+                  <div style="font-weight:800;font-size:15px;">Madrasa Markazul Quran Was Sunnah (Est. 2013)</div>
+                  <div style="font-size:11.5px;color:#A7F3D0;">Khanqah Darul Ehsan, Sulibele, Hoskote, Bengaluru 562129 &bull; Offline Residential Campus</div>
                 </div>
               </div>
-              <span class="badge-tag gold">NO LOGIN NEEDED</span>
+              <span class="badge-tag gold">OFFLINE CAMPUS</span>
             </div>
             <div data-field="pub_prayer_strip" style="margin-top:10px;background:rgba(255,255,255,0.12);border-radius:8px;padding:8px 10px;display:flex;justify-content:space-between;font-size:11.5px;flex-wrap:wrap;gap:6px;">
-              <span><b>Fajr:</b> 5:35 AM</span><span><b>Zuhr:</b> 1:15 PM</span><span><b>Asr:</b> 4:25 PM</span><span><b>Maghrib:</b> 5:52 PM</span><span><b>Isha:</b> 7:30 PM</span>
+              <span><b>Fajr-7:30:</b> Hifz</span><span><b>8:30-11:00:</b> Deeni</span><span><b>N.I.O.S.:</b> Class 1-10</span><span><b>Zuhr-Asr:</b> Revision</span><span><b>Maghrib-Isha:</b> Halqa</span>
             </div>
           </div>
           <div class="kpi-mini-grid">
-            <div class="kpi-mini" data-field="pub_adm_track"><b>4 Tracks</b><span>Qaida, Hifz, Nizami, Niswan</span></div>
-            <div class="kpi-mini" data-field="pub_don_fund_type"><b>3 Bank Buckets</b><span>Zakat, Lillah, Waqf Split</span></div>
-            <div class="kpi-mini" data-field="pub_ver_qr_code"><b>QR Verify</b><span>Check Any Receipt or Sanad</span></div>
+            <div class="kpi-mini" data-field="pub_adm_track"><b>34 Students</b><span>14 Hifz, 13 Nazirah, 7 Tajweed + N.I.O.S.</span></div>
+            <div class="kpi-mini" data-field="pub_don_fund_type"><b>Needs Board</b><span>Zero Begging (Thanwi/Hardoi Ethos)</span></div>
+            <div class="kpi-mini" data-field="pub_ver_qr_code"><b>~50 Alumni</b><span>Campus Gallery &amp; Annual Report</span></div>
           </div>
           <div class="mock-card" data-field="pub_adm_student_name">
-            <div style="font-weight:800;color:#0B4F3E;font-size:13.5px;margin-bottom:4px;">Public Noticeboard (Read-Only)</div>
-            <div style="font-size:12.5px;color:#475569;">&bull; Shawwal 1448 Hifz &amp; Dars-e-Nizami admission interviews begin 6 Shawwal.<br/>&bull; Parents: No student login exists. Use your registered Wali mobile OTP or WhatsApp Bot.</div>
+            <div style="font-weight:800;color:#0B4F3E;font-size:13.5px;margin-bottom:4px;">Academic Year: 10 Shawwal to 18 Ramadan (11 Months)</div>
+            <div style="font-size:12.5px;color:#475569;">&bull; Patron: Hazrat Maulana Syed Muhammad Talha Sahab Qasmi Naqshbandi Mujaddidi (D.B.).<br/>&bull; Contact: markazqws@gmail.com &bull; WhatsApp: 7760490593 / 7666341815 (Zero student mobile phones on campus).</div>
           </div>
         `;
 
       case 'pub_admission':
         return `
           <div class="mock-card">
-            <div style="font-weight:800;color:#0B4F3E;margin-bottom:8px;">Online Admission Application (Zero Paperwork)</div>
+            <div style="font-weight:800;color:#0B4F3E;margin-bottom:8px;">Offline Residential Admission Application (10 Shawwal Intake)</div>
             <div class="mock-row" style="margin-bottom:8px;">
               <div data-field="pub_adm_student_name">
                 <label class="mock-label">Student Full Name (EN + Urdu) *</label>
                 <input class="mock-input" value="Bilal Ahmad Qasmi" readonly />
               </div>
               <div data-field="pub_adm_dob_gender">
-                <label class="mock-label">Date of Birth &amp; Gender (Purdah Trigger) *</label>
-                <input class="mock-input" value="2015-03-14 | Male (Boys Wing)" readonly />
+                <label class="mock-label">Date of Birth &amp; Residential Status *</label>
+                <input class="mock-input" value="2015-03-14 | Local / Bengaluru Residential" readonly />
               </div>
             </div>
             <div class="mock-row" style="margin-bottom:8px;">
               <div data-field="pub_adm_track">
-                <label class="mock-label">Academic Track *</label>
-                <select class="mock-input"><option>Hifz-ul-Quran (Residential)</option><option>Noorani Qaida / Nazirah</option><option>Dars-e-Nizami (Alim)</option><option>Niswan Wing (Girls Purdah)</option></select>
+                <label class="mock-label">Deeni Track + N.I.O.S. Class (1-10) *</label>
+                <select class="mock-input"><option>Hifz-ul-Quran + N.I.O.S. Class 6</option><option>Nazirah &amp; Noorani Qaida + N.I.O.S.</option><option>Tajweed + Deeniyat + Urdu/English</option><option>Phase 2 Future: Alimiyyat + Graduation</option></select>
               </div>
               <div data-field="pub_adm_wali_phone">
                 <label class="mock-label">Father / Wali WhatsApp Number *</label>
-                <input class="mock-input" value="+91 98765 43210 (OTP Verified)" readonly />
+                <input class="mock-input" value="+91 77604 90593 (OTP Verified)" readonly />
               </div>
             </div>
             <div class="mock-row" style="margin-bottom:8px;">
               <div data-field="pub_adm_hostel_req">
-                <label class="mock-label">Boarding / Hostel Seat Request</label>
-                <input class="mock-input" value="Darul Iqamah Requested (Auto Waitlist Check)" readonly />
+                <label class="mock-label">Darul Iqamah Seat &amp; Bedding Allocation</label>
+                <input class="mock-input" value="Residential Bed + Bedding + 3 Meals &amp; Evening Fruit" readonly />
               </div>
               <div data-field="pub_adm_docs">
-                <label class="mock-label">ID / Previous Madrasa TC Upload</label>
-                <input class="mock-input" value="birth_cert.pdf (Purdah masked if Niswan)" readonly />
+                <label class="mock-label">Aadhaar / Birth Cert / N.I.O.S. Transfer Docs</label>
+                <input class="mock-input" value="birth_cert_and_prev_tc.pdf" readonly />
               </div>
             </div>
-            <button class="btn btn-emerald btn-sm" data-field="pub_adm_wali_phone" type="button">Submit Application &amp; Send WhatsApp Tracking ID</button>
+            <button class="btn btn-emerald btn-sm" data-field="pub_adm_wali_phone" type="button">Submit Application &amp; Book In-Person Campus Interview</button>
           </div>
         `;
 
       case 'pub_donate':
         return `
           <div class="mock-card">
-            <div style="font-weight:800;color:#0B4F3E;margin-bottom:8px;">Shariah-Segregated Online Donation (AAOIFI FAS 39)</div>
+            <div style="font-weight:800;color:#0B4F3E;margin-bottom:4px;">Dignified Transparent Needs Board (Hazrat Thanwi &amp; Hardoi Principle)</div>
+            <div style="font-size:11.5px;color:#475569;margin-bottom:8px;">We ask only Allah and never solicit door-to-door. Well-wishers who sincerely wish to cooperate may voluntarily support verified campus needs via Bank IFSC or WhatsApp (7760490593 / 7666341815):</div>
             <div data-field="pub_don_fund_type" style="margin-bottom:10px;">
-              <label class="mock-label">Choose Shariah Fund Bucket (Routes to Separate Physical Bank) *</label>
+              <label class="mock-label">Choose Voluntary Cooperation Purpose (Separate Shariah Accounts) *</label>
               <div style="display:flex;gap:6px;flex-wrap:wrap;">
-                ${['Zakat (Bank A)', 'Fitrana (Bank A)', 'Lillah (Bank B)', 'Waqf / Tameer (Bank C)'].map(f => `
-                  <button type="button" class="pill-btn ${state.donFund === f ? 'active' : ''}" data-action="setDonFund" data-val="${esc(f)}" style="padding:6px 10px;font-size:12px;">${esc(f)}</button>
+                ${['Zakat - Mustahiq Students (Bank A)', 'Projector / Printing Machine (Lillah B)', 'Matbakh & Library (Lillah B)', 'Future Labs / Campus (Waqf C)'].map(f => `
+                  <button type="button" class="pill-btn ${state.donFund === f ? 'active' : ''}" data-action="setDonFund" data-val="${esc(f)}" style="padding:6px 10px;font-size:11.5px;">${esc(f)}</button>
                 `).join('')}
               </div>
               <div style="margin-top:6px;font-size:12px;color:#065F46;background:#ECFDF5;padding:6px 9px;border-radius:7px;">
-                Active Routing: <b>${esc(state.donFund)}</b> &bull; Hard DB Firewall prevents cross-fund spending!
+                Selected: <b>${esc(state.donFund)}</b> &bull; Strict Zakat vs Lillah separation enforced automatically!
               </div>
             </div>
             <div class="mock-row" style="margin-bottom:8px;">
               <div data-field="pub_don_amount">
-                <label class="mock-label">Amount (INR / USD / GBP) *</label>
-                <input class="mock-input" value="Rs. 5,000" readonly />
+                <label class="mock-label">Voluntary Amount (Direct Bank IFSC / UPI)</label>
+                <input class="mock-input" value="Rs. 5,000 (Direct to Madrasa Bank)" readonly />
               </div>
               <div data-field="pub_don_donor_phone">
-                <label class="mock-label">Donor WhatsApp (Instant Receipt + 80G) *</label>
-                <input class="mock-input" value="+91 98111 22334" readonly />
+                <label class="mock-label">Well-Wisher WhatsApp (Receipt &amp; Annual Summary)</label>
+                <input class="mock-input" value="+91 76663 41815" readonly />
               </div>
             </div>
-            <div data-field="pub_don_kafalat_autopay" style="background:#FFFBEB;border:1px solid #FDE68A;padding:9px 11px;border-radius:9px;font-size:12.5px;">
-              <b>Monthly Kafalat Sponsor AutoPay (71% Retention):</b> Sponsor 1 Mustahiq student's food &amp; books (Rs. 2,500/mo) with dignified anonymized progress updates ("Your sponsored student finished Para 18!").
+            <div data-field="pub_don_kafalat_autopay" style="background:#FFFBEB;border:1px solid #FDE68A;padding:9px 11px;border-radius:9px;font-size:12px;">
+              <b>Current Immediate Campus Needs (Booklet Page 8):</b> Projector &bull; Printing Machine &bull; Free Education, Bedding &amp; 3-Meal + Fruit Welfare for Mustahiq Students &bull; Future Computer &amp; Science Lab.
             </div>
           </div>
         `;
@@ -188,57 +189,57 @@
         return `
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
             <div>
-              <div style="font-weight:800;font-size:15px;color:#07392C;">Mohtamim Executive Cockpit (Jamia Al-Ehsan)</div>
-              <div style="font-size:11.5px;color:#475569;">All Branches &bull; Live PowerSync Feed &bull; Zero Unreconciled Cash</div>
+              <div style="font-weight:800;font-size:15px;color:#07392C;">Shura &amp; Office Cockpit (Markazul Quran Was Sunnah)</div>
+              <div style="font-size:11.5px;color:#475569;">Mufti Faisal Sahab, Haji Yusuf Sahab, Mufti Suhaib Sahab &amp; Shahbaz Bhai</div>
             </div>
             <div data-field="adm_switch_role">
               <select class="mock-input" style="font-size:12px;padding:5px 8px;" data-action="switchAdminRole">
-                <option ${state.adminRolePreview === 'Mohtamim (Full Admin)' ? 'selected' : ''}>Switch Role: Mohtamim (Full Admin)</option>
-                <option ${state.adminRolePreview === 'Preview as Hifz Ustad' ? 'selected' : ''}>Switch Role: Preview as Hifz Ustad</option>
-                <option ${state.adminRolePreview === 'Preview as Parent/Wali' ? 'selected' : ''}>Switch Role: Preview as Parent/Wali</option>
+                <option ${state.adminRolePreview === 'Mohtamim (Full Admin)' ? 'selected' : ''}>Switch View: Management / Shura</option>
+                <option ${state.adminRolePreview === 'Preview as Hifz Ustad' ? 'selected' : ''}>Switch View: Preview as Ustad</option>
+                <option ${state.adminRolePreview === 'Preview as Parent/Wali' ? 'selected' : ''}>Switch View: Preview as Parent/Wali</option>
               </select>
             </div>
           </div>
           <div class="kpi-mini-grid">
-            <div class="kpi-mini" data-field="adm_kpi_attendance"><b>94.6%</b><span>Today Attendance (312/330)</span></div>
-            <div class="kpi-mini" data-field="adm_kpi_zakat_pool"><b style="color:#B7791F;">Rs. 8.4L</b><span>Zakat Pool (Bank A Locked)</span></div>
-            <div class="kpi-mini" data-field="adm_kpi_muster"><b style="color:#0F766E;">142 On-Site</b><span>Live Hostel Muster (6 Chhutti)</span></div>
+            <div class="kpi-mini" data-field="adm_kpi_attendance"><b>34 / 34</b><span>14 Hifz, 13 Nazirah, 7 Tajweed</span></div>
+            <div class="kpi-mini" data-field="adm_kpi_zakat_pool"><b style="color:#B7791F;">Needs Board</b><span>Projector, Printer &amp; Welfare</span></div>
+            <div class="kpi-mini" data-field="adm_kpi_muster"><b style="color:#0F766E;">34 On-Campus</b><span>Darul Iqamah + 3 Meals &amp; Fruit</span></div>
           </div>
           <div class="mock-card" data-field="adm_ops_purdah_mask">
             <div style="display:flex;justify-content:space-between;align-items:center;">
-              <b style="color:#0B4F3E;font-size:13px;">Niswan Wing Purdah Masking Status</b>
-              <span class="badge-tag em">RLS ACTIVE</span>
+              <b style="color:#0B4F3E;font-size:13px;">Senior Reviewing Ustad &amp; Campus Safeguarding Status</b>
+              <span class="badge-tag em">24/7 WATCHMAN + CCTV</span>
             </div>
-            <div style="font-size:12.5px;color:#475569;margin-top:4px;">Male admins see aggregate Niswan counts only (88 girls present). Photos, mobile numbers, and Ustadha voice notes are database-masked for Niswan Nazima only.</div>
+            <div style="font-size:12.5px;color:#475569;margin-top:4px;">Monthly General Review (Maahana Jaiza) active for all 34 students &bull; Supervising Ustad logged for evening Football/Badminton &bull; Phase 2 Niswan Purdah privacy ready when girls wing launches.</div>
           </div>
         `;
 
       case 'admin_zakat':
         return `
           <div class="mock-card">
-            <div style="font-weight:800;color:#92400E;margin-bottom:8px;">Hanafi Zakat Tamleek Firewall &amp; Safeer Anti-Fraud</div>
+            <div style="font-weight:800;color:#92400E;margin-bottom:8px;">Hanafi Zakat Protection &amp; Dignified Needs Cooperation (Haji Yusuf Sahab &amp; Mufti Suhaib Sahab)</div>
             <div class="mock-row" style="margin-bottom:8px;">
               <div class="mock-card" style="margin:0;background:#FEF2F2;border-color:#FCA5A5;" data-field="adm_zak_sayyid_check">
-                <b style="color:#991B1B;font-size:12.5px;">Hard Sayyid Block (DB Trigger)</b>
-                <div style="font-size:12px;color:#7F1D1D;"><code>CHECK (NOT is_sayyid)</code> blocks Zakat/Fitrana vouchers to Sayyid students automatically.</div>
+                <b style="color:#991B1B;font-size:12.5px;">Automatic Sayyid Protection</b>
+                <div style="font-size:12px;color:#7F1D1D;">System automatically blocks Zakat/Fitrana from being assigned to Sayyid students and routes them to Lillah.</div>
               </div>
               <div class="mock-card" style="margin:0;background:#ECFDF5;border-color:#A7F3D0;" data-field="adm_zak_tamleek_deed">
-                <b style="color:#065F46;font-size:12.5px;">Tamleek Wakeel Deed Registry</b>
-                <div style="font-size:12px;color:#064E3B;">Annual Shawwal signed Wakalah deed verified before any Zakat food/wazifa payout.</div>
+                <b style="color:#065F46;font-size:12.5px;">Tamleek Permission Registry</b>
+                <div style="font-size:12px;color:#064E3B;">Annual 10 Shawwal signed guardian Tamleek form verified before any Zakat food/bedding/books payout.</div>
               </div>
             </div>
             <div class="mock-card" style="margin-top:8px;" data-field="adm_zak_bank_bucket">
-              <b style="font-size:12.5px;">Physical Bank Segregation (AAOIFI FAS 39):</b>
-              <div style="font-size:12px;color:#475569;">Bank A (Zakat/Fitrana) &ne; Bank B (Lillah/Fees) &ne; Bank C (Waqf/Tameer). Maker &ne; Approver (&gt;Rs. 5,000).</div>
+              <b style="font-size:12.5px;">Separate Physical Bank Accounts (Direct IFSC):</b>
+              <div style="font-size:12px;color:#475569;">Bank A (Zakat/Fitrana for Mustahiq students) &ne; Bank B (Lillah for salaries, Bawarchi, Projector, Printer) &ne; Bank C (Waqf/Future Labs).</div>
             </div>
             <div class="mock-row" style="margin-top:8px;">
               <div class="mock-card" style="margin:0;" data-field="adm_safeer_cash_cap">
-                <b style="font-size:12.5px;">Safeer Cash Cap Auto-Lock</b>
-                <div style="font-size:12px;color:#475569;">Safeer holding &gt;Rs. 25,000 or &gt;48h un-deposited cash is auto-locked from issuing new receipts.</div>
+                <b style="font-size:12.5px;">Zero Soliciting - Transparent Needs List</b>
+                <div style="font-size:12px;color:#475569;">Hazrat Thanwi &amp; Hardoi ethos: publish genuine immediate needs (Projector, Printing Machine) cleanly without begging.</div>
               </div>
               <div class="mock-card" style="margin:0;" data-field="adm_safeer_sms_lock">
-                <b style="font-size:12.5px;">Instant Donor SMS Amount-Lock</b>
-                <div style="font-size:12px;color:#475569;">Donor instantly receives WhatsApp showing exact cloud-logged Rs. amount + 1-tap mismatch report.</div>
+                <b style="font-size:12.5px;">Instant Well-Wisher WhatsApp Receipt</b>
+                <div style="font-size:12px;color:#475569;">Every voluntary contribution triggers an instant QR receipt &amp; feeds the transparent Annual Report Summary.</div>
               </div>
             </div>
           </div>
@@ -248,22 +249,22 @@
         return `
           <div class="mock-card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-              <b style="color:#0B4F3E;">Darul Iqamah Life-Safety, Sick-Bay &amp; Matbakh Sync</b>
-              <button type="button" class="btn btn-emerald btn-sm" data-action="toggleMuster">${state.musterChecked ? 'Muster Complete (142/142 Safe)' : 'Run 1-Tap Fire Muster Drill'}</button>
+              <b style="color:#0B4F3E;">Darul Iqamah, Matbakh, Laundry, Medical Vehicle &amp; 24/7 Watchman</b>
+              <button type="button" class="btn btn-emerald btn-sm" data-action="toggleMuster">${state.musterChecked ? 'Roll Call Complete (34/34 Safe)' : 'Run 1-Tap Hostel Roll Call'}</button>
             </div>
             <div class="mock-row" style="margin-bottom:8px;">
               <div class="mock-card" style="margin:0;background:${state.musterChecked ? '#ECFDF5' : '#FFFBEB'};" data-field="adm_hos_fire_muster">
-                <b style="font-size:12.5px;">Live Offline Fire Muster Roll</b>
-                <div style="font-size:12px;color:#334155;">148 Enrolled - 6 Gate-Verified Chhutti = <b>142 On-Campus</b>. Works 100% offline during power cut.</div>
+                <b style="font-size:12.5px;">Darul Iqamah Bedding &amp; 24/7 Security</b>
+                <div style="font-size:12px;color:#334155;">34 students with individual bedding &bull; 24/7 Watchman + CCTV &bull; Caretaker laundry &amp; ironing schedule tracked cleanly.</div>
               </div>
               <div class="mock-card" style="margin:0;" data-field="adm_hos_matbakh_count">
-                <b style="font-size:12.5px;">Auto Matbakh Kitchen Headcount</b>
-                <div style="font-size:12px;color:#334155;">Cook receives exact dinner count (<b>142 + 12 Staff = 154 meals</b>) automatically - zero wasted rations!</div>
+                <b style="font-size:12.5px;">Matbakh Bawarchi Daily Meal Sync</b>
+                <div style="font-size:12px;color:#334155;">3 balanced meals/day + <b>evening fresh fruit</b> + weekly special Biryani/Gosht &bull; Auto-deducts when any student goes home!</div>
               </div>
             </div>
             <div class="mock-card" style="margin:0;" data-field="adm_hos_sickbay_mar">
-              <b style="font-size:12.5px;color:#991B1B;">Sick-Bay Medication Administration Record (MAR Cooldown Lock)</b>
-              <div style="font-size:12px;color:#475569;">Paracetamol 500mg given to Hamza at 10:00 AM -> Next dose hard-locked until 4:00 PM (prevents double-dosing across warden shift handover).</div>
+              <b style="font-size:12.5px;color:#991B1B;">Medical-Duty Ustad &amp; Madrasa Vehicle Clinic Log</b>
+              <div style="font-size:12px;color:#475569;">First-aid medicine stock + cooldown safety + Madrasa vehicle log when Medical-Duty Ustad takes a sick student to Sulibele/Hoskote clinic or hospital (auto-notifies Wali).</div>
             </div>
           </div>
         `;
@@ -271,19 +272,19 @@
       case 'admin_ops':
         return `
           <div class="mock-card">
-            <div style="font-weight:800;color:#0B4F3E;margin-bottom:8px;">Enterprise Ops: Delivery Queue, Shawwal Rollover &amp; Exam Hygiene</div>
+            <div style="font-weight:800;color:#0B4F3E;margin-bottom:8px;">Exams, Weekly Anjuman, Sports Day &amp; 10 Shawwal Rollover</div>
             <div class="mock-card" data-field="adm_ops_delivery_queue" style="background:#F8FAFC;">
-              <b style="font-size:12.5px;">Parent Alert Delivery Queue Monitor (HifzTracker Gem)</b>
-              <div style="font-size:12px;color:#475569;">Queued (5-min Grace): <b>4</b> &bull; Sent Today: <b>298</b> &bull; Failed (SMS Fallback Triggered): <b>2</b> &bull; Retry / Inspect LastError.</div>
+              <b style="font-size:12.5px;">Parent WhatsApp Queue &amp; Weekly Tarbiyah Programs</b>
+              <div style="font-size:12px;color:#475569;">Weekly Anjuman (Qira'at, Na'at, Taqreer) &bull; Weekly Islahi Majlis &bull; 26 Jan / 15 Aug Programs &bull; Sports Day &amp; Annual Excursion Consent.</div>
             </div>
             <div class="mock-row">
               <div class="mock-card" style="margin:0;" data-field="adm_ops_shawwal_rollover">
-                <b style="font-size:12.5px;">1-Click Shawwal Rollover (RosarioSIS Gem)</b>
-                <div style="font-size:12px;color:#475569;">Promote passed Darjahs, archive graduates, copy branch setup &amp; renew annual consents in 1 wizard.</div>
+                <b style="font-size:12.5px;">10 Shawwal - 18 Ramadan Year Rollover</b>
+                <div style="font-size:12px;color:#475569;">Promote Nazirah -> Hifz, update N.I.O.S. grades (1-10), archive alumni (~50+ graduates) &amp; prepare Phase 2 Alimiyyat.</div>
               </div>
               <div class="mock-card" style="margin:0;" data-field="adm_ops_anomaly_guard">
-                <b style="font-size:12.5px;">Anomalous Grades &amp; Teacher Completion</b>
-                <div style="font-size:12px;color:#475569;">Flags sudden mark drops &amp; shows which Ustads have pending term marks before results release.</div>
+                <b style="font-size:12.5px;">Monthly Review + Half-Yearly &amp; Annual Exams</b>
+                <div style="font-size:12px;color:#475569;">Tracks Senior Reviewing Ustad's Monthly General Review (Maahana Jaiza) + Shishmahi &amp; Salana results cleanly.</div>
               </div>
             </div>
           </div>
@@ -402,18 +403,18 @@
       case 'ustad_nizami':
         return `
           <div class="mock-card">
-            <div style="font-weight:800;color:#07392C;margin-bottom:6px;">Dars-e-Nizami (Darjah Ula) - Kitab Pacing Radar</div>
+            <div style="font-weight:800;color:#07392C;margin-bottom:6px;">N.I.O.S. Class 1-10 Schooling, Monthly Review &amp; Weekly Anjuman</div>
             <div class="mock-card" data-field="ust_niz_kitab_page" style="background:#F8FAFC;">
-              <div style="display:flex;justify-content:space-between;"><b>Quduri (Fiqh)</b><span class="badge-tag em">Page 142 / 240</span></div>
-              <div style="font-size:12px;color:#475569;margin-top:3px;">Today's Dars: Kitab-uz-Zakat, Bab Masarif-uz-Zakat</div>
+              <div style="display:flex;justify-content:space-between;"><b>N.I.O.S. Class 1-10 (English, Math, Science)</b><span class="badge-tag em">9:00 - 11:00 AM</span></div>
+              <div style="font-size:12px;color:#475569;margin-top:3px;">Runs daily alongside Hifz/Nazirah/Tajweed so students finish Class 10 board exams right on campus!</div>
             </div>
             <div class="mock-card" data-field="ust_niz_pacing_radar" style="background:#FFFBEB;border-color:#FDE68A;">
-              <div style="display:flex;justify-content:space-between;"><b>Hidayat-un-Nahw</b><span class="badge-tag red">Behind 11%</span></div>
-              <div style="font-size:12px;color:#92400E;margin-top:3px;">82 teaching days left until Sha'ban Wafaq exams -> Recommended pace: 2.3 pages/day.</div>
+              <div style="display:flex;justify-content:space-between;"><b>Senior Reviewing Ustad (Monthly General Review)</b><span class="badge-tag gold">Maahana Jaiza</span></div>
+              <div style="font-size:12px;color:#92400E;margin-top:3px;">Monthly quality check for all 34 students (14 Hifz, 13 Nazirah, 7 Tajweed) ahead of Half-Yearly &amp; Annual exams.</div>
             </div>
             <div class="mock-card" data-field="ust_niz_takrar_pair" style="margin-bottom:0;">
-              <b style="font-size:12.5px;">Evening Takrar &amp; Mutala'ah Pair Check</b>
-              <div style="font-size:12px;color:#475569;">Verified 16/18 student pairs completed Maghrib-to-Isha Takrar revision.</div>
+              <b style="font-size:12.5px;">Weekly Anjuman, Islahi Majlis &amp; Sports/Karate Log</b>
+              <div style="font-size:12px;color:#475569;">Track Qira'at, Na'at &amp; Speech (Taqreer) stage turns, Football/Badminton, and Phase 2 Alimiyyat Kitab pacing.</div>
             </div>
           </div>
         `;

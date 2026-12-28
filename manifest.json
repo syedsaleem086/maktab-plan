@@ -1,7 +1,7 @@
 {
-  "name": "Maktab Plan - Interactive Madrasa Enterprise Blueprint",
-  "short_name": "Maktab Plan",
-  "description": "Super easy interactive designs, clickable field dictionary, live 4-portal prototypes, workflows, and 20-day build plan for Jamia Al-Ehsan Madrasa Management System.",
+  "name": "Markazul Quran Was Sunnah - Offline Madrasa Management Plan",
+  "short_name": "Markaz Plan",
+  "description": "Simple visual interactive blueprint for Madrasa Markazul Quran Was Sunnah (Offline Residential Campus, Sulibele, Bengaluru - Founded 2013): 4 portals, Hifz/Nazirah/Tajweed + N.I.O.S. Class 1-10, Darul Iqamah, Matbakh, Dignified Needs Board & 20-Day Launch Plan.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#FAF8F3",

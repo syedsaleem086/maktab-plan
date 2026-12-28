@@ -2,50 +2,50 @@
 (function () {
   const I18N = {
     en: {
-      brandTitle: 'Maktab Plan - Simple Visual Madrasa Guide',
-      brandSub: 'Jamia Al-Ehsan &bull; maktab-plan.pages.dev',
-      tabOverview: 'Simple Overview',
+      brandTitle: 'Markazul Quran Was Sunnah - Offline Madrasa Plan',
+      brandSub: 'Khanqah Darul Ehsan, Sulibele, Bengaluru 562129 &bull; Est. 2013',
+      tabOverview: 'Our Offline Madrasa',
       tabDesigns: 'Try Live Screens',
       tabDatabase: 'Visual Field Designs',
       tabWorkflows: 'How Daily Life Works',
       tabBuild: '20-Day Launch Plan',
       tabResearch: 'Why Ours Is Best',
-      heroTitle: 'See Exactly How the Madrasa App Will Look and Work - Zero Technical Jargon',
-      heroDesc: 'Look at real visual designs of all 4 screens, tap buttons to try how teachers and parents will use it every day, and see every form field as a clear picture instead of confusing code.',
+      heroTitle: 'Built Specifically for Our Physical Campus at Khanqah Darul Ehsan, Sulibele, Bengaluru',
+      heroDesc: 'Updated directly from our 9-page Madrasa Introduction Booklet: 34 residential students (14 Hifz, 13 Nazirah & Qaida, 7 Tajweed) + Class 1-10 N.I.O.S. schooling, 10 Shawwal to 18 Ramadan calendar, Darul Iqamah & Matbakh (3 meals + evening fresh fruit), Weekly Anjuman, Dignified Needs Board (Hazrat Thanwi & Hazrat Hardoi ethos), and Phase 2 Alimiyyat/Ifta growth roadmap.',
       ctaFields: 'See Visual Field Designs',
       ctaScreens: 'Try Live Interactive Screens',
       ctaPlan: 'See 20-Day Plan',
-      noStudentTitle: 'Important Rule: NO Student Mobile App',
-      noStudentDesc: 'Students do not carry mobile phones in the Madrasa. Teachers record lessons in 4 minutes, Parents get easy Urdu voice updates on WhatsApp, and Students get simple Rs.30 ID cards and weekly classroom celebration charts.',
-      fourPortalsHead: 'The 4 Parts of the System (Click Any Picture to Try It Live)',
-      fourPortalsSub: 'Every person only sees their own simple screen - clean, calm, and easy to use.',
-      storyHead: '6 Key Features Explained With Pictures',
-      storySub: 'Each picture explains one important part of Jamia life in 3 simple steps.',
+      noStudentTitle: '100% Physical Offline Residential Madrasa (ZERO Student Mobile App)',
+      noStudentDesc: 'Students live and study in-person at Khanqah Darul Ehsan without mobile phones. Both our operations (physical classrooms, Darul Iqamah, Matbakh, Library, Playground, Watchman/CCTV) AND our software (Offline-First Ustad app that works even when Sulibele mobile signal drops) are designed specifically for our offline campus.',
+      fourPortalsHead: 'The 4 Parts of Our System (Click Any Picture to Try It Live)',
+      fourPortalsSub: 'Every person only sees their own simple screen - clean, calm, and built for our physical campus.',
+      storyHead: '6 Key Pillars of Markazul Quran Was Sunnah (Explained With Pictures)',
+      storySub: 'Each picture explains one real part of daily campus life in 3 simple steps.',
       vfHead: 'Visual Field Designs (See How Every Form & Button Actually Looks)',
-      vfSub: 'Instead of confusing technical field names, look at the actual visual picture and ready-to-use design of every section across all 4 portals.'
+      vfSub: 'Instead of confusing technical field names, look at the actual visual picture and ready-to-use design tailored to Markazul Quran Was Sunnah.'
     },
     ur: {
-      brandTitle: 'مکتب پلان - آسان تصویری مدرسہ گائیڈ',
-      brandSub: 'جامعہ الاحسان &bull; maktab-plan.pages.dev',
-      tabOverview: 'آسان تعارف',
+      brandTitle: 'مدرسہ مرکز القرآن والسنہ - آف لائن اقامتی پلان',
+      brandSub: 'خانقاہ دار الاحسان، سولی بیلے، ہوسکوٹے، بنگلور 562129 &bull; قیام 2013',
+      tabOverview: 'ہمارا آف لائن مدرسہ',
       tabDesigns: 'لائیو اسکرین آزمائیں',
-      tabDatabase: 'فارم اور فیلڈ ڈیزائن (تصاویر)',
+      tabDatabase: 'تصویری فیلڈ ڈیزائن',
       tabWorkflows: 'روزمرہ نظام کیسے چلے گا',
       tabBuild: '۲۰ روزہ تیاری کا پلان',
       tabResearch: 'یہ نظام سب سے بہتر کیوں ہے',
-      heroTitle: 'دیکھیں مدرسہ ایپ کیسی دکھے گی اور کیسے کام کرے گی - بالکل آسان زبان میں',
-      heroDesc: 'چاروں پورٹلز کی اصل تصویری ڈیزائن دیکھیں، خود بٹن دبا کر استاد اور والدین کی اسکرین آزمائیں، اور مشکل کوڈ کے بجائے ہر فارم کا صاف ڈیزائن دیکھیں۔',
+      heroTitle: 'خانقاہ دار الاحسان، سولی بیلے (بنگلور) کے ہمارے اقامتی مدرسے کے لیے خاص ڈیزائن',
+      heroDesc: 'مدرسہ مرکز القرآن والسنہ کے ۹ صفحات کے تعارفی کتابچے کے عین مطابق: ۳۴ اقامتی طلبہ (۱۴ حفظ، ۱۳ ناظرہ و قاعدہ، ۷ تجوید) اور N.I.O.S دسویں تک عصری تعلیم، ۱۰ شوال تا ۱۸ رمضان تعلیمی سال، دارالاقامہ و مطبخ (تین وقت کھانا اور شام میں تازہ پھل)، ہفتہ وار انجمن، اور حضرت تھانوی و ہردوئی رحمہما اللہ کے اصول کے مطابق باوقار ضروریات بورڈ۔',
       ctaFields: 'تصویری فیلڈ ڈیزائن دیکھیں',
       ctaScreens: 'لائیو اسکرین آزمائیں',
       ctaPlan: '۲۰ دن کا پلان دیکھیں',
-      noStudentTitle: 'اہم اصول: طلبہ کا کوئی موبائل ایپ نہیں ہوگا',
-      noStudentDesc: 'مدارس کے طلبہ کے پاس موبائل فون نہیں ہوتا۔ اساتذہ ۴ منٹ میں سبق درج کریں گے، والدین کو واٹس ایپ پر آسان اردو آڈیو ملے گی، اور طلبہ کو سادہ شناختی کارڈ ملیں گے۔',
+      noStudentTitle: 'مکمل آف لائن اقامتی مدرسہ (طلبہ کا کوئی موبائل ایپ نہیں)',
+      noStudentDesc: 'طلبہ مدرسے میں بالمشافہ رہ کر بغیر موبائل فون کے تعلیم حاصل کرتے ہیں۔ یہ نظام ہمارے فزیکل کیمپس (دارالاقامہ، مطبخ، لائبریری، کھیل کا میدان، ۲۴ گھنٹے چوکیدار و کیمرے) کے لیے بنایا گیا ہے اور کمزور انٹرنیٹ میں بھی آف لائن کام کرتا ہے۔',
       fourPortalsHead: 'نظام کے ۴ حصے (کسی بھی تصویر پر کلک کر کے آزمائیں)',
       fourPortalsSub: 'ہر فرد کو صرف اپنی ضرورت کی سادہ اور محفوظ اسکرین نظر آتی ہے۔',
-      storyHead: 'جامعہ کے ۶ اہم شعبے (آسان تصویروں میں)',
-      storySub: 'ہر تصویر میں ایک اہم کام کو صرف ۳ آسان مراحل میں سمجھایا گیا ہے۔',
+      storyHead: 'مرکز القرآن والسنہ کے ۶ بنیادی ستون (آسان تصویروں میں)',
+      storySub: 'ہر تصویر میں مدرسے کے روزمرہ نظام کو صرف ۳ آسان مراحل میں سمجھایا گیا ہے۔',
       vfHead: 'تصویری فیلڈ ڈیزائن (ہر فارم اور بٹن اصل میں کیسا دکھے گا)',
-      vfSub: 'مشکل انگریزی یا کمپیوٹر ناموں کے بجائے، ہر فارم اور بٹن کی اصل تصویری شکل یہاں دیکھیں۔'
+      vfSub: 'مشکل کمپیوٹر ناموں کے بجائے مدرسہ مرکز القرآن والسنہ کے لیے تیار کردہ ہر فارم کا صاف ڈیزائن دیکھیں۔'
     }
   };
 
@@ -83,15 +83,15 @@
             </div>`
         },
         {
-          title: '3 Separate Shariah Donation Boxes',
-          titleUr: '۳ الگ شرعی عطیات کے خانے',
-          desc: 'Donors tap Zakat, Lillah, or Waqf. Each choice sends money to its own separate bank account so Zakat is never mixed with building or salary money.',
-          descUr: 'مخیر حضرات زکوٰۃ، للہ یا وقف میں سے کوئی ایک بٹن دباتے ہیں۔ ہر مد کی رقم الگ بینک اکاؤنٹ میں جاتی ہے۔',
+          title: 'Dignified Transparent Needs Board (Zero Begging)',
+          titleUr: 'باوقار ضروریات بورڈ (بغیر سوال شفاف اعلان)',
+          desc: 'Following Hazrat Thanwi & Hazrat Hardoi (RA): no aggressive soliciting. Well-wishers see genuine campus needs (Projector, Printing Machine, Mustahiq Welfare) with separate Zakat/Lillah bank accounts.',
+          descUr: 'حضرت تھانویؒ و ہردوئیؒ کے اصول کے مطابق: صرف مدرسے کی حقیقی ضروریات (پروجیکٹر، پرنٹنگ مشین، مستحق طلبہ) شفاف انداز میں پیش کی جاتی ہیں۔',
           visual: `
             <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;font-size:11.5px;">
-              <div style="background:#FFFBEB;border:1.5px solid #C6922E;border-radius:8px;padding:8px 4px;"><b style="color:#92400E;display:block;">Zakat</b><span style="font-size:10px;color:#64748B;">Bank A Only</span></div>
-              <div style="background:#ECFDF5;border:1.5px solid #0B4F3E;border-radius:8px;padding:8px 4px;"><b style="color:#0B4F3E;display:block;">Lillah</b><span style="font-size:10px;color:#64748B;">Bank B Ops</span></div>
-              <div style="background:#EFF6FF;border:1.5px solid #1E3A8A;border-radius:8px;padding:8px 4px;"><b style="color:#1E3A8A;display:block;">Waqf</b><span style="font-size:10px;color:#64748B;">Bank C Build</span></div>
+              <div style="background:#FFFBEB;border:1.5px solid #C6922E;border-radius:8px;padding:8px 4px;"><b style="color:#92400E;display:block;">Zakat</b><span style="font-size:10px;color:#64748B;">Mustahiq A</span></div>
+              <div style="background:#ECFDF5;border:1.5px solid #0B4F3E;border-radius:8px;padding:8px 4px;"><b style="color:#0B4F3E;display:block;">Needs List</b><span style="font-size:10px;color:#64748B;">Projector/Print</span></div>
+              <div style="background:#EFF6FF;border:1.5px solid #1E3A8A;border-radius:8px;padding:8px 4px;"><b style="color:#1E3A8A;display:block;">Future Labs</b><span style="font-size:10px;color:#64748B;">Waqf Bank C</span></div>
             </div>`
         },
         {
@@ -128,26 +128,26 @@
             </div>`
         },
         {
-          title: 'Live Hostel Headcount -> Automatic Kitchen Meals',
-          titleUr: 'ہاسٹل حاضری سے مطبخ کے کھانے کی خودکار گنتی',
-          desc: 'When 6 hostel students go home on leave, the kitchen screen immediately reduces dinner count by 6 meals. Zero wasted food and instant emergency roll call.',
-          descUr: 'جیسے ہی ہاسٹل کے ۶ طلبہ چھٹی پر گھر جاتے ہیں، مطبخ کی اسکرین پر کھانے کی تعداد خودکار کم ہو جاتی ہے۔',
+          title: '34-Student Darul Iqamah -> 3 Meals + Evening Fruit Sync',
+          titleUr: '۳۴ اقامتی طلبہ، ۳ وقت کھانا اور شام میں تازہ پھل',
+          desc: 'When any hostel student leaves with parent OTP, the Bawarchi kitchen screen automatically adjusts meals, evening fresh fruit, and weekly Biryani counts. Zero food waste!',
+          descUr: 'جب کوئی طالب علم رخصت پر جائے تو باورچی خانے میں ۳ وقت کے کھانے اور شام کے تازہ پھل کی گنتی خودکار درست ہو جاتی ہے۔',
           visual: `
             <div style="display:flex;align-items:center;justify-content:space-between;background:#FFFBEB;border:1px solid #FDE68A;border-radius:8px;padding:9px;font-size:12px;">
-              <div><b style="color:#0B4F3E;font-size:15px;">142</b><div style="font-size:10.5px;color:#64748B;">Students On-Campus</div></div>
+              <div><b style="color:#0B4F3E;font-size:15px;">34</b><div style="font-size:10.5px;color:#64748B;">Residential Boys</div></div>
               <span style="font-weight:800;color:#C6922E;">&rarr;</span>
-              <div style="text-align:right;"><b style="color:#92400E;font-size:15px;">142 Meals</b><div style="font-size:10.5px;color:#64748B;">Auto Kitchen Target</div></div>
+              <div style="text-align:right;"><b style="color:#92400E;font-size:14px;">3 Meals + Fruit</b><div style="font-size:10.5px;color:#64748B;">Auto Bawarchi Sync</div></div>
             </div>`
         },
         {
-          title: 'Safeer (Field Collector) Anti-Fraud Cash Lock',
-          titleUr: 'سفیر (چندہ جمع کرنے والے) کے لیے تحفظ لاک',
-          desc: 'The moment a Safeer writes a receipt, the donor gets an instant WhatsApp confirming the exact amount. Un-deposited cash above Rs. 25,000 pauses new slips.',
-          descUr: 'جیسے ہی سفیر رسید کاٹیں، چندہ دینے والے کو فوری واٹس ایپ تصدیق ملتی ہے تاکہ کسی بھی غلطی یا خرد برد کا امکان نہ رہے۔',
+          title: 'Medical-Duty Ustad, Madrasa Vehicle & 24/7 Watchman',
+          titleUr: 'طبی ذمہ دار استاد، مدرسے کی گاڑی اور ۲۴ گھنٹے چوکیدار',
+          desc: 'Logs first-aid medicines on campus, Madrasa vehicle trips to nearby Sulibele/Hoskote clinic with instant parent alert, laundry caretaker schedule, and 24/7 Watchman gate log.',
+          descUr: 'فوری ادویات، کلینک یا اسپتال لے جانے کے لیے مدرسے کی گاڑی کا ریکارڈ اور چوکیدار کی حاضری محفوظ رہتی ہے۔',
           visual: `
             <div style="background:#F8FAFC;border:1px solid #CBD5E1;border-radius:8px;padding:8px;font-size:11.5px;">
-              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><b>Cash Held: Rs. 12,000</b><span style="color:#059669;font-weight:800;">Safe (Limit 25k)</span></div>
-              <div style="height:7px;background:#E2E8F0;border-radius:99px;overflow:hidden;"><div style="width:48%;height:100%;background:#0B4F3E;"></div></div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><b>Watchman + CCTV: Active</b><span style="color:#059669;font-weight:800;">34/34 Safe</span></div>
+              <div style="color:#475569;font-size:11px;">First-Aid Stock OK &bull; Clinic Vehicle Ready &bull; Laundry Roster OK</div>
             </div>`
         }
       ]
@@ -303,9 +303,42 @@
     if (window.MAKTAB_PROTOTYPE) window.MAKTAB_PROTOTYPE.render();
   }
 
-  /* TAB 1: SIMPLE VISUAL OVERVIEW */
+  /* TAB 1: SIMPLE VISUAL OVERVIEW + REAL MARKAZUL QURAN PROFILE */
   function renderOverview() {
     const isUr = curLang === 'ur';
+    const profileEl = document.getElementById('madrasaProfileGrid');
+    if (profileEl) {
+      profileEl.innerHTML = `
+        <div class="card" style="border-top:4px solid var(--emerald);">
+          <span class="badge-tag em">${isUr ? 'تعارف اور انتظامیہ (قیام 2013)' : 'IDENTITY & SHURA (EST. 2013)'}</span>
+          <h3 style="margin:8px 0 6px;font-size:16px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${isUr ? 'مدرسہ مرکز القرآن والسنہ (اقامتی کیمپس)' : 'Madrasa Markazul Quran Was Sunnah'}</h3>
+          <div style="font-size:12.6px;color:var(--muted);line-height:1.6;" class="${isUr ? 'urdu' : ''}">
+            ${isUr
+              ? '<b>بانی و سرپرست:</b> حضرت مولانا سید محمد طلحہ صاحب قاسمی نقشبندی مجددی دامت برکاتہم<br/><b>مرکزی ٹیم:</b> مفتی ابو بریرہ فیصل صاحب، حاجی یوسف صاحب، مفتی محمد صہیب صاحب، مولانا زبیر احمد صاحب، حضرت مولانا عبدالباسط صاحب، جناب شہباز بھائی<br/><b>پتہ:</b> خانقاہ دار الاحسان، قبا کالونی، گڈپا ہلی، سولی بیلے، ہوسکوٹے، بنگلور 562129'
+              : '<b>Patron:</b> Hazrat Maulana Syed Muhammad Talha Sahab Qasmi Naqshbandi Mujaddidi (D.B.)<br/><b>Core Shura:</b> Mufti Abu Burairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab, Maulana Zubair Ahmad Sahab, Hazrat Maulana Abdul Basit Sahab &amp; Janab Shahbaz Bhai.<br/><b>Campus:</b> Khanqah Darul Ehsan, Quba Colony, Giddappanahalli, Sulibele, Hoskote, Bengaluru 562129.'}
+          </div>
+        </div>
+        <div class="card" style="border-top:4px solid var(--gold);">
+          <span class="badge-tag gold">${isUr ? 'موجودہ تعلیمی و اقامتی نظام' : 'CURRENT OFFLINE CAMPUS (34 STUDENTS)'}</span>
+          <h3 style="margin:8px 0 6px;font-size:16px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${isUr ? 'دینی تعلیم + N.I.O.S دسویں + مکمل اقامتی سہولیات' : 'Deeni + N.I.O.S. Class 1-10 & Physical Facilities'}</h3>
+          <div style="font-size:12.6px;color:var(--muted);line-height:1.6;" class="${isUr ? 'urdu' : ''}">
+            ${isUr
+              ? '<b>طلبہ (34) + فارغین (~50):</b> ۱۴ حفظ، ۱۳ ناظرہ و نورانی قاعدہ، ۷ تجوید + دسویں تک N.I.O.S اسکولنگ<br/><b>امتحانات:</b> ماہانہ عمومی جائزہ (سینئر استاد) + ششماہی اور سالانہ<br/><b>سہولیات:</b> علیحدہ بستر، ۳ وقت کھانا + شام تازہ پھل + ہفتہ وار بریانی، لائبریری، دھلائی و استری، میڈیکل گاڑی، ۲۴ گھنٹے چوکیدار و کیمرے، ہفتہ وار انجمن، اسپورٹس و سالانہ دورہ۔'
+              : '<b>34 Enrolled + ~50 Alumni:</b> 14 Hifz, 13 Nazirah/Qaida, 7 Tajweed + daily Class 1-10 N.I.O.S. modern schooling.<br/><b>Calendar &amp; Exams:</b> 10 Shawwal - 18 Ramadan (11 months); Monthly General Review by Senior Ustad + Half-Yearly &amp; Annual exams.<br/><b>Campus Care:</b> Individual bedding, 3 meals + evening fresh fruit + weekly Biryani, Urdu/English library, laundry caretaker, medical-duty Ustad &amp; vehicle, 24/7 watchman/CCTV, Weekly Anjuman &amp; Sports Day.'}
+          </div>
+        </div>
+        <div class="card" style="border-top:4px solid var(--blue);">
+          <span class="badge-tag blue">${isUr ? 'باوقار تعاون اور مستقبل کے منصوبے' : 'DIGNIFIED ETHOS & PHASE 2 VISION'}</span>
+          <h3 style="margin:8px 0 6px;font-size:16px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${isUr ? 'حضرت تھانویؒ و ہردوئیؒ کا اصول اور اعلیٰ تعلیم کا ہدف' : 'Hazrat Thanwi/Hardoi Ethos & Future Growth'}</h3>
+          <div style="font-size:12.6px;color:var(--muted);line-height:1.6;" class="${isUr ? 'urdu' : ''}">
+            ${isUr
+              ? '<b>مالی تعاون:</b> بغیر سوال و تکلف صرف ضروریات (پروجیکٹر، پرنٹنگ مشین، مستحق طلبہ) کا شفاف اعلان۔ واٹس ایپ: 7760490593 / 7666341815<br/><b>مستقبل کے منصوبے (فیز ۲):</b> عالمیت مع گریجویشن، افتاء، تخصص فی التفسیر والحدیث، عربی و انگریزی ادب، تقابل ادیان، کمپیوٹر لیب، سائنس لیب اور ریسرچ سینٹر۔'
+              : '<b>Voluntary Cooperation (Zero Begging):</b> Simply display genuine campus needs (Projector, Printing Machine, Mustahiq Welfare) for sincere well-wishers via Bank IFSC &amp; WhatsApp (7760490593 / 7666341815).<br/><b>Phase 2 Built-In Ready:</b> Alimiyyat + University Graduation, Ifta, Takhassus fil Tafsir &amp; Hadith, Arabic/English Lit, Comparative Religion, Computer &amp; Science Labs.'}
+          </div>
+        </div>
+      `;
+    }
+
     const portals = window.MAKTAB_PORTALS.portals;
     document.getElementById('overviewPortalsGrid').innerHTML = portals.map(p => `
       <div class="portal-card" data-open-portal="${p.id}">

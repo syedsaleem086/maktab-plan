@@ -109,10 +109,11 @@ body.lang-ur .ltr-keep {
 .brand-logo {
   width: 44px;
   height: 44px;
-  border-radius: 10px;
+  border-radius: 50%;
   border: 2px solid var(--gold-light);
-  object-fit: cover;
-  background: #07392C;
+  object-fit: contain;
+  background: #FFFFFF;
+  padding: 2px;
 }
 
 .brand-title {
