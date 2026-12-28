@@ -1,0 +1,16 @@
+{
+  "name": "Maktab Plan - Interactive Madrasa Enterprise Blueprint",
+  "short_name": "Maktab Plan",
+  "description": "Super easy interactive designs, clickable field dictionary, live 4-portal prototypes, workflows, and 20-day build plan for Jamia Al-Ehsan Madrasa Management System.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#0B4F3E",
+  "icons": [
+    {
+      "src": "assets/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

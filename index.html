@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maktab Plan | Simple Visual Madrasa App Design &amp; Interactive Guide</title>
+  <meta name="description" content="Super easy visual designs, clickable screens, visual field examples, daily workflows, and 20-day plan for Jamia Al-Ehsan Madrasa Management System." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <meta name="theme-color" content="#0B4F3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- TOP BRAND BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="assets/logo.jpg" alt="Jamia Al-Ehsan Logo" class="brand-logo" />
+        <div>
+          <div class="brand-title" data-i18n="brandTitle">Maktab Plan - Simple Visual Madrasa Guide</div>
+          <div class="brand-sub">
+            <span data-i18n="brandSub">Jamia Al-Ehsan &bull; maktab-plan.pages.dev</span>
+            <span class="pill-gold">Easy Visual Plan</span>
+            <span class="pill-gold">20-Day Launch</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btnLang" class="ctrl-btn" title="Switch English / Urdu">EN / اردو</button>
+        <button id="btnBara" class="ctrl-btn" title="Larger easy-to-read text">A+ Larger Text</button>
+        <a href="assets/Madrasa-Management-Enterprise-Blueprint-v2.pdf" target="_blank" rel="noopener" class="ctrl-btn" title="Open Printable PDF Guide">Printable PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 6 SIMPLE NON-TECHNICAL TABS -->
+  <nav class="nav-strip" aria-label="Plan Sections">
+    <div class="nav-inner" id="mainTabs">
+      <button class="tab-btn active" data-tab="overview"><span class="tab-num">1</span> <span data-i18n="tabOverview">Simple Overview</span></button>
+      <button class="tab-btn" data-tab="designs"><span class="tab-num">2</span> <span data-i18n="tabDesigns">Try Live Screens</span></button>
+      <button class="tab-btn" data-tab="database"><span class="tab-num">3</span> <span data-i18n="tabDatabase">Visual Field Designs</span></button>
+      <button class="tab-btn" data-tab="workflows"><span class="tab-num">4</span> <span data-i18n="tabWorkflows">How Daily Life Works</span></button>
+      <button class="tab-btn" data-tab="build"><span class="tab-num">5</span> <span data-i18n="tabBuild">20-Day Launch Plan</span></button>
+      <button class="tab-btn" data-tab="research"><span class="tab-num">6</span> <span data-i18n="tabResearch">Why Ours Is Best</span></button>
+    </div>
+  </nav>
+
+  <main class="main">
+
+    <!-- TAB 1: SIMPLE VISUAL OVERVIEW -->
+    <section id="panel-overview" class="tab-panel active">
+      <div class="hero">
+        <div>
+          <span class="pill-gold">EASY VISUAL PLAN FOR MUFTI FAISAL SAHAB, SALEEM BHAI &amp; ZIYA BHAI</span>
+          <h1 data-i18n="heroTitle">See Exactly How the Madrasa App Will Look and Work - Zero Technical Jargon</h1>
+          <p data-i18n="heroDesc">
+            Look at real visual designs of all 4 screens, tap buttons to try how teachers and parents will use it every day, and see every form field as a clear picture instead of confusing code.
+          </p>
+          <div class="cta-row">
+            <button class="btn btn-gold" data-jump-tab="database" data-i18n="ctaFields">See Visual Field Designs</button>
+            <button class="btn btn-ghost" data-jump-tab="designs" data-i18n="ctaScreens">Try Live Interactive Screens</button>
+            <button class="btn btn-ghost" data-jump-tab="build" data-i18n="ctaPlan">See 20-Day Plan</button>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-val">4 Easy Portals</div>
+            <div class="stat-lbl">Public, Mohtamim, Ustad &amp; Parent (Zero Student Phones)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">100% Visual</div>
+            <div class="stat-lbl">Picture-first screen &amp; form designs anyone can understand</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">Shariah Safe</div>
+            <div class="stat-lbl">Strict Zakat protection + Niswan Purdah privacy shield</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">20 Days</div>
+            <div class="stat-lbl">Complete design sign-off, build, testing &amp; launch</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="no-student-banner">
+        <strong style="font-size:18px;">!</strong>
+        <div>
+          <strong data-i18n="noStudentTitle">Important Rule: NO Student Mobile App</strong> -
+          <span data-i18n="noStudentDesc">Students do not carry mobile phones in the Madrasa. Teachers record lessons in 4 minutes, Parents get easy Urdu voice updates on WhatsApp, and Students get simple Rs.30 ID cards and weekly classroom celebration charts.</span>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <div>
+          <h2 data-i18n="fourPortalsHead">The 4 Parts of the System (Click Any Picture to Try It Live)</h2>
+          <p data-i18n="fourPortalsSub">Every person only sees their own simple screen - clean, calm, and easy to use.</p>
+        </div>
+      </div>
+      <div id="overviewPortalsGrid" class="grid-4"></div>
+
+      <div class="sec-head">
+        <div>
+          <h2 data-i18n="storyHead">6 Key Features Explained With Pictures</h2>
+          <p data-i18n="storySub">Each picture explains one important part of Jamia life in 3 simple steps.</p>
+        </div>
+      </div>
+      <div id="overviewStoryGrid" class="grid-3"></div>
+    </section>
+
+    <!-- TAB 2: TRY LIVE INTERACTIVE SCREENS -->
+    <section id="panel-designs" class="tab-panel">
+      <div class="proto-toolbar">
+        <div>
+          <div style="font-size:11.5px;font-weight:800;color:var(--emerald);text-transform:uppercase;margin-bottom:5px;">Step 1: Pick Who Is Using the App</div>
+          <div id="protoPortalPills" class="portal-pills"></div>
+        </div>
+        <button id="btnXray" class="xray-toggle">Highlight Clickable Parts: ON</button>
+      </div>
+
+      <div class="screen-bar">
+        <div>
+          <div style="font-size:11.5px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:5px;">Step 2: Pick a Screen to Try</div>
+          <div id="protoScreenPills" class="screen-pills"></div>
+        </div>
+        <div id="protoScreenHint" class="badge-tag gold">Tap any button, box, or Quran word to try it and see how it works!</div>
+      </div>
+
+      <div class="proto-layout">
+        <div id="protoDeviceStage" class="device-stage xray-on"></div>
+        <aside id="protoInspector" class="inspector-panel"></aside>
+      </div>
+    </section>
+
+    <!-- TAB 3: VISUAL FIELD DESIGNS (PICTURES OF EVERY FORM & FIELD - NOT CODE NAMES!) -->
+    <section id="panel-database" class="tab-panel">
+      <div class="sec-head">
+        <div>
+          <h2 data-i18n="vfHead">Visual Field Designs (See How Every Form &amp; Button Actually Looks)</h2>
+          <p data-i18n="vfSub">Instead of confusing technical field names, look at the actual visual picture and ready-to-use design of every section across all 4 portals.</p>
+        </div>
+        <div id="vfGroupPills" class="portal-pills"></div>
+      </div>
+
+      <!-- 4 BIG VISUAL SCREEN DESIGN GALLERY + VISUAL COMPONENT CARDS -->
+      <div id="visualFieldGallery"></div>
+
+      <!-- OPTIONAL COLLAPSED DEVELOPER VIEW -->
+      <div class="dev-drawer">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <div>
+            <strong style="color:var(--emerald-dark);font-size:15px;">For Engineers &amp; Developers Only (Optional Technical Reference)</strong>
+            <div style="font-size:12.5px;color:var(--muted);">Need exact database table names, column types, and SQL schemas? Expand this section anytime.</div>
+          </div>
+          <button type="button" id="btnToggleDevDb" class="btn btn-outline btn-sm">Show Technical Database &amp; SQL (28 Tables)</button>
+        </div>
+        <div id="devDbSection" style="display:none;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);">
+          <div class="filter-bar">
+            <input id="dbSearch" type="search" class="search-input" placeholder="Search technical tables or columns (e.g. zakat, sabaq, otp, purdah)..." />
+            <div id="dbDomainPills" class="portal-pills"></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+            <div id="dbPortalPills" class="screen-pills"></div>
+            <span id="dbCountBadge" class="badge-tag em">28 Tables</span>
+          </div>
+          <div id="dbTablesContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: HOW DAILY LIFE WORKS (SIMPLE STEP-BY-STEP STORIES + ZAKAT SAFETY TEST) -->
+    <section id="panel-workflows" class="tab-panel">
+      <div class="sec-head">
+        <div>
+          <h2>How Daily Madrasa Life Works (Step-by-Step in Plain Words)</h2>
+          <p>Pick any real-life situation below and click "Next Step" to follow what happens from start to finish.</p>
+        </div>
+      </div>
+      <div id="wfSelectorPills" class="portal-pills" style="margin-bottom:14px;"></div>
+      <div id="wfStage" class="card"></div>
+
+      <!-- SIMPLE SHARIAH ZAKAT SAFETY TESTER -->
+      <div class="firewall-box">
+        <div class="sec-head" style="margin-top:0;">
+          <div>
+            <h2>Try the Automatic Zakat Shariah Safety Lock</h2>
+            <p>Test different choices below to see how the system automatically protects Zakat money from ever being spent in the wrong place.</p>
+          </div>
+          <span class="badge-tag gold">Hanafi Zakat Protection</span>
+        </div>
+        <div class="grid-3">
+          <div class="mock-card">
+            <label class="mock-label">1. Which Donation Box?</label>
+            <select id="fwFund" class="mock-input">
+              <option value="zakat">Zakat Box (Separate Bank A)</option>
+              <option value="fitrana">Fitrana Box (Separate Bank A)</option>
+              <option value="lillah">Lillah / General Chanda (Bank B)</option>
+              <option value="waqf">Building / Waqf Fund (Bank C)</option>
+            </select>
+          </div>
+          <div class="mock-card">
+            <label class="mock-label">2. What Are We Paying For?</label>
+            <select id="fwTarget" class="mock-input">
+              <option value="mustahiq_student">Poor / Orphan Student Food &amp; Books</option>
+              <option value="ustad_salary">Teacher Salary or Electricity Bill</option>
+              <option value="construction">New Classroom Building Construction</option>
+            </select>
+          </div>
+          <div class="mock-card">
+            <label class="mock-label">3. Shariah Safety Checks</label>
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:6px;cursor:pointer;">
+              <input type="checkbox" id="fwSayyid" /> Is the student Sayyid / Banu Hashim?
+            </label>
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;">
+              <input type="checkbox" id="fwTamleek" checked /> Signed Tamleek Permission Form Active?
+            </label>
+          </div>
+        </div>
+        <div id="fwResult" class="fw-result allow"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: 20-DAY LAUNCH PLAN -->
+    <section id="panel-build" class="tab-panel">
+      <div class="sec-head">
+        <div>
+          <h2>20-Day Launch Plan (From Approval to Ready App)</h2>
+          <p>A clear, step-by-step 20-day schedule. Leadership can click items below to tick them off as each step is approved.</p>
+        </div>
+        <div id="buildProgressBadge" class="badge-tag em">0 / 0 Completed</div>
+      </div>
+      <div id="buildRoadmapContainer"></div>
+      <details class="dev-drawer" style="margin-top:16px;">
+        <summary style="cursor:pointer;font-weight:800;color:var(--emerald-dark);font-size:14.5px;">For Engineers: Technology Stack &amp; Setup Overview (Click to Expand)</summary>
+        <div id="buildStackGrid" class="grid-3" style="margin-top:14px;"></div>
+      </details>
+    </section>
+
+    <!-- TAB 6: WHY OURS IS BEST (230 APPS STUDIED) -->
+    <section id="panel-research" class="tab-panel">
+      <div class="sec-head">
+        <div>
+          <h2>Why This Design Is Better Than Existing Apps (230 Real Apps Tested)</h2>
+          <p>We installed and studied 230 real Madrasa, Islamic, School, and Tuition apps so we could include every great idea and avoid every mistake.</p>
+        </div>
+        <input id="upgSearch" type="search" class="search-input" style="max-width:340px;" placeholder="Search improvements (e.g. undo, zakat, voice, hostel)..." />
+      </div>
+      <div id="competitorBugsGrid" class="grid-2" style="margin-bottom:18px;"></div>
+      <div id="upgradesGrid" class="grid-3"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div><strong>Maktab Plan (maktab-plan.pages.dev)</strong> &bull; Jamia Al-Ehsan Simple Visual Madrasa Blueprint</div>
+    <div>Arabic: <code>AlQuran Neo v5x1</code> &bull; Urdu: <code>Jameel Noori Nastaleeq</code> &bull; Made for Mufti Faisal Sahab, Saleem Bhai &amp; Ziya Bhai</div>
+  </footer>
+
+  <!-- MODULAR DATA & APP SCRIPTS -->
+  <script src="js/data_portals.js"></script>
+  <script src="js/data_fields_db.js"></script>
+  <script src="js/data_workflows.js"></script>
+  <script src="js/ui_prototype.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
