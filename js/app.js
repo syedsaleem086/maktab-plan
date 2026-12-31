@@ -89,9 +89,9 @@
           descUr: 'حضرت تھانویؒ و ہردوئیؒ کے اصول کے مطابق: صرف مدرسے کی حقیقی ضروریات (پروجیکٹر، پرنٹنگ مشین، مستحق طلبہ) شفاف انداز میں پیش کی جاتی ہیں۔',
           visual: `
             <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;font-size:11.5px;">
-              <div style="background:#FFFBEB;border:1.5px solid #C6922E;border-radius:8px;padding:8px 4px;"><b style="color:#92400E;display:block;">Zakat</b><span style="font-size:10px;color:#64748B;">Mustahiq A</span></div>
-              <div style="background:#ECFDF5;border:1.5px solid #0B4F3E;border-radius:8px;padding:8px 4px;"><b style="color:#0B4F3E;display:block;">Needs List</b><span style="font-size:10px;color:#64748B;">Projector/Print</span></div>
-              <div style="background:#EFF6FF;border:1.5px solid #1E3A8A;border-radius:8px;padding:8px 4px;"><b style="color:#1E3A8A;display:block;">Future Labs</b><span style="font-size:10px;color:#64748B;">Waqf Bank C</span></div>
+              <div style="background:#FFFBEB;border:1.5px solid #C6922E;border-radius:8px;padding:8px 4px;"><b style="color:#784B00;display:block;">Zakat</b><span style="font-size:10px;color:#475569;">Mustahiq A</span></div>
+              <div style="background:#ECFDF5;border:1.5px solid #0B4F3E;border-radius:8px;padding:8px 4px;"><b style="color:#0B4F3E;display:block;">Needs List</b><span style="font-size:10px;color:#475569;">Projector/Print</span></div>
+              <div style="background:#EFF6FF;border:1.5px solid #1E3A8A;border-radius:8px;padding:8px 4px;"><b style="color:#1E3A8A;display:block;">Future Labs</b><span style="font-size:10px;color:#475569;">Waqf Bank C</span></div>
             </div>`
         },
         {
@@ -134,9 +134,9 @@
           descUr: 'جب کوئی طالب علم رخصت پر جائے تو باورچی خانے میں ۳ وقت کے کھانے اور شام کے تازہ پھل کی گنتی خودکار درست ہو جاتی ہے۔',
           visual: `
             <div style="display:flex;align-items:center;justify-content:space-between;background:#FFFBEB;border:1px solid #FDE68A;border-radius:8px;padding:9px;font-size:12px;">
-              <div><b style="color:#0B4F3E;font-size:15px;">34</b><div style="font-size:10.5px;color:#64748B;">Residential Boys</div></div>
-              <span style="font-weight:800;color:#C6922E;">&rarr;</span>
-              <div style="text-align:right;"><b style="color:#92400E;font-size:14px;">3 Meals + Fruit</b><div style="font-size:10.5px;color:#64748B;">Auto Bawarchi Sync</div></div>
+              <div><b style="color:#0B4F3E;font-size:15px;">34</b><div style="font-size:10.5px;color:#475569;">Residential Boys</div></div>
+              <span style="font-weight:800;color:#784B00;">&rarr;</span>
+              <div style="text-align:right;"><b style="color:#784B00;font-size:14px;">3 Meals + Fruit</b><div style="font-size:10.5px;color:#475569;">Auto Bawarchi Sync</div></div>
             </div>`
         },
         {
@@ -146,7 +146,7 @@
           descUr: 'فوری ادویات، کلینک یا اسپتال لے جانے کے لیے مدرسے کی گاڑی کا ریکارڈ اور چوکیدار کی حاضری محفوظ رہتی ہے۔',
           visual: `
             <div style="background:#F8FAFC;border:1px solid #CBD5E1;border-radius:8px;padding:8px;font-size:11.5px;">
-              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><b>Watchman + CCTV: Active</b><span style="color:#059669;font-weight:800;">34/34 Safe</span></div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;"><b>Watchman + CCTV: Active</b><span style="color:#045B40;font-weight:800;">34/34 Safe</span></div>
               <div style="color:#475569;font-size:11px;">First-Aid Stock OK &bull; Clinic Vehicle Ready &bull; Laundry Roster OK</div>
             </div>`
         }
@@ -227,7 +227,7 @@
           desc: 'Parents simply tap or type 1 (Heard It), 2 (Listen Audio), 3 (Approve Leave), or 4 (Pay Fee). No password or training needed!',
           descUr: 'والدین صرف واٹس ایپ پر ۱ (سن لیا)، ۲ (آڈیو سنیں)، ۳ (رخصت منظوری) یا ۴ (فیس) دبا کر سارا کام کر لیتے ہیں۔',
           visual: `
-            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px;text-align:center;font-size:10.5px;">
+            <div class="vf-wa-4grid">
               <div style="background:#D9FDD3;border:1px solid #86EFAC;border-radius:7px;padding:6px 2px;"><b>1</b><br/>Confirm</div>
               <div style="background:#D9FDD3;border:1px solid #86EFAC;border-radius:7px;padding:6px 2px;"><b>2</b><br/>Audio</div>
               <div style="background:#D9FDD3;border:1px solid #86EFAC;border-radius:7px;padding:6px 2px;"><b>3</b><br/>Leave</div>
@@ -249,6 +249,30 @@
     }
   ];
 
+  const CHECKS_STORAGE_KEY = 'maktab_plan_checks_v1';
+  function safeLoadChecks() {
+    try {
+      if (typeof localStorage === 'undefined' || !localStorage) return new Set();
+      const raw = localStorage.getItem(CHECKS_STORAGE_KEY);
+      if (!raw) return new Set();
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) return new Set(parsed.filter(x => typeof x === 'string'));
+      if (parsed && typeof parsed === 'object' && Array.isArray(parsed.checked)) {
+        return new Set(parsed.checked.filter(x => typeof x === 'string'));
+      }
+    } catch (_) { }
+    return new Set();
+  }
+  function safeSaveChecks(setObj) {
+    try {
+      if (typeof localStorage === 'undefined' || !localStorage) return false;
+      localStorage.setItem(CHECKS_STORAGE_KEY, JSON.stringify([...setObj]));
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   let curLang = 'en';
   let curWfId = null;
   let curWfStep = 0;
@@ -256,8 +280,8 @@
   let curDbDomain = 'all';
   let curDbPortal = 'all';
   let devDbOpen = false;
-  let expandedTables = new Set(['students_enrollment', 'hifz_daily_logs', 'zakat_tamleek_deeds']);
-  let checkedItems = new Set(JSON.parse(localStorage.getItem('maktab_plan_checks_v1') || '[]'));
+  let expandedTables = new Set(['students_enrollment', 'hifz_daily_logs', 'zakat_tamleek_firewall']);
+  let checkedItems = safeLoadChecks();
 
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -283,24 +307,47 @@
   }
 
   function switchTab(tabId) {
-    document.querySelectorAll('#mainTabs .tab-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-tab') === tabId));
+    document.querySelectorAll('#mainTabs .tab-btn').forEach(b => {
+      const isActive = b.getAttribute('data-tab') === tabId;
+      b.classList.toggle('active', isActive);
+      b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+    });
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + tabId));
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  }
+
+  function syncStickyHeaderVars() {
+    const topbar = document.querySelector('.topbar');
+    const nav = document.querySelector('.nav-strip');
+    if (topbar) document.documentElement.style.setProperty('--topbar-h', topbar.offsetHeight + 'px');
+    if (nav) document.documentElement.style.setProperty('--nav-h', nav.offsetHeight + 'px');
   }
 
   function applyLang() {
-    document.body.classList.toggle('lang-ur', curLang === 'ur');
+    const isUr = curLang === 'ur';
+    document.documentElement.lang = isUr ? 'ur' : 'en';
+    document.documentElement.dir = isUr ? 'rtl' : 'ltr';
+    document.body.classList.toggle('lang-ur', isUr);
     const dict = I18N[curLang];
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const k = el.getAttribute('data-i18n');
-      if (dict[k]) el.innerHTML = dict[k];
+      if (dict[k]) {
+        el.innerHTML = dict[k];
+        el.classList.toggle('ur-text', isUr);
+      }
     });
-    document.getElementById('btnLang').classList.toggle('active', curLang === 'ur');
+    const btnLang = document.getElementById('btnLang');
+    if (btnLang) {
+      btnLang.classList.toggle('active', isUr);
+      btnLang.setAttribute('aria-pressed', isUr ? 'true' : 'false');
+    }
     renderOverview();
     renderVisualFieldDesigns();
     renderWorkflows();
     renderBuildPlan();
     if (window.MAKTAB_PROTOTYPE) window.MAKTAB_PROTOTYPE.render();
+    requestAnimationFrame(syncStickyHeaderVars);
   }
 
   /* TAB 1: SIMPLE VISUAL OVERVIEW + REAL MARKAZUL QURAN PROFILE */
@@ -312,7 +359,7 @@
         <div class="card" style="border-top:4px solid var(--emerald);">
           <span class="badge-tag em">${isUr ? 'تعارف اور انتظامیہ (قیام 2013)' : 'IDENTITY & SHURA (EST. 2013)'}</span>
           <h3 style="margin:8px 0 6px;font-size:16px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${isUr ? 'مدرسہ مرکز القرآن والسنہ (اقامتی کیمپس)' : 'Madrasa Markazul Quran Was Sunnah'}</h3>
-          <div style="font-size:12.6px;color:var(--muted);line-height:1.6;" class="${isUr ? 'urdu' : ''}">
+          <div style="font-size:12.6px;color:var(--muted);" class="${isUr ? 'urdu' : ''}">
             ${isUr
               ? '<b>بانی و سرپرست:</b> حضرت مولانا سید محمد طلحہ صاحب قاسمی نقشبندی مجددی دامت برکاتہم<br/><b>مرکزی ٹیم:</b> مفتی ابو بریرہ فیصل صاحب، حاجی یوسف صاحب، مفتی محمد صہیب صاحب، مولانا زبیر احمد صاحب، حضرت مولانا عبدالباسط صاحب، جناب شہباز بھائی<br/><b>پتہ:</b> خانقاہ دار الاحسان، قبا کالونی، گڈپا ہلی، سولی بیلے، ہوسکوٹے، بنگلور 562129'
               : '<b>Patron:</b> Hazrat Maulana Syed Muhammad Talha Sahab Qasmi Naqshbandi Mujaddidi (D.B.)<br/><b>Core Shura:</b> Mufti Abu Burairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab, Maulana Zubair Ahmad Sahab, Hazrat Maulana Abdul Basit Sahab &amp; Janab Shahbaz Bhai.<br/><b>Campus:</b> Khanqah Darul Ehsan, Quba Colony, Giddappanahalli, Sulibele, Hoskote, Bengaluru 562129.'}
@@ -321,7 +368,7 @@
         <div class="card" style="border-top:4px solid var(--gold);">
           <span class="badge-tag gold">${isUr ? 'موجودہ تعلیمی و اقامتی نظام' : 'CURRENT OFFLINE CAMPUS (34 STUDENTS)'}</span>
           <h3 style="margin:8px 0 6px;font-size:16px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${isUr ? 'دینی تعلیم + N.I.O.S دسویں + مکمل اقامتی سہولیات' : 'Deeni + N.I.O.S. Class 1-10 & Physical Facilities'}</h3>
-          <div style="font-size:12.6px;color:var(--muted);line-height:1.6;" class="${isUr ? 'urdu' : ''}">
+          <div style="font-size:12.6px;color:var(--muted);" class="${isUr ? 'urdu' : ''}">
             ${isUr
               ? '<b>طلبہ (34) + فارغین (~50):</b> ۱۴ حفظ، ۱۳ ناظرہ و نورانی قاعدہ، ۷ تجوید + دسویں تک N.I.O.S اسکولنگ<br/><b>امتحانات:</b> ماہانہ عمومی جائزہ (سینئر استاد) + ششماہی اور سالانہ<br/><b>سہولیات:</b> علیحدہ بستر، ۳ وقت کھانا + شام تازہ پھل + ہفتہ وار بریانی، لائبریری، دھلائی و استری، میڈیکل گاڑی، ۲۴ گھنٹے چوکیدار و کیمرے، ہفتہ وار انجمن، اسپورٹس و سالانہ دورہ۔'
               : '<b>34 Enrolled + ~50 Alumni:</b> 14 Hifz, 13 Nazirah/Qaida, 7 Tajweed + daily Class 1-10 N.I.O.S. modern schooling.<br/><b>Calendar &amp; Exams:</b> 10 Shawwal - 18 Ramadan (11 months); Monthly General Review by Senior Ustad + Half-Yearly &amp; Annual exams.<br/><b>Campus Care:</b> Individual bedding, 3 meals + evening fresh fruit + weekly Biryani, Urdu/English library, laundry caretaker, medical-duty Ustad &amp; vehicle, 24/7 watchman/CCTV, Weekly Anjuman &amp; Sports Day.'}
@@ -330,7 +377,7 @@
         <div class="card" style="border-top:4px solid var(--blue);">
           <span class="badge-tag blue">${isUr ? 'باوقار تعاون اور مستقبل کے منصوبے' : 'DIGNIFIED ETHOS & PHASE 2 VISION'}</span>
           <h3 style="margin:8px 0 6px;font-size:16px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${isUr ? 'حضرت تھانویؒ و ہردوئیؒ کا اصول اور اعلیٰ تعلیم کا ہدف' : 'Hazrat Thanwi/Hardoi Ethos & Future Growth'}</h3>
-          <div style="font-size:12.6px;color:var(--muted);line-height:1.6;" class="${isUr ? 'urdu' : ''}">
+          <div style="font-size:12.6px;color:var(--muted);" class="${isUr ? 'urdu' : ''}">
             ${isUr
               ? '<b>مالی تعاون:</b> بغیر سوال و تکلف صرف ضروریات (پروجیکٹر، پرنٹنگ مشین، مستحق طلبہ) کا شفاف اعلان۔ واٹس ایپ: 7760490593 / 7666341815<br/><b>مستقبل کے منصوبے (فیز ۲):</b> عالمیت مع گریجویشن، افتاء، تخصص فی التفسیر والحدیث، عربی و انگریزی ادب، تقابل ادیان، کمپیوٹر لیب، سائنس لیب اور ریسرچ سینٹر۔'
               : '<b>Voluntary Cooperation (Zero Begging):</b> Simply display genuine campus needs (Projector, Printing Machine, Mustahiq Welfare) for sincere well-wishers via Bank IFSC &amp; WhatsApp (7760490593 / 7666341815).<br/><b>Phase 2 Built-In Ready:</b> Alimiyyat + University Graduation, Ifta, Takhassus fil Tafsir &amp; Hadith, Arabic/English Lit, Comparative Religion, Computer &amp; Science Labs.'}
@@ -341,18 +388,18 @@
 
     const portals = window.MAKTAB_PORTALS.portals;
     document.getElementById('overviewPortalsGrid').innerHTML = portals.map(p => `
-      <div class="portal-card" data-open-portal="${p.id}">
-        <img src="${PORTAL_DESIGN_IMG[p.id]}" alt="${esc(p.name)} Visual Design" class="portal-card-thumb" loading="lazy" />
+      <div class="portal-card" role="button" tabindex="0" data-open-portal="${esc(p.id)}">
+        <img src="${esc(PORTAL_DESIGN_IMG[p.id] || '')}" alt="${esc(p.name)} Visual Design" class="portal-card-thumb" width="1344" height="756" loading="lazy" decoding="async" />
         <div class="portal-card-inner">
           <div>
             <span class="portal-badge">${esc(p.badge)} &bull; ${p.device === 'web' ? 'Web Screen' : 'Mobile App'}</span>
             <h3 class="${isUr ? 'urdu' : ''}">${esc(isUr ? p.nameUr : p.name)}</h3>
-            <div style="font-size:11.5px;font-weight:700;color:var(--gold);margin-bottom:6px;">${esc(isUr ? p.audienceUr : p.audience)}</div>
+            <div class="${isUr ? 'urdu' : ''}" style="font-size:11.5px;font-weight:700;color:var(--gold-text);margin-bottom:6px;">${esc(isUr ? p.audienceUr : p.audience)}</div>
             <p class="${isUr ? 'urdu' : ''}">${esc(isUr ? p.summaryUr : p.summary)}</p>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--line);">
             <span class="badge-tag em">${p.screens.length} Live Screens</span>
-            <span style="font-size:12.5px;font-weight:800;color:var(--emerald);">${isUr ? 'آزمائیں' : 'Try Live ->'}</span>
+            <span class="${isUr ? 'urdu' : ''}" style="font-size:12.5px;font-weight:800;color:var(--emerald);">${isUr ? 'آزمائیں' : 'Try Live ->'}</span>
           </div>
         </div>
       </div>
@@ -361,7 +408,7 @@
     const stories = window.MAKTAB_WORKFLOWS.storyCards;
     document.getElementById('overviewStoryGrid').innerHTML = stories.map(st => `
       <article class="story-card">
-        <img src="${esc(st.img)}" alt="${esc(st.title)}" class="story-img" loading="lazy" />
+        <img src="${esc(st.img)}" alt="${esc(st.title)}" class="story-img" width="1344" height="756" loading="lazy" decoding="async" />
         <div class="story-body">
           <span class="story-tag">${esc(st.tag)}</span>
           <h3 class="${isUr ? 'urdu' : ''}">${esc(isUr ? st.titleUr : st.title)}</h3>
@@ -399,12 +446,12 @@
     document.getElementById('visualFieldGallery').innerHTML = list.map(sec => `
       <section class="vf-section">
         <div class="vf-banner-grid">
-          <img src="${sec.img}" alt="${esc(sec.title)}" class="vf-design-photo" loading="lazy" />
+          <img src="${esc(sec.img)}" alt="${esc(sec.title)}" class="vf-design-photo" width="1344" height="756" loading="lazy" decoding="async" />
           <div>
             <span class="portal-badge">${esc(sec.badge)}</span>
             <h3 style="margin:4px 0 8px;font-size:21px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${esc(isUr ? sec.titleUr : sec.title)}</h3>
             <p style="margin:0 0 14px;font-size:14px;color:var(--muted);" class="${isUr ? 'urdu' : ''}">${esc(isUr ? sec.summaryUr : sec.summary)}</p>
-            <button type="button" class="btn btn-emerald btn-sm" data-open-portal="${sec.id}">
+            <button type="button" class="btn btn-emerald btn-sm" data-open-portal="${esc(sec.id)}">
               ${isUr ? 'اس اسکرین کو خود کلک کر کے آزمائیں' : 'Try This Portal Interactively ->'}
             </button>
           </div>
@@ -431,7 +478,7 @@
     if (curWfStep >= wf.steps.length) curWfStep = 0;
 
     document.getElementById('wfSelectorPills').innerHTML = wfs.map((w, idx) => `
-      <button type="button" class="pill-btn ${w.id === wf.id ? 'active' : ''}" data-wf-id="${w.id}">
+      <button type="button" class="pill-btn ${w.id === wf.id ? 'active' : ''} ${isUr ? 'urdu' : ''}" data-wf-id="${esc(w.id)}">
         ${idx + 1}. ${esc(isUr ? w.titleUr : w.title)}
       </button>
     `).join('');
@@ -448,10 +495,10 @@
 
       <div class="wf-steps-row">
         ${wf.steps.map((s, idx) => `
-          <div class="wf-step-card ${idx === curWfStep ? 'active' : ''}" data-wf-step="${idx}">
+          <div class="wf-step-card ${idx === curWfStep ? 'active' : ''}" role="button" tabindex="0" aria-pressed="${idx === curWfStep ? 'true' : 'false'}" data-wf-step="${idx}">
             <div class="wf-step-num">${s.stepNum}</div>
-            <div style="font-size:11px;font-weight:800;color:var(--gold);text-transform:uppercase;">${esc(s.actor)}</div>
-            <div style="font-size:13px;font-weight:800;margin-top:3px;color:var(--ink);">${esc(isUr ? s.titleUr : s.title)}</div>
+            <div style="font-size:11px;font-weight:800;color:var(--gold-text);text-transform:uppercase;">${esc(s.actor)}</div>
+            <div class="${isUr ? 'urdu' : ''}" style="font-size:13px;font-weight:800;margin-top:3px;color:var(--ink);">${esc(isUr ? s.titleUr : s.title)}</div>
           </div>
         `).join('')}
       </div>
@@ -518,6 +565,7 @@
     }
 
     out.className = 'fw-result ' + (allowed ? 'allow' : 'block');
+    out.setAttribute('aria-live', allowed ? 'polite' : 'assertive');
     out.textContent = reason;
   }
 
@@ -560,7 +608,7 @@
       const open = q.length > 0 || expandedTables.has(t.table);
       return `
         <div class="db-table-card">
-          <div class="db-table-head" data-toggle-table="${esc(t.table)}">
+          <div class="db-table-head" role="button" tabindex="0" aria-expanded="${open ? 'true' : 'false'}" data-toggle-table="${esc(t.table)}">
             <div>
               <span class="badge-tag em">${esc(domain.name)}</span>
               <span class="code-pill" style="margin-left:6px;">${esc(t.table)}</span>
@@ -637,8 +685,8 @@
             ${sp.checklist.map(c => {
               const done = checkedItems.has(c.id);
               return `
-                <div class="check-item ${done ? 'done' : ''}" data-check-id="${esc(c.id)}">
-                  <input type="checkbox" ${done ? 'checked' : ''} style="margin-top:3px;pointer-events:none;" />
+                <div class="check-item ${done ? 'done' : ''}" role="checkbox" tabindex="0" aria-checked="${done ? 'true' : 'false'}" data-check-id="${esc(c.id)}">
+                  <input type="checkbox" tabindex="-1" aria-hidden="true" ${done ? 'checked' : ''} style="margin-top:3px;pointer-events:none;" />
                   <div style="font-size:12.8px;">
                     <strong>${esc(c.text)}</strong>
                     <div style="font-size:11px;color:var(--muted);">Responsible: ${esc(c.owner)}</div>
@@ -682,18 +730,44 @@
   }
 
   function wireGlobalEvents() {
-    document.getElementById('mainTabs').addEventListener('click', e => {
+    const tabsWrap = document.getElementById('mainTabs');
+    tabsWrap.addEventListener('click', e => {
       const btn = e.target.closest('[data-tab]');
       if (btn) switchTab(btn.getAttribute('data-tab'));
+    });
+    tabsWrap.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft' && e.key !== 'Home' && e.key !== 'End') return;
+      const tabs = Array.from(tabsWrap.querySelectorAll('[role="tab"]'));
+      const curIdx = tabs.indexOf(document.activeElement);
+      if (curIdx < 0) return;
+      e.preventDefault();
+      const rtl = document.documentElement.dir === 'rtl';
+      let nextIdx = curIdx;
+      if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = tabs.length - 1;
+      else if (e.key === 'ArrowRight') nextIdx = (curIdx + (rtl ? -1 : 1) + tabs.length) % tabs.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (curIdx + (rtl ? 1 : -1) + tabs.length) % tabs.length;
+      tabs[nextIdx].focus();
+      switchTab(tabs[nextIdx].getAttribute('data-tab'));
     });
 
     document.getElementById('btnToggleDevDb').addEventListener('click', () => {
       devDbOpen = !devDbOpen;
       document.getElementById('devDbSection').style.display = devDbOpen ? 'block' : 'none';
-      document.getElementById('btnToggleDevDb').textContent = devDbOpen
+      const toggleBtn = document.getElementById('btnToggleDevDb');
+      toggleBtn.setAttribute('aria-expanded', devDbOpen ? 'true' : 'false');
+      toggleBtn.textContent = devDbOpen
         ? 'Hide Technical Database & SQL'
         : 'Show Technical Database & SQL (28 Tables)';
       if (devDbOpen) renderDatabase();
+    });
+
+    document.body.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const el = e.target && e.target.closest('[data-open-portal], [data-wf-step], [data-toggle-table], [data-check-id]');
+      if (!el || /^(BUTTON|A|INPUT|SELECT|TEXTAREA)$/.test(el.tagName)) return;
+      e.preventDefault();
+      el.click();
     });
 
     document.body.addEventListener('click', e => {
@@ -757,7 +831,7 @@
         const cid = chk.getAttribute('data-check-id');
         if (checkedItems.has(cid)) checkedItems.delete(cid);
         else checkedItems.add(cid);
-        localStorage.setItem('maktab_plan_checks_v1', JSON.stringify([...checkedItems]));
+        safeSaveChecks(checkedItems);
         renderBuildPlan();
         return;
       }
@@ -769,8 +843,10 @@
     });
 
     document.getElementById('btnBara').addEventListener('click', e => {
-      document.body.classList.toggle('bara-font');
-      e.target.classList.toggle('active', document.body.classList.contains('bara-font'));
+      const isBara = document.body.classList.toggle('bara-font');
+      e.target.classList.toggle('active', isBara);
+      e.target.setAttribute('aria-pressed', isBara ? 'true' : 'false');
+      requestAnimationFrame(syncStickyHeaderVars);
     });
 
     ['fwFund', 'fwTarget', 'fwSayyid', 'fwTamleek'].forEach(id => {
@@ -779,6 +855,17 @@
 
     document.getElementById('dbSearch').addEventListener('input', renderDatabase);
     document.getElementById('upgSearch').addEventListener('input', renderResearch);
+  }
+
+  function registerServiceWorker() {
+    if ('serviceWorker' in navigator && (location.protocol === 'http:' || location.protocol === 'https:')) {
+      navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(reg => {
+        if (!reg) return;
+        if (reg.waiting) {
+          try { reg.waiting.postMessage({ type: 'SKIP_WAITING' }); } catch (_) { }
+        }
+      }).catch(() => { });
+    }
   }
 
   document.addEventListener('DOMContentLoaded', () => {
@@ -790,5 +877,15 @@
     updateZakatFirewall();
     renderBuildPlan();
     renderResearch();
+    syncStickyHeaderVars();
+    window.addEventListener('resize', syncStickyHeaderVars);
+    if (typeof ResizeObserver === 'function') {
+      const ro = new ResizeObserver(syncStickyHeaderVars);
+      const topbar = document.querySelector('.topbar');
+      const nav = document.querySelector('.nav-strip');
+      if (topbar) ro.observe(topbar);
+      if (nav) ro.observe(nav);
+    }
+    registerServiceWorker();
   });
 })();

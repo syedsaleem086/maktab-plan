@@ -37,7 +37,7 @@
     const isUr = getLang() === 'ur';
     const pWrap = document.getElementById('protoPortalPills');
     pWrap.innerHTML = portals.map(p => `
-      <button class="pill-btn ${p.id === state.portalId ? 'active' : ''}" data-select-portal="${p.id}">
+      <button type="button" class="pill-btn ${p.id === state.portalId ? 'active' : ''} ${isUr ? 'urdu' : ''}" data-select-portal="${esc(p.id)}">
         ${esc(p.badge)}: ${esc(isUr ? p.nameUr : p.name)}
       </button>
     `).join('');
@@ -49,7 +49,7 @@
 
     const sWrap = document.getElementById('protoScreenPills');
     sWrap.innerHTML = curPortal.screens.map(s => `
-      <button class="screen-btn ${s.id === state.screenId ? 'active' : ''}" data-select-screen="${s.id}">
+      <button type="button" class="screen-btn ${s.id === state.screenId ? 'active' : ''} ${isUr ? 'urdu' : ''}" data-select-screen="${esc(s.id)}">
         ${esc(isUr ? s.nameUr : s.name)}
       </button>
     `).join('');
@@ -59,6 +59,7 @@
       ? (isUr ? 'کلک کرنے والے حصے: نمایاں ہیں' : 'Highlight Clickable Parts: ON')
       : (isUr ? 'کلک کرنے والے حصے: سادہ منظر' : 'Highlight Clickable Parts: OFF');
     xrayBtn.classList.toggle('off', !state.xrayOn);
+    xrayBtn.setAttribute('aria-pressed', state.xrayOn ? 'true' : 'false');
 
     const stage = document.getElementById('protoDeviceStage');
     stage.classList.toggle('xray-on', state.xrayOn);
@@ -171,7 +172,7 @@
             <div style="font-weight:800;color:#0B4F3E;margin-bottom:6px;">Public Anti-Fraud QR Receipt &amp; Sanad Verifier</div>
             <div data-field="pub_ver_qr_code" style="margin-bottom:10px;">
               <label class="mock-label">Enter Receipt Serial / Sanad Code or Scan Paper QR</label>
-              <div style="display:flex;gap:8px;">
+              <div class="pub-verify-row">
                 <input class="mock-input" value="${esc(state.verCode)}" readonly />
                 <button type="button" class="btn btn-emerald btn-sm" data-action="verifyQr">Verify Now</button>
               </div>
@@ -193,10 +194,10 @@
               <div style="font-size:11.5px;color:#475569;">Mufti Faisal Sahab, Haji Yusuf Sahab, Mufti Suhaib Sahab &amp; Shahbaz Bhai</div>
             </div>
             <div data-field="adm_switch_role">
-              <select class="mock-input" style="font-size:12px;padding:5px 8px;" data-action="switchAdminRole">
-                <option ${state.adminRolePreview === 'Mohtamim (Full Admin)' ? 'selected' : ''}>Switch View: Management / Shura</option>
-                <option ${state.adminRolePreview === 'Preview as Hifz Ustad' ? 'selected' : ''}>Switch View: Preview as Ustad</option>
-                <option ${state.adminRolePreview === 'Preview as Parent/Wali' ? 'selected' : ''}>Switch View: Preview as Parent/Wali</option>
+              <select class="mock-input" style="font-size:12px;padding:5px 8px;" aria-label="Switch Admin Role View" data-action="switchAdminRole">
+                <option value="Mohtamim (Full Admin)" ${state.adminRolePreview === 'Mohtamim (Full Admin)' ? 'selected' : ''}>Switch View: Management / Shura</option>
+                <option value="Preview as Hifz Ustad" ${state.adminRolePreview === 'Preview as Hifz Ustad' ? 'selected' : ''}>Switch View: Preview as Ustad</option>
+                <option value="Preview as Parent/Wali" ${state.adminRolePreview === 'Preview as Parent/Wali' ? 'selected' : ''}>Switch View: Preview as Parent/Wali</option>
               </select>
             </div>
           </div>
@@ -339,7 +340,7 @@
             <div class="mock-card" style="margin:0;padding:8px;" data-field="ust_hifz_sabaq_range">
               <div class="mock-label">Sabaq (New)</div>
               <b style="font-size:13px;color:#0B4F3E;">Para 29 &bull; 8 Lines</b>
-              <div style="font-size:10.5px;color:#059669;">1:5:20 Load OK</div>
+              <div style="font-size:10.5px;color:#045B40;">1:5:20 Load OK</div>
             </div>
             <div class="mock-card" style="margin:0;padding:8px;" data-field="ust_hifz_sabqi_fsrs">
               <div class="mock-label">Sabqi + Manzil (FSRS-6)</div>
@@ -357,7 +358,7 @@
               ${words.map(w => {
                 const tag = state.mushafTags[w.id] || '';
                 const cls = tag ? `tag-${tag}` : '';
-                return `<span class="ayah-word ${cls}" data-action="pinWord" data-id="${w.id}" title="Tap to pin Hifz/Tajweed/Luqma mistake">${w.arabic}</span>`;
+                return `<span class="ayah-word ${cls}" role="button" tabindex="0" aria-pressed="${tag ? 'true' : 'false'}" data-action="pinWord" data-id="${esc(w.id)}" title="Tap to pin Hifz/Tajweed/Luqma mistake">${esc(w.arabic)}</span>`;
               }).join(' ')}
             </div>
             <div style="font-size:11px;color:#475569;margin-top:6px;display:flex;gap:8px;justify-content:center;">
@@ -371,7 +372,7 @@
             Save Sabaq &amp; Swipe Next Student ->
           </button>
 
-          <div class="undo-bar" data-field="ust_hifz_undo_grace" style="${state.undoQueued ? '' : 'opacity:0.82;'}">
+          <div class="undo-bar" role="status" aria-live="polite" data-field="ust_hifz_undo_grace" style="${state.undoQueued ? '' : 'opacity:0.82;'}">
             <span>${state.undoQueued ? 'Queued for Parent WhatsApp (04:55 grace left)' : '5-Min Alert Grace Window protects against wrong taps'}</span>
             <button type="button" class="btn btn-gold btn-sm" data-action="undoSabaq">${state.undoQueued ? 'UNDO' : 'Test Undo'}</button>
           </div>
@@ -471,7 +472,7 @@
             `).join('')}
             <div data-field="par_wa_reply_buttons" style="display:flex;gap:5px;flex-wrap:wrap;margin-top:8px;">
               ${Object.keys(replies).map(k => `
-                <button type="button" class="btn btn-emerald btn-sm" data-action="waReply" data-val="${k}" style="font-size:11.5px;padding:5px 9px;">Reply ${k}</button>
+                <button type="button" class="btn btn-emerald btn-sm" data-action="waReply" data-val="${esc(k)}" style="font-size:11.5px;padding:5px 9px;">Reply ${esc(k)}</button>
               `).join('')}
             </div>
           </div>
@@ -580,7 +581,7 @@
         <span class="inspector-badge">${esc(f.required)}</span>
       </div>
 
-      <img src="${designImages[state.portalId] || designImages.public}" alt="Visual Design Preview" style="width:100%;height:132px;object-fit:cover;border-radius:10px;border:1.5px solid var(--gold-border);margin-bottom:10px;" />
+      <img src="${esc(designImages[state.portalId] || designImages.public)}" alt="Visual Design Preview" width="1344" height="756" loading="lazy" decoding="async" style="width:100%;height:132px;object-fit:cover;border-radius:10px;border:1.5px solid var(--gold-border);margin-bottom:10px;" />
 
       <div style="background:var(--emerald-soft);border:1px solid var(--emerald-border);border-radius:10px;padding:11px 13px;margin-bottom:10px;font-size:14px;color:#065F46;" class="${isUr ? 'urdu' : ''}">
         <strong>${isUr ? 'یہ کیا کرتا ہے:' : 'What This Does:'}</strong> ${esc(isUr ? f.plainExplainUr : f.plainExplain)}
@@ -604,7 +605,7 @@
       <div class="field-quick-list">
         <span style="width:100%;font-size:11.5px;font-weight:800;color:var(--muted);">${isUr ? 'اس اسکرین کے دیگر حصے دیکھیں:' : 'Click Other Parts of This Screen (' + screenFields.length + '):'}</span>
         ${screenFields.map(sf => `
-          <button type="button" class="field-chip ${sf.id === f.id ? 'active' : ''}" data-pick-field="${sf.id}">${esc(isUr ? sf.labelUr : sf.label)}</button>
+          <button type="button" class="field-chip ${sf.id === f.id ? 'active' : ''} ${isUr ? 'urdu' : ''}" data-pick-field="${esc(sf.id)}">${esc(isUr ? sf.labelUr : sf.label)}</button>
         `).join('')}
       </div>
 
@@ -650,7 +651,24 @@
       if (rep) state.waHistory = [rep];
     } else if (action === 'approveChhutti') state.chhuttiApproved = !state.chhuttiApproved;
     else if (action === 'toggleCarline') state.carlineArrived = !state.carlineArrived;
+    else if (action === 'switchAdminRole') {
+      const nextRole = el.value || 'Mohtamim (Full Admin)';
+      state.adminRolePreview = nextRole;
+      if (nextRole === 'Preview as Hifz Ustad') {
+        state.portalId = 'ustad';
+        state.screenId = 'ustad_hifz';
+      } else if (nextRole === 'Preview as Parent/Wali') {
+        state.portalId = 'parent';
+        state.screenId = 'parent_today';
+      }
+    }
     renderAll();
+  }
+
+  function highlightActiveFieldInPlace(stage) {
+    stage.querySelectorAll('[data-field].field-active').forEach(el => el.classList.remove('field-active'));
+    const activeEl = stage.querySelector(`[data-field="${CSS.escape ? CSS.escape(state.fieldId) : state.fieldId}"]`);
+    if (activeEl) activeEl.classList.add('field-active');
   }
 
   function bindEvents() {
@@ -675,17 +693,45 @@
       renderAll();
     });
 
-    document.getElementById('protoDeviceStage').addEventListener('click', e => {
+    const stage = document.getElementById('protoDeviceStage');
+    stage.addEventListener('click', e => {
       const fieldEl = e.target.closest('[data-field]');
       if (fieldEl) {
         state.fieldId = fieldEl.getAttribute('data-field');
+      }
+      // Never rebuild stage.innerHTML when interacting with native form controls (<select>, <input>, <textarea>)
+      if (e.target.closest('select, option, input, textarea')) {
+        if (fieldEl) {
+          highlightActiveFieldInPlace(stage);
+          renderInspector();
+        }
+        return;
       }
       const actEl = e.target.closest('[data-action]');
       if (actEl) {
         handleAction(actEl.getAttribute('data-action'), actEl);
         return;
       }
-      if (fieldEl) renderAll();
+      if (fieldEl) {
+        highlightActiveFieldInPlace(stage);
+        renderInspector();
+      }
+    });
+
+    stage.addEventListener('change', e => {
+      const actEl = e.target.closest('select[data-action], input[data-action]');
+      if (!actEl) return;
+      const fieldEl = e.target.closest('[data-field]');
+      if (fieldEl) state.fieldId = fieldEl.getAttribute('data-field');
+      handleAction(actEl.getAttribute('data-action'), actEl);
+    });
+
+    stage.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const actEl = e.target.closest('.ayah-word[data-action]');
+      if (!actEl) return;
+      e.preventDefault();
+      handleAction(actEl.getAttribute('data-action'), actEl);
     });
 
     document.getElementById('protoInspector').addEventListener('click', e => {

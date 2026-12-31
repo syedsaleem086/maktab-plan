@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Markazul Quran Was Sunnah | Offline Residential Madrasa Visual Plan</title>
   <meta name="description" content="Tailored visual interactive blueprint for Madrasa Markazul Quran Was Sunnah (Offline Residential Campus, Sulibele, Hoskote, Bengaluru 562129 - Founded 2013)." />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/AlQuranNeov5x1.woff2" crossorigin />
   <meta name="theme-color" content="#0B4F3E" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -29,8 +30,8 @@
       </div>
 
       <div class="topbar-actions">
-        <button id="btnLang" class="ctrl-btn" title="Switch English / Urdu">EN / اردو</button>
-        <button id="btnBara" class="ctrl-btn" title="Larger easy-to-read text">A+ Larger Text</button>
+        <button type="button" id="btnLang" class="ctrl-btn" title="Switch English / Urdu" aria-pressed="false">EN / اردو</button>
+        <button type="button" id="btnBara" class="ctrl-btn" title="Larger easy-to-read text" aria-pressed="false">A+ Larger Text</button>
         <a href="assets/Madrasa-Management-Enterprise-Blueprint-v2.pdf" target="_blank" rel="noopener" class="ctrl-btn" title="Open Printable PDF Guide">Printable PDF</a>
       </div>
     </div>
@@ -38,20 +39,20 @@
 
   <!-- 6 SIMPLE NON-TECHNICAL TABS -->
   <nav class="nav-strip" aria-label="Plan Sections">
-    <div class="nav-inner" id="mainTabs">
-      <button class="tab-btn active" data-tab="overview"><span class="tab-num">1</span> <span data-i18n="tabOverview">Our Offline Madrasa</span></button>
-      <button class="tab-btn" data-tab="designs"><span class="tab-num">2</span> <span data-i18n="tabDesigns">Try Live Screens</span></button>
-      <button class="tab-btn" data-tab="database"><span class="tab-num">3</span> <span data-i18n="tabDatabase">Visual Field Designs</span></button>
-      <button class="tab-btn" data-tab="workflows"><span class="tab-num">4</span> <span data-i18n="tabWorkflows">How Daily Life Works</span></button>
-      <button class="tab-btn" data-tab="build"><span class="tab-num">5</span> <span data-i18n="tabBuild">20-Day Launch Plan</span></button>
-      <button class="tab-btn" data-tab="research"><span class="tab-num">6</span> <span data-i18n="tabResearch">Why Ours Is Best</span></button>
+    <div class="nav-inner" id="mainTabs" role="tablist" aria-label="Plan Sections">
+      <button type="button" class="tab-btn active" role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" data-tab="overview"><span class="tab-num">1</span> <span data-i18n="tabOverview">Our Offline Madrasa</span></button>
+      <button type="button" class="tab-btn" role="tab" id="tab-designs" aria-selected="false" aria-controls="panel-designs" data-tab="designs"><span class="tab-num">2</span> <span data-i18n="tabDesigns">Try Live Screens</span></button>
+      <button type="button" class="tab-btn" role="tab" id="tab-database" aria-selected="false" aria-controls="panel-database" data-tab="database"><span class="tab-num">3</span> <span data-i18n="tabDatabase">Visual Field Designs</span></button>
+      <button type="button" class="tab-btn" role="tab" id="tab-workflows" aria-selected="false" aria-controls="panel-workflows" data-tab="workflows"><span class="tab-num">4</span> <span data-i18n="tabWorkflows">How Daily Life Works</span></button>
+      <button type="button" class="tab-btn" role="tab" id="tab-build" aria-selected="false" aria-controls="panel-build" data-tab="build"><span class="tab-num">5</span> <span data-i18n="tabBuild">20-Day Launch Plan</span></button>
+      <button type="button" class="tab-btn" role="tab" id="tab-research" aria-selected="false" aria-controls="panel-research" data-tab="research"><span class="tab-num">6</span> <span data-i18n="tabResearch">Why Ours Is Best</span></button>
     </div>
   </nav>
 
   <main class="main">
 
     <!-- TAB 1: OUR OFFLINE MADRASA OVERVIEW -->
-    <section id="panel-overview" class="tab-panel active">
+    <section id="panel-overview" class="tab-panel active" role="tabpanel" aria-labelledby="tab-overview">
       <div class="hero">
         <div>
           <span class="pill-gold">TAILORED FOR MADRASA MARKAZUL QURAN WAS SUNNAH (OFFLINE RESIDENTIAL CAMPUS - EST. 2013)</span>
@@ -60,9 +61,9 @@
             Updated directly from our 9-page Madrasa Introduction Booklet: 34 residential students (14 Hifz, 13 Nazirah &amp; Qaida, 7 Tajweed) + Class 1-10 N.I.O.S. schooling, 10 Shawwal to 18 Ramadan calendar, Darul Iqamah &amp; Matbakh (3 meals + evening fresh fruit), Weekly Anjuman, Dignified Needs Board (Hazrat Thanwi &amp; Hazrat Hardoi ethos), and Phase 2 Alimiyyat/Ifta growth roadmap.
           </p>
           <div class="cta-row">
-            <button class="btn btn-gold" data-jump-tab="database" data-i18n="ctaFields">See Visual Field Designs</button>
-            <button class="btn btn-ghost" data-jump-tab="designs" data-i18n="ctaScreens">Try Live Interactive Screens</button>
-            <button class="btn btn-ghost" data-jump-tab="build" data-i18n="ctaPlan">See 20-Day Plan</button>
+            <button type="button" class="btn btn-gold" data-jump-tab="database" data-i18n="ctaFields">See Visual Field Designs</button>
+            <button type="button" class="btn btn-ghost" data-jump-tab="designs" data-i18n="ctaScreens">Try Live Interactive Screens</button>
+            <button type="button" class="btn btn-ghost" data-jump-tab="build" data-i18n="ctaPlan">See 20-Day Plan</button>
           </div>
         </div>
         <div class="hero-stats">
@@ -114,13 +115,13 @@
     </section>
 
     <!-- TAB 2: TRY LIVE INTERACTIVE SCREENS -->
-    <section id="panel-designs" class="tab-panel">
+    <section id="panel-designs" class="tab-panel" role="tabpanel" aria-labelledby="tab-designs">
       <div class="proto-toolbar">
         <div>
           <div style="font-size:11.5px;font-weight:800;color:var(--emerald);text-transform:uppercase;margin-bottom:5px;">Step 1: Pick Who Is Using the App</div>
           <div id="protoPortalPills" class="portal-pills"></div>
         </div>
-        <button id="btnXray" class="xray-toggle">Highlight Clickable Parts: ON</button>
+        <button type="button" id="btnXray" class="xray-toggle" aria-pressed="true">Highlight Clickable Parts: ON</button>
       </div>
 
       <div class="screen-bar">
@@ -128,17 +129,17 @@
           <div style="font-size:11.5px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:5px;">Step 2: Pick a Screen to Try</div>
           <div id="protoScreenPills" class="screen-pills"></div>
         </div>
-        <div id="protoScreenHint" class="badge-tag gold">Tap any button, box, or Quran word to try it and see how it works!</div>
+        <div id="protoScreenHint" class="badge-tag gold" role="status" aria-live="polite">Tap any button, box, or Quran word to try it and see how it works!</div>
       </div>
 
       <div class="proto-layout">
         <div id="protoDeviceStage" class="device-stage xray-on"></div>
-        <aside id="protoInspector" class="inspector-panel"></aside>
+        <aside id="protoInspector" class="inspector-panel" aria-live="polite"></aside>
       </div>
     </section>
 
     <!-- TAB 3: VISUAL FIELD DESIGNS -->
-    <section id="panel-database" class="tab-panel">
+    <section id="panel-database" class="tab-panel" role="tabpanel" aria-labelledby="tab-database">
       <div class="sec-head">
         <div>
           <h2 data-i18n="vfHead">Visual Field Designs (See How Every Form &amp; Button Actually Looks)</h2>
@@ -156,16 +157,16 @@
             <strong style="color:var(--emerald-dark);font-size:15px;">For Engineers &amp; Developers Only (Optional Technical Reference)</strong>
             <div style="font-size:12.5px;color:var(--muted);">Need exact database table names, column types, and SQL schemas? Expand this section anytime.</div>
           </div>
-          <button type="button" id="btnToggleDevDb" class="btn btn-outline btn-sm">Show Technical Database &amp; SQL (28 Tables)</button>
+          <button type="button" id="btnToggleDevDb" class="btn btn-outline btn-sm" aria-expanded="false" aria-controls="devDbSection">Show Technical Database &amp; SQL (28 Tables)</button>
         </div>
         <div id="devDbSection" style="display:none;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);">
           <div class="filter-bar">
-            <input id="dbSearch" type="search" class="search-input" placeholder="Search technical tables or columns (e.g. zakat, sabaq, nios, anjuman, otp)..." />
+            <input id="dbSearch" type="search" class="search-input" aria-label="Search technical tables or columns" placeholder="Search technical tables or columns (e.g. zakat, sabaq, nios, anjuman, otp)..." />
             <div id="dbDomainPills" class="portal-pills"></div>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
             <div id="dbPortalPills" class="screen-pills"></div>
-            <span id="dbCountBadge" class="badge-tag em">28 Tables</span>
+            <span id="dbCountBadge" class="badge-tag em" role="status" aria-live="polite">28 Tables</span>
           </div>
           <div id="dbTablesContainer"></div>
         </div>
@@ -173,7 +174,7 @@
     </section>
 
     <!-- TAB 4: HOW DAILY LIFE WORKS -->
-    <section id="panel-workflows" class="tab-panel">
+    <section id="panel-workflows" class="tab-panel" role="tabpanel" aria-labelledby="tab-workflows">
       <div class="sec-head">
         <div>
           <h2>How Daily Offline Campus Life Works (Step-by-Step in Plain Words)</h2>
@@ -220,18 +221,18 @@
             </label>
           </div>
         </div>
-        <div id="fwResult" class="fw-result allow"></div>
+        <div id="fwResult" class="fw-result allow" role="status" aria-live="polite"></div>
       </div>
     </section>
 
     <!-- TAB 5: 20-DAY LAUNCH PLAN -->
-    <section id="panel-build" class="tab-panel">
+    <section id="panel-build" class="tab-panel" role="tabpanel" aria-labelledby="tab-build">
       <div class="sec-head">
         <div>
           <h2>20-Day Launch Plan for Markazul Quran Was Sunnah</h2>
           <p>Tailored for our 34-student physical campus in Sulibele (Phase 1 Launch) while built ready for Phase 2 (Alimiyyat, Ifta, Graduation, Computer &amp; Science Labs).</p>
         </div>
-        <div id="buildProgressBadge" class="badge-tag em">0 / 0 Completed</div>
+        <div id="buildProgressBadge" class="badge-tag em" role="status" aria-live="polite">0 / 0 Completed</div>
       </div>
       <div id="buildRoadmapContainer"></div>
       <details class="dev-drawer" style="margin-top:16px;">
@@ -241,13 +242,13 @@
     </section>
 
     <!-- TAB 6: WHY OURS IS BEST -->
-    <section id="panel-research" class="tab-panel">
+    <section id="panel-research" class="tab-panel" role="tabpanel" aria-labelledby="tab-research">
       <div class="sec-head">
         <div>
           <h2>Why This Plan Fits Our Offline Madrasa Better Than Any Generic App (230 Apps Tested)</h2>
           <p>We installed and studied 230 real apps and customized every module to fit Markazul Quran Was Sunnah's real daily routine, N.I.O.S. schooling, hostel life, and dignified ethos.</p>
         </div>
-        <input id="upgSearch" type="search" class="search-input" style="max-width:340px;" placeholder="Search features (e.g. nios, anjuman, undo, zakat, fruit, vehicle)..." />
+        <input id="upgSearch" type="search" class="search-input" style="max-width:340px;" aria-label="Search features" placeholder="Search features (e.g. nios, anjuman, undo, zakat, fruit, vehicle)..." />
       </div>
       <div id="competitorBugsGrid" class="grid-2" style="margin-bottom:18px;"></div>
       <div id="upgradesGrid" class="grid-3"></div>
@@ -261,10 +262,10 @@
   </footer>
 
   <!-- MODULAR DATA & APP SCRIPTS -->
-  <script src="js/data_portals.js"></script>
-  <script src="js/data_fields_db.js"></script>
-  <script src="js/data_workflows.js"></script>
-  <script src="js/ui_prototype.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/data_portals.js" defer></script>
+  <script src="js/data_fields_db.js" defer></script>
+  <script src="js/data_workflows.js" defer></script>
+  <script src="js/ui_prototype.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
