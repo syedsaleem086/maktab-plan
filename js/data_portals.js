@@ -5,7 +5,7 @@
    Bengaluru 562129, India | markazqws@gmail.com | 7760490593 / 7666341815
    Attaches window.MAKTAB_PORTALS for the interactive clickable UI & Field Inspector.
    Audience: Patron Hazrat Maulana Syed Muhammad Talha Sahab Qasmi (D.B.),
-   Mufti Abu Burairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab,
+   Mufti Abu Hurairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab,
    Maulana Abu Abdullah Zubair Ahmad Sahab, Hazrat Maulana Abdul Basit Sahab,
    Janab Shahbaz Bhai & Development Team.
    ========================================================================== */
@@ -55,8 +55,8 @@ window.MAKTAB_PORTALS = {
       badge: "PORTAL 2",
       name: "Admin & Leadership Portal",
       nameUr: "ایڈمن اور انتظامیہ پورٹل",
-      audience: "Mufti Abu Burairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab, Janab Shahbaz Bhai & Hostel Caretakers",
-      audienceUr: "مفتی ابو بریرہ فیصل صاحب، حاجی یوسف صاحب، مفتی محمد صہیب صاحب، جناب شہباز بھائی اور دارالاقامہ نگران",
+      audience: "Mufti Abu Hurairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab, Janab Shahbaz Bhai & Hostel Caretakers",
+      audienceUr: "مفتی ابو ہریرہ فیصل صاحب، حاجی یوسف صاحب، مفتی محمد صہیب صاحب، جناب شہباز بھائی اور دارالاقامہ نگران",
       device: "web",
       color: "#1B3B6F",
       summary: "Complete physical-campus command center for Markazul Quran Was Sunnah: live attendance of all 34 residential students (14 Hifz, 13 Nazirah & Qaida, 7 Tajweed), Shariah Zakat firewall with Tamleek proof, Transparent Needs List & Construction tracker, Darul Iqamah fire muster, Matbakh (3 meals + fruit + weekly Biryani), medical-duty vehicle log, and 10 Shawwal academic rollover.",
@@ -66,7 +66,7 @@ window.MAKTAB_PORTALS = {
           id: "admin_kpi",
           name: "Leadership Dashboard",
           nameUr: "انتظامیہ ڈیش بورڈ",
-          desc: "One-glance leadership cockpit for Mufti Abu Burairah Faisal Sahab (Academic & Policy), Haji Yusuf Sahab (Finance & Admin), and Mufti Muhammad Suhaib Sahab (Construction & Urgent Needs), plus Patron review reports for Hazrat Maulana Syed Muhammad Talha Sahab (D.B.)."
+          desc: "One-glance leadership cockpit for Mufti Abu Hurairah Faisal Sahab (Academic & Policy), Haji Yusuf Sahab (Finance & Admin), and Mufti Muhammad Suhaib Sahab (Construction & Urgent Needs), plus Patron review reports for Hazrat Maulana Syed Muhammad Talha Sahab (D.B.)."
         },
         {
           id: "admin_zakat",
@@ -160,7 +160,7 @@ window.MAKTAB_PORTALS = {
           id: "parent_fees",
           name: "Kafalat, Pocket Ledger & Muafi",
           nameUr: "فیس، جیب خرچ اور رازدارانہ معافی",
-          desc: "1-tap UPI/Bank IFSC contribution, cashless pocket-money wallet for books/stationery, and 100% private Fee Muafi request routed exclusively to Mufti Abu Burairah Faisal Sahab & Haji Yusuf Sahab."
+          desc: "1-tap UPI/Bank IFSC contribution, cashless pocket-money wallet for books/stationery, and 100% private Fee Muafi request routed exclusively to Mufti Abu Hurairah Faisal Sahab & Haji Yusuf Sahab."
         }
       ]
     }
@@ -200,7 +200,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "admission_applications",
       dbColumn: "student_name_en (VARCHAR 120), student_name_ur (VARCHAR 120)",
       validation: "Trim spaces, min 3 chars, rejects digits/symbols, enforces exact spelling match required for both N.I.O.S. Class 10 board registration and Hifz/Tajweed Sanad printing.",
-      visibility: "Applicant enters on public form; Mufti Abu Burairah Faisal Sahab (Academic & Policy) and Janab Shahbaz Bhai review before physical admission interview.",
+      visibility: "Applicant enters on public form; Mufti Abu Hurairah Faisal Sahab (Academic & Policy) and Janab Shahbaz Bhai review before physical admission interview.",
       why: "Every residential student studies both Quranic sciences and N.I.O.S. modern schooling up to Class 10, so matching English and Urdu spelling from day one avoids board exam and Sanad mismatches.",
       plainExplain: "Saves the student's exact name in both English and Urdu so his Madrasa register, N.I.O.S. school exam forms, and future Hifz certificate always match cleanly.",
       plainExplainUr: "طالب علم کا مکمل نام انگریزی اور اردو دونوں میں درج ہوتا ہے تاکہ مدرسہ رجسٹر، این آئی او ایس بورڈ فارم اور مستقبل کی حفظ سند پر یکساں اور درست املا آئے۔"
@@ -218,7 +218,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "admission_applications",
       dbColumn: "dob (DATE), gender (ENUM: male, female)",
       validation: "Validates age eligibility for Noorani Qaida/Nazirah, Hifz, Tajweed, and N.I.O.S. grade placement; enforces strict Shariah privacy isolation if a separate Banat wing is enabled in future.",
-      visibility: "Reviewed exclusively by Admissions Desk (Mufti Abu Burairah Faisal Sahab & Maulana Abu Abdullah Zubair Ahmad Sahab); DOB never shown publicly.",
+      visibility: "Reviewed exclusively by Admissions Desk (Mufti Abu Hurairah Faisal Sahab & Maulana Abu Abdullah Zubair Ahmad Sahab); DOB never shown publicly.",
       why: "Ensures each boy is placed in the right age-appropriate Darul Iqamah dormitory group, Quranic batch, and N.I.O.S. academic class up to Class 10.",
       plainExplain: "Checks the child's exact age so leadership can place him in the right Quran class, N.I.O.S. school grade, and age-matched Darul Iqamah room.",
       plainExplainUr: "بچے کی عمر کے مطابق درست قرآنی درجے، این آئی او ایس کلاس اور دارالاقامہ کے موزوں کمرے کا تعین کرتا ہے۔"
@@ -236,7 +236,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "admission_applications",
       dbColumn: "program_track (ENUM: maktab, nazirah, hifz, dars_e_nizami)",
       validation: "Active residential tracks: Hifz (14), Nazirah & Noorani Qaida (13), Tajweed (7) - all paired with Deeniyat, Urdu, English & N.I.O.S. up to Class 10; future waitlist ready for Alimiyyat + University Graduation & Ifta.",
-      visibility: "Public selector; routes applicant straight to Mufti Abu Burairah Faisal Sahab and Senior Ustad for in-person recitation & N.I.O.S. placement interview at Quba Colony.",
+      visibility: "Public selector; routes applicant straight to Mufti Abu Hurairah Faisal Sahab and Senior Ustad for in-person recitation & N.I.O.S. placement interview at Quba Colony.",
       why: "Showcases Markazul Quran Was Sunnah's core strength: students do not have to choose between Hifz and modern schooling because both happen on one physical campus.",
       plainExplain: "Lets parents pick Hifz, Nazirah & Noorani Qaida, or Tajweed, clearly showing that every track includes English and N.I.O.S. modern schooling up to Class 10 right on campus.",
       plainExplainUr: "والدین حفظ، ناظرہ و نورانی قاعدہ یا تجوید کا انتخاب کرتے ہیں، اور ہر شعبے کے ساتھ دینیات، اردو، انگریزی اور این آئی او ایس (دسویں تک) کی تعلیم ایک ہی کیمپس میں شامل ہے۔"
@@ -308,7 +308,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "donation_transactions",
       dbColumn: "fund_head (ENUM: zakat, fitrah, lillah, sadaqah, construction)",
       validation: "Immutable once recorded! Zakat and Fitrah can NEVER be routed to capital items (Projector, Printing Machine, Construction) or utility bills; only Lillah/General funds pay for non-Tamleek campus needs.",
-      visibility: "Clearly printed on the Bank IFSC / WhatsApp receipt and locked to segregated bank ledgers overseen by Haji Yusuf Sahab and Mufti Abu Burairah Faisal Sahab.",
+      visibility: "Clearly printed on the Bank IFSC / WhatsApp receipt and locked to segregated bank ledgers overseen by Haji Yusuf Sahab and Mufti Abu Hurairah Faisal Sahab.",
       why: "Combines the noble non-soliciting principle of Hazrat Thanwi (R.A.) & Hazrat Hardoi (R.A.) with airtight Hanafi Zakat vs Lillah separation so every rupee is spent strictly where Shariah allows.",
       plainExplain: "Lets well-wishers transparently choose Zakat (for eligible student welfare only) or Lillah (for listed Madrasa Needs like Library Books, Projector, or Construction) with zero aggressive fundraising.",
       plainExplainUr: "حضرت تھانوی و حضرت ہردوئی رحمہما اللہ کے باوقار اصول (بلا سوال شفاف بیانِ ضرورت) کے تحت مخیر حضرات خود زکوٰۃ (طلبہ کے لیے) یا للہ (پروجیکٹر، پرنٹنگ مشین، کتب خانہ، تعمیرات) منتخب کرتے ہیں۔"
@@ -419,10 +419,10 @@ window.MAKTAB_PORTALS = {
       dbTable: "attendance_daily_rollups",
       dbColumn: "present_cnt (INT), absent_cnt (INT), leave_cnt (INT), pending_classes_cnt (INT)",
       validation: "Refreshes within 5 seconds of Ustad sync; tracks morning Quranic Halqahs, afternoon N.I.O.S./English classes, Weekly Anjuman, and Weekly Islahi Majlis.",
-      visibility: "Visible to Patron Hazrat Maulana Syed Muhammad Talha Sahab (D.B.), Mufti Abu Burairah Faisal Sahab, Haji Yusuf Sahab, and Hazrat Maulana Abdul Basit Sahab (Advisor).",
+      visibility: "Visible to Patron Hazrat Maulana Syed Muhammad Talha Sahab (D.B.), Mufti Abu Hurairah Faisal Sahab, Haji Yusuf Sahab, and Hazrat Maulana Abdul Basit Sahab (Advisor).",
       why: "Gives leadership exact daily visibility across every Quranic track and N.I.O.S. class without chasing paper registers around the Quba Colony campus.",
-      plainExplain: "Shows Mufti Abu Burairah Faisal Sahab at one glance how many of the 34 residential students are present across Hifz, Nazirah, Tajweed, and N.I.O.S. classes today.",
-      plainExplainUr: "مفتی ابو بریرہ فیصل صاحب کو ایک نظر میں بتاتا ہے کہ ۳۴ مقیم طلبہ (۱۴ حفظ، ۱۳ ناظرہ، ۷ تجوید) اور این آئی او ایس کلاسز میں آج کتنے حاضر ہیں۔"
+      plainExplain: "Shows Mufti Abu Hurairah Faisal Sahab at one glance how many of the 34 residential students are present across Hifz, Nazirah, Tajweed, and N.I.O.S. classes today.",
+      plainExplainUr: "مفتی ابو ہریرہ فیصل صاحب کو ایک نظر میں بتاتا ہے کہ ۳۴ مقیم طلبہ (۱۴ حفظ، ۱۳ ناظرہ، ۷ تجوید) اور این آئی او ایس کلاسز میں آج کتنے حاضر ہیں۔"
     },
 
     adm_kpi_zakat_pool: {
@@ -437,7 +437,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "gl_fund_balances_mv",
       dbColumn: "zakat_balance_paise (BIGINT), lillah_balance_paise (BIGINT), tamleek_pending_paise (BIGINT)",
       validation: "Enforces strict double-entry SUM(debits) = SUM(credits) per fund_head; prepares one-click figures for the Transparent Annual Report Summary.",
-      visibility: "Haji Yusuf Sahab (Finance & Admin), Mufti Abu Burairah Faisal Sahab, Mufti Muhammad Suhaib Sahab (Construction & Urgent Needs), and Patron read-only view.",
+      visibility: "Haji Yusuf Sahab (Finance & Admin), Mufti Abu Hurairah Faisal Sahab, Mufti Muhammad Suhaib Sahab (Construction & Urgent Needs), and Patron read-only view.",
       why: "Keeps Zakat and Lillah completely separate while showing exact funding status for urgent campus needs and future expansion (Computer Lab, Science Lab, Alimiyyat wing).",
       plainExplain: "Displays Zakat money, Lillah funds, and live Needs Board items in strictly separated boxes so Haji Yusuf Sahab and leadership always have exact numbers.",
       plainExplainUr: "زکوٰۃ، للہ اور ضروریاتِ مدرسہ (پروجیکٹر، پرنٹنگ مشین، کتب خانہ، تعمیرات) کی رقوم کو علیحدہ خانوں میں دکھاتا ہے تاکہ حاجی یوسف صاحب کو ہر وقت درست بیلنس معلوم رہے۔"
@@ -455,7 +455,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "hostel_occupancy_live",
       dbColumn: "on_campus_cnt (INT), approved_leave_cnt (INT), overdue_return_cnt (INT)",
       validation: "Turns amber/red immediately if any residential student's approved return deadline passes without Watchman gate check-in.",
-      visibility: "Mufti Abu Burairah Faisal Sahab, Haji Yusuf Sahab, Hostel Caretaker, and 24/7 Watchman.",
+      visibility: "Mufti Abu Hurairah Faisal Sahab, Haji Yusuf Sahab, Hostel Caretaker, and 24/7 Watchman.",
       why: "Every residential boy is an Amanah from his parents: leadership always knows exactly who is on campus, who is at the clinic with the Medical-duty Ustad, and who is home with family.",
       plainExplain: "Counts exactly how many of the 34 boarding students are safely inside Darul Iqamah right now, who is out on approved leave, and alerts immediately if anyone returns late.",
       plainExplainUr: "ہر لمحہ بتاتا ہے کہ ۳۴ مقیم طلبہ میں سے کتنے دارالاقامہ میں محفوظ موجود ہیں، کتنے اجازت سے گھر گئے ہیں، اور مقررہ وقت پر واپسی نہ ہونے پر فوری الرٹ دیتا ہے۔"
@@ -469,14 +469,14 @@ window.MAKTAB_PORTALS = {
       labelUr: "انتظامیہ رول سوئچر (دوسری ذمہ داری دیکھنا)",
       inputType: "Top-Bar Role Context Dropdown (Audit Logged)",
       required: "Available only for Multi-Role Senior Leadership",
-      example: "Mufti Abu Burairah Faisal Sahab: Academic & Policy View <-> Hifz/Senior Review View | Janab Shahbaz Bhai: Technical <-> N.I.O.S. Academic View",
+      example: "Mufti Abu Hurairah Faisal Sahab: Academic & Policy View <-> Hifz/Senior Review View | Janab Shahbaz Bhai: Technical <-> N.I.O.S. Academic View",
       dbTable: "user_role_sessions",
       dbColumn: "active_role_code (VARCHAR 30), switched_at (TIMESTAMPTZ), actor_user_id (UUID)",
       validation: "Only switches into roles explicitly authorized for that leader; every action stamps their true user ID in the immutable audit log.",
-      visibility: "Visible only to leaders serving multiple roles (e.g., Mufti Abu Burairah Faisal Sahab, Mufti Muhammad Suhaib Sahab, Janab Shahbaz Bhai).",
+      visibility: "Visible only to leaders serving multiple roles (e.g., Mufti Abu Hurairah Faisal Sahab, Mufti Muhammad Suhaib Sahab, Janab Shahbaz Bhai).",
       why: "At Markazul Quran Was Sunnah, senior scholars both oversee administration/policy and teach or review students personally; one clean switcher prevents juggling multiple logins.",
       plainExplain: "Lets senior leaders who handle both administration and teaching switch between their Admin view and Ustad classroom view in one tap without logging out.",
-      plainExplainUr: "جن ذمہ داران کے پاس انتظامیہ اور تدریس دونوں کی ذمہ داریاں ہوں (مثلاً مفتی ابو بریرہ فیصل صاحب یا جناب شہباز بھائی) وہ لاگ آؤٹ کیے بغیر ایک کلک میں دوسری اسکرین کھول سکتے ہیں۔"
+      plainExplainUr: "جن ذمہ داران کے پاس انتظامیہ اور تدریس دونوں کی ذمہ داریاں ہوں (مثلاً مفتی ابو ہریرہ فیصل صاحب یا جناب شہباز بھائی) وہ لاگ آؤٹ کیے بغیر ایک کلک میں دوسری اسکرین کھول سکتے ہیں۔"
     },
 
     adm_zak_sayyid_check: {
@@ -491,7 +491,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "student_shariah_profiles",
       dbColumn: "is_banu_hashim_sayyid (BOOLEAN NOT NULL), zakat_eligible_verified_by (UUID)",
       validation: "Database CHECK constraint physically blocks linking any Zakat Tamleek disbursement if is_banu_hashim_sayyid = TRUE.",
-      visibility: "Private between Mufti Abu Burairah Faisal Sahab and Haji Yusuf Sahab; never shown on classroom rolls or student cards.",
+      visibility: "Private between Mufti Abu Hurairah Faisal Sahab and Haji Yusuf Sahab; never shown on classroom rolls or student cards.",
       why: "In Shariah, Zakat is impermissible for Banu Hashim/Sayyid families; enforcing this at the database layer guarantees zero clerical mistakes.",
       plainExplain: "Privately checks during admission if a student is from a Sayyid family; if so, the system blocks Zakat money and covers his meals and books from Lillah instead.",
       plainExplainUr: "سادات طلبہ کو شرعی حکم کے مطابق زکوٰۃ کے کھاتے سے خودکار طور پر روک دیتا ہے اور ان کے طعام و کتب کا انتظام للہ فنڈ سے کرتا ہے۔"
@@ -509,7 +509,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "zakat_tamleek_deeds",
       dbColumn: "deed_no (VARCHAR 32), beneficiary_type (ENUM: baligh_student, poor_wali), signed_proof_url (TEXT), amount_paise (BIGINT)",
       validation: "Blocks transferring Zakat funds to Matbakh kitchen or student-welfare expenses until signed Tamleek deeds cover 100% of the exact disbursed amount.",
-      visibility: "Prepared by Haji Yusuf Sahab (Finance & Admin); reviewed under Mufti Abu Burairah Faisal Sahab's Shariah oversight; archived permanently.",
+      visibility: "Prepared by Haji Yusuf Sahab (Finance & Admin); reviewed under Mufti Abu Hurairah Faisal Sahab's Shariah oversight; archived permanently.",
       why: "Under Hanafi Fiqh, valid Zakat requires Tamleek (making the poor recipient owner first); digital deeds make Shariah compliance effortless and 100% auditable.",
       plainExplain: "Keeps signed Shariah Tamleek proof showing Zakat support was properly made the deserving student's or guardian's property before covering food, bedding, or study costs.",
       plainExplainUr: "فقہ حنفی کے مطابق زکوٰۃ کی ادائیگی کے لیے ضروری تملیک کا مکمل دستخط شدہ ریکارڈ محفوظ رکھتا ہے تاکہ زکوٰۃ شرعاً سو فیصد ادا ہو۔"
@@ -562,7 +562,7 @@ window.MAKTAB_PORTALS = {
       example: "Finance Desk logs Bank/Cash receipt -> Well-wisher instantly receives QR WhatsApp Receipt #MQWS-001428 (Amount Locked)",
       dbTable: "safeer_receipts",
       dbColumn: "receipt_no (VARCHAR 32 UNIQUE), amount_paise (BIGINT), donor_notified_at (TIMESTAMPTZ), void_approval_by (UUID)",
-      validation: "Once issued, nobody can silently edit or delete the amount; correcting a typo requires dual approval by Haji Yusuf Sahab & Mufti Abu Burairah Faisal Sahab and notifies the well-wisher.",
+      validation: "Once issued, nobody can silently edit or delete the amount; correcting a typo requires dual approval by Haji Yusuf Sahab & Mufti Abu Hurairah Faisal Sahab and notifies the well-wisher.",
       visibility: "Well-wisher receives instant digital proof; Finance Desk sees full transparent Annual Report audit trail.",
       why: "Builds total confidence among well-wishers supporting the Transparent Needs List so every single rupee is confirmed immediately by official WhatsApp.",
       plainExplain: "The moment a voluntary Bank IFSC or office contribution is entered, the supporter gets an official QR receipt on WhatsApp and the amount is locked against tampering.",
@@ -581,7 +581,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "hostel_muster_events",
       dbColumn: "dorm_id (UUID), expected_student_ids (UUID[]), accounted_ids (UUID[]), emergency_mode (BOOLEAN)",
       validation: "Works 100% offline on Hostel Warden/Caretaker phone; auto-excludes students checked out via verified 24/7 Watchman OTP pass; tracks individual bedding hygiene and caretaker laundry schedule.",
-      visibility: "Hostel Caretaker & Night Ustad operate on-site; Mufti Abu Burairah Faisal Sahab and Haji Yusuf Sahab see nightly green completion status.",
+      visibility: "Hostel Caretaker & Night Ustad operate on-site; Mufti Abu Hurairah Faisal Sahab and Haji Yusuf Sahab see nightly green completion status.",
       why: "In a physical residential Madrasa, personal student care covers both emergency life-safety headcounts and everyday dignity (clean individual bedding and ironed clothes).",
       plainExplain: "Gives the Darul Iqamah caretaker an instant offline room check (knowing who is on approved leave) and tracks individual bedding and weekly laundry/ironing care.",
       plainExplainUr: "دارالاقامہ کے نگران کو بغیر انٹرنیٹ رات کی حاضری، علیحدہ بستر کی صفائی اور کپڑوں کی دھلائی و استری کا منظم ریکارڈ فراہم کرتا ہے۔"
@@ -617,7 +617,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "hostel_medical_mar",
       dbColumn: "student_id (UUID), symptoms (TEXT), medication_dose (VARCHAR 120), administered_at (TIMESTAMPTZ), parent_notified (BOOLEAN)",
       validation: "Shows red allergy warning banner before logging; enforces medicine cooldown lock to prevent double-dosing; logs Medical-duty Ustad escort and Madrasa vehicle trip time.",
-      visibility: "Medical-Duty Ustad, Hostel Caretaker, and Mufti Abu Burairah Faisal Sahab; parents receive a reassuring Urdu WhatsApp update immediately.",
+      visibility: "Medical-Duty Ustad, Hostel Caretaker, and Mufti Abu Hurairah Faisal Sahab; parents receive a reassuring Urdu WhatsApp update immediately.",
       why: "Documents the Madrasa's real-world medical care protocol (dedicated Medical-duty Ustad + Madrasa vehicle for prompt clinic/hospital visits) and reassures outstation parents.",
       plainExplain: "Logs every fever check, medicine dose (with allergy and double-dose warnings), and any clinic/hospital trip in the Madrasa vehicle by the Medical-duty Ustad, keeping parents informed.",
       plainExplainUr: "طبی نگران استاد کے زیرِ نگرانی دوائی، الرجی چیک، اور مدرسے کی گاڑی سے کلینک/ہسپتال لے جانے کا مکمل ریکارڈ رکھتا ہے اور والدین کو فوری تسلی بخش اطلاع دیتا ہے۔"
@@ -653,7 +653,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "academic_years",
       dbColumn: "hijri_year (VARCHAR 16), start_date (DATE), end_date (DATE), rollover_snapshot_id (UUID)",
       validation: "Runs full dry-run preview after Annual Exam (before 18 Ramadan break); preserves Monthly General Review, Half-Yearly, and Annual exam archives; adds graduating Huffaz to Alumni list.",
-      visibility: "Mufti Abu Burairah Faisal Sahab (Academic & Policy) and Janab Shahbaz Bhai (2-person confirmation PIN).",
+      visibility: "Mufti Abu Hurairah Faisal Sahab (Academic & Policy) and Janab Shahbaz Bhai (2-person confirmation PIN).",
       why: "Matches Markazul Quran Was Sunnah's exact 11-month academic year (10 Shawwal to 18 Ramadan), rolling over Quran tracks, N.I.O.S. grades, and the transparent Annual Report Summary cleanly.",
       plainExplain: "Smoothly closes the 10 Shawwal to 18 Ramadan academic year: records Annual Exam promotions, updates N.I.O.S. classes, archives new graduates into the Alumni list, and prepares the next session.",
       plainExplainUr: "۱۰ شوال تا ۱۸ رمضان (۱۱ ماہ) کے تعلیمی سال کی تکمیل پر سالانہ امتحان کے نتائج محفوظ کرتا ہے، طلبہ کو اگلے درجے و این آئی او ایس کلاس میں ترقی دیتا ہے اور فارغ التحصیل طلبہ کو فضلاء فہرست میں شامل کرتا ہے۔"
@@ -671,7 +671,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "anomaly_alerts",
       dbColumn: "rule_code (VARCHAR 40), severity (ENUM: info, warn, critical), entity_ref (UUID), resolved_by (UUID)",
       validation: "Flags stalled Hifz/Nazirah progress, N.I.O.S. assignment gaps, missed Weekly Anjuman participation, or unreviewed Halqahs ahead of the Senior Reviewing Ustad's periodic audit.",
-      visibility: "Delivered privately to Mufti Abu Burairah Faisal Sahab, Hazrat Maulana Abdul Basit Sahab (Advisor), and the Senior Reviewing Ustad.",
+      visibility: "Delivered privately to Mufti Abu Hurairah Faisal Sahab, Hazrat Maulana Abdul Basit Sahab (Advisor), and the Senior Reviewing Ustad.",
       why: "Supports Markazul Quran Was Sunnah's three-tier examination discipline (Monthly General Review + Half-Yearly + Annual) and periodic independent reviews by a Senior Reviewing Ustad.",
       plainExplain: "Quietly highlights any student falling behind in Hifz, Tajweed, or N.I.O.S. subjects before the Monthly General Review and prepares clean checklists for the Senior Reviewing Ustad's audit.",
       plainExplainUr: "ماہانہ عمومی جائزہ، ششماہی اور سالانہ امتحانات سے پہلے کسی طالب علم کی حفظ، تجوید یا این آئی او ایس میں کمی کی بروقت نشاندہی کرتا ہے اور سینئر ممتحن استاد کے معائنے کے لیے رپورٹ تیار رکھتا ہے۔"
@@ -689,7 +689,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "tenant_purdah_policies",
       dbColumn: "banat_photo_blocked (BOOLEAN DEFAULT TRUE), cross_gender_rls_strict (BOOLEAN DEFAULT TRUE), wali_contact_masked (BOOLEAN)",
       validation: "Enforced at database Row-Level Security (RLS) so unauthorized roles physically receive 0 rows for private family contacts, Fee Muafi status, medical notes, or any future separate wing records.",
-      visibility: "Controlled strictly by Patron & Mufti Abu Burairah Faisal Sahab; cannot be bypassed by technical staff.",
+      visibility: "Controlled strictly by Patron & Mufti Abu Hurairah Faisal Sahab; cannot be bypassed by technical staff.",
       why: "Protects every family's dignity (especially residential children's privacy, confidential Kafalat/Muafi status, and strict Shariah Purdah readiness for future expansion).",
       plainExplain: "Locks sensitive family phone numbers, medical details, confidential fee waivers, and strict Purdah rules inside database-level privacy walls.",
       plainExplainUr: "والدین کے فون نمبرز، طبی تفصیلات، رازدارانہ فیس معافی اور مستقبل کے شعبوں کے شرعی پردہ قواعد کو مکمل ڈیٹا تحفظ میں مقفل رکھتا ہے۔"
@@ -710,7 +710,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "attendance_records",
       dbColumn: "status (ENUM: present, absent, late, excused), marked_at_local (TIMESTAMPTZ), synced_at (TIMESTAMPTZ)",
       validation: "Works 100% offline on campus Wi-Fi or mobile via PowerSync SQLite; automatically pre-marks approved Darul Iqamah Chhutti or Clinic Visit so Ustads never send false absence alerts.",
-      visibility: "Class Ustad (e.g., Maulana Abu Abdullah Zubair Ahmad Sahab) marks; Mufti Abu Burairah Faisal Sahab sees live campus pulse; Parents notified after 5-min grace timer.",
+      visibility: "Class Ustad (e.g., Maulana Abu Abdullah Zubair Ahmad Sahab) marks; Mufti Abu Hurairah Faisal Sahab sees live campus pulse; Parents notified after 5-min grace timer.",
       why: "With 34 residential students split across focused Hifz (14), Nazirah & Qaida (13), and Tajweed (7) batches, exception-only roll call finishes in 10 seconds.",
       plainExplain: "Starts with every student marked Present so the Ustad only taps the rare student who is unwell or on leave, finishing attendance in 10 seconds even offline.",
       plainExplainUr: "پورا حلقہ پہلے سے حاضر ہوتا ہے، استاد صرف غیر حاضر یا کلینک/چھٹی پر گئے طالب علم پر ٹیپ کرتے ہیں اور ۱۰ سیکنڈ میں حاضری مکمل ہو جاتی ہے۔"
@@ -764,7 +764,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "hifz_sabaq_logs",
       dbColumn: "para_no (SMALLINT), surah_no (SMALLINT), ayah_from (SMALLINT), ayah_to (SMALLINT), lines_count (SMALLINT), rating (ENUM)",
       validation: "Auto-suggests yesterday's ending Ayah + 1 (or Noorani Qaida Takhti / Tajweed lesson); validates against 15-line Indo-Pak Mushaf index (6,236 Ayahs).",
-      visibility: "Ustad logs in 10 seconds; Mufti Abu Burairah Faisal Sahab & Senior Reviewing Ustad see progress before Monthly General Review; Parent sees evening card.",
+      visibility: "Ustad logs in 10 seconds; Mufti Abu Hurairah Faisal Sahab & Senior Reviewing Ustad see progress before Monthly General Review; Parent sees evening card.",
       why: "Covers all three real active Quranic groups on campus (14 Hifz, 13 Nazirah & Noorani Qaida, 7 Tajweed) in one effortless swipe interface.",
       plainExplain: "Automatically picks up where the student stopped yesterday (whether in Hifz, Nazirah, Noorani Qaida, or Tajweed) so the Ustad just swipes Pass or Repeat.",
       plainExplainUr: "کل جہاں سبق ختم ہوا تھا وہاں سے خودکار شروع ہوتا ہے (حفظ، ناظرہ، نورانی قاعدہ یا تجوید)، استاد صرف آج کی حد منتخب کر کے پاس یا دہرانے پر سوائپ کر دیتے ہیں۔"
@@ -800,7 +800,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "hifz_manzil_logs",
       dbColumn: "para_no (SMALLINT), portion (ENUM: rub, nisf, salasah, full), mistakes_cnt (SMALLINT), heard_by_id (UUID)",
       validation: "Para number must be <= student's memorized Paras; automatically queues the next due Para so all memorized Paras cycle cleanly before 18 Ramadan.",
-      visibility: "Hifz Ustad, Mufti Abu Burairah Faisal Sahab, and Senior Reviewing Ustad see a 30-Para color heat map (Green Strong / Amber Needs Revision).",
+      visibility: "Hifz Ustad, Mufti Abu Hurairah Faisal Sahab, and Senior Reviewing Ustad see a 30-Para color heat map (Green Strong / Amber Needs Revision).",
       why: "Ensures every Hifz student at Markazul Quran Was Sunnah maintains solid old Paras all year long, ready for Senior Reviewing Ustad audits and Ramadan Taraweeh.",
       plainExplain: "Tracks old revision (Manzil) para by para and highlights strong Paras green and weaker ones amber so nothing is neglected before exams.",
       plainExplainUr: "پرانے یاد شدہ پاروں (منزل) کا مکمل ریکارڈ رکھتا ہے اور مضبوط پاروں کو سبز اور کمزور پاروں کو پیلے رنگ میں دکھاتا ہے تاکہ ہر پارہ پختہ رہے۔"
@@ -836,7 +836,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "hifz_manzil_logs",
       dbColumn: "listener_type (ENUM: ustad, assistant, peer_saami), saami_student_id (UUID NULL)",
       validation: "Flags if a student is heard only by a peer Saami for >4 days without direct Ustad hearing; tags periodic independent audits by the Senior Reviewing Ustad.",
-      visibility: "Mufti Abu Burairah Faisal Sahab sees balanced Ustad listening and Senior Reviewing Ustad audit coverage across all 34 students.",
+      visibility: "Mufti Abu Hurairah Faisal Sahab sees balanced Ustad listening and Senior Reviewing Ustad audit coverage across all 34 students.",
       why: "Captures Markazul Quran Was Sunnah's authentic quality assurance: daily Ustad listening, structured peer Saami practice, and periodic independent audits by a Senior Reviewing Ustad.",
       plainExplain: "Records whether the student recited to his main Ustad, a senior peer Saami, or during the Senior Reviewing Ustad's periodic quality audit.",
       plainExplainUr: "درج کرتا ہے کہ سبق یا منزل خود استاد نے سنی، سینئر ساتھی (سامع) نے، یا سینئر ممتحن استاد کے خصوصی دورہ جائزے میں سنائی گئی۔"
@@ -908,7 +908,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "nizami_kitab_logs",
       dbColumn: "kitab_id (UUID), bab_title (VARCHAR 160), page_from (INT), page_to (INT), total_target_pages (INT)",
       validation: "Tracks current Deeniyat, Urdu, English & N.I.O.S. up to Class 10 chapters today, and seamlessly unlocks Dars-e-Nizami/Alimiyyat, Ifta, Takhassus, Computer Lab & Science Lab modules as the campus expands.",
-      visibility: "Subject Ustad / N.I.O.S. Teacher logs in 5 seconds; Mufti Abu Burairah Faisal Sahab & Janab Shahbaz Bhai review syllabus completion.",
+      visibility: "Subject Ustad / N.I.O.S. Teacher logs in 5 seconds; Mufti Abu Hurairah Faisal Sahab & Janab Shahbaz Bhai review syllabus completion.",
       why: "Directly mirrors Markazul Quran Was Sunnah's real dual curriculum today (Quran + N.I.O.S. up to Class 10) AND its documented Page-6 vision (Alimiyyat + University Graduation, Ifta, Takhassus, Comparative Religion, Computer & Science Labs).",
       plainExplain: "Tracks daily chapters taught in Deeniyat, Urdu, English, and N.I.O.S. up to Class 10 right now, and is already structured for the Madrasa's planned Alimiyyat, Ifta, and Takhassus departments.",
       plainExplainUr: "آج کے دینیات، اردو، انگریزی اور این آئی او ایس (دسویں تک) کے روزانہ اسباق کا ریکارڈ رکھتا ہے اور مدرسے کے آئندہ منصوبوں (عالمیت مع گریجویشن، افتاء، تخصص فی التفسیر والحدیث، کمپیوٹر و سائنس لیب) کے لیے پہلے سے تیار ہے۔"
@@ -926,7 +926,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "nizami_pacing_snapshots",
       dbColumn: "actual_pct (NUMERIC 5,2), expected_pct (NUMERIC 5,2), variance_days (SMALLINT), status_band (ENUM: ahead, on_track, behind)",
       validation: "Maps teaching weeks across the exact 10 Shawwal to 18 Ramadan (11-month) session, excluding Eid holidays, Annual Sports Day, Annual Excursion, and 26 Jan / 15 Aug campus program days.",
-      visibility: "Visible privately to the subject teacher, Mufti Abu Burairah Faisal Sahab, and Janab Shahbaz Bhai.",
+      visibility: "Visible privately to the subject teacher, Mufti Abu Hurairah Faisal Sahab, and Janab Shahbaz Bhai.",
       why: "Prevents last-minute cramming before Monthly General Reviews, Half-Yearly, Annual, and N.I.O.S. Class 10 board examinations.",
       plainExplain: "Compares syllabus completed against remaining weeks in the 10 Shawwal to 18 Ramadan calendar so teachers spot any lagging subject months before exams.",
       plainExplainUr: "۱۰ شوال تا ۱۸ رمضان کے تعلیمی کیلنڈر کے مطابق مکمل شدہ نصاب کا جائزہ لیتا ہے تاکہ ششماہی، سالانہ اور این آئی او ایس امتحانات سے مہینوں پہلے رفتار درست رکھی جا سکے۔"
@@ -944,7 +944,7 @@ window.MAKTAB_PORTALS = {
       dbTable: "nizami_takrar_sessions",
       dbColumn: "circle_id (UUID), muqarrir_student_id (UUID), member_ids (UUID[]), completed_at (TIMESTAMPTZ)",
       validation: "Pairs stronger students with developing peers for evening revision, logs Weekly Anjuman (Qira'at, Na'at, Taqreer) turns, and records healthy recreation (Football, Volleyball, Badminton, Annual Sports Day & Excursion).",
-      visibility: "Residential Ustads, Maulana Abu Abdullah Zubair Ahmad Sahab, and Mufti Abu Burairah Faisal Sahab track balanced academic, spiritual, and physical Tarbiyah.",
+      visibility: "Residential Ustads, Maulana Abu Abdullah Zubair Ahmad Sahab, and Mufti Abu Hurairah Faisal Sahab track balanced academic, spiritual, and physical Tarbiyah.",
       why: "Captures Markazul Quran Was Sunnah's holistic residential Tarbiyah beyond textbooks: evening peer study, Weekly Anjuman public speaking, Weekly Islahi Majlis, 26 Jan / 15 Aug programs, and active playground sports.",
       plainExplain: "Organizes evening peer study pairs and logs every boy's participation in Weekly Anjuman (Qira'at, Na'at, Taqreer), library reading, and playground sports.",
       plainExplainUr: "شام کی باہمی دہرائی کی جوڑیاں بناتا ہے اور ہفتہ وار انجمن (قراءت، نعت، تقریر)، لائبریری مطالعہ، ۲۶ جنوری / ۱۵ اگست پروگرام اور کھیل کود (فٹ بال، والی بال، بیڈمنٹن) میں شرکت درج کرتا ہے۔"
@@ -1139,16 +1139,16 @@ window.MAKTAB_PORTALS = {
       screen: "parent_fees",
       label: "Private Dignified Fee Muafi / Welfare Support Request",
       labelUr: "رازدارانہ باوقار فیس معافی اور تعاون درخواست",
-      inputType: "Confidential Form Routed Exclusively to Mufti Abu Burairah Faisal Sahab & Haji Yusuf Sahab",
+      inputType: "Confidential Form Routed Exclusively to Mufti Abu Hurairah Faisal Sahab & Haji Yusuf Sahab",
       required: "Optional (100% Confidential)",
-      example: "Request: Confidential Boarding/N.I.O.S. Fee Concession -> Reviewed Privately by Mufti Abu Burairah Faisal Sahab & Haji Yusuf Sahab -> Zero Visibility to Classmates or Ustads",
+      example: "Request: Confidential Boarding/N.I.O.S. Fee Concession -> Reviewed Privately by Mufti Abu Hurairah Faisal Sahab & Haji Yusuf Sahab -> Zero Visibility to Classmates or Ustads",
       dbTable: "fee_muafi_requests",
       dbColumn: "student_id (UUID), requested_waiver_pct (SMALLINT), reason_encrypted (TEXT), funding_source (ENUM: zakat_tamleek, lillah_waiver), approved_by_mohtamim (UUID)",
       validation: "Encrypted at rest; if supported from Zakat pool, automatically enforces Banu Hashim/Sayyid check and Hanafi Tamleek deed; never disclosed to Ustads or other students.",
-      visibility: "Visible ONLY to the Parent, Mufti Abu Burairah Faisal Sahab, and Haji Yusuf Sahab (and Patron on request); strictly hidden from teachers and peers.",
+      visibility: "Visible ONLY to the Parent, Mufti Abu Hurairah Faisal Sahab, and Haji Yusuf Sahab (and Patron on request); strictly hidden from teachers and peers.",
       why: "Upholds the self-respect (Izzat-e-Nafs) of deserving families so no capable boy ever misses Hifz, Tajweed, or N.I.O.S. Class 10 schooling due to financial hardship.",
-      plainExplain: "Lets families going through financial difficulty request fee concession privately straight to Mufti Abu Burairah Faisal Sahab and Haji Yusuf Sahab, completely hidden from teachers and classmates.",
-      plainExplainUr: "مالی تنگی کی صورت میں والدین مکمل رازداری اور عزتِ نفس کے ساتھ براہِ راست مفتی ابو بریرہ فیصل صاحب اور حاجی یوسف صاحب سے فیس معافی کی درخواست کر سکتے ہیں جس کا علم اساتذہ یا طلبہ کو ہرگز نہیں ہوتا۔"
+      plainExplain: "Lets families going through financial difficulty request fee concession privately straight to Mufti Abu Hurairah Faisal Sahab and Haji Yusuf Sahab, completely hidden from teachers and classmates.",
+      plainExplainUr: "مالی تنگی کی صورت میں والدین مکمل رازداری اور عزتِ نفس کے ساتھ براہِ راست مفتی ابو ہریرہ فیصل صاحب اور حاجی یوسف صاحب سے فیس معافی کی درخواست کر سکتے ہیں جس کا علم اساتذہ یا طلبہ کو ہرگز نہیں ہوتا۔"
     }
   }
 };

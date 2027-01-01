@@ -361,8 +361,8 @@
           <h3 style="margin:8px 0 6px;font-size:16px;color:var(--emerald-dark);" class="${isUr ? 'urdu' : ''}">${isUr ? 'مدرسہ مرکز القرآن والسنہ (اقامتی کیمپس)' : 'Madrasa Markazul Quran Was Sunnah'}</h3>
           <div style="font-size:12.6px;color:var(--muted);" class="${isUr ? 'urdu' : ''}">
             ${isUr
-              ? '<b>بانی و سرپرست:</b> حضرت مولانا سید محمد طلحہ صاحب قاسمی نقشبندی مجددی دامت برکاتہم<br/><b>مرکزی ٹیم:</b> مفتی ابو بریرہ فیصل صاحب، حاجی یوسف صاحب، مفتی محمد صہیب صاحب، مولانا زبیر احمد صاحب، حضرت مولانا عبدالباسط صاحب، جناب شہباز بھائی<br/><b>پتہ:</b> خانقاہ دار الاحسان، قبا کالونی، گڈپا ہلی، سولی بیلے، ہوسکوٹے، بنگلور 562129'
-              : '<b>Patron:</b> Hazrat Maulana Syed Muhammad Talha Sahab Qasmi Naqshbandi Mujaddidi (D.B.)<br/><b>Core Shura:</b> Mufti Abu Burairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab, Maulana Zubair Ahmad Sahab, Hazrat Maulana Abdul Basit Sahab &amp; Janab Shahbaz Bhai.<br/><b>Campus:</b> Khanqah Darul Ehsan, Quba Colony, Giddappanahalli, Sulibele, Hoskote, Bengaluru 562129.'}
+              ? '<b>بانی و سرپرست:</b> حضرت مولانا سید محمد طلحہ صاحب قاسمی نقشبندی مجددی دامت برکاتہم<br/><b>مرکزی ٹیم:</b> مفتی ابو ہریرہ فیصل صاحب، حاجی یوسف صاحب، مفتی محمد صہیب صاحب، مولانا زبیر احمد صاحب، حضرت مولانا عبدالباسط صاحب، جناب شہباز بھائی<br/><b>پتہ:</b> خانقاہ دار الاحسان، قبا کالونی، گڈپا ہلی، سولی بیلے، ہوسکوٹے، بنگلور 562129'
+              : '<b>Patron:</b> Hazrat Maulana Syed Muhammad Talha Sahab Qasmi Naqshbandi Mujaddidi (D.B.)<br/><b>Core Shura:</b> Mufti Abu Hurairah Faisal Sahab, Haji Yusuf Sahab, Mufti Muhammad Suhaib Sahab, Maulana Zubair Ahmad Sahab, Hazrat Maulana Abdul Basit Sahab &amp; Janab Shahbaz Bhai.<br/><b>Campus:</b> Khanqah Darul Ehsan, Quba Colony, Giddappanahalli, Sulibele, Hoskote, Bengaluru 562129.'}
           </div>
         </div>
         <div class="card" style="border-top:4px solid var(--gold);">

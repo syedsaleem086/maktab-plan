@@ -62,7 +62,7 @@ window.MAKTAB_DB = {
           fields: [
             { col: "id", label: "Staff User ID", type: "UUIDv7", req: true, sample: "0194f1a0-9100-7000-8002-000000000001", rule: "Unique identity linked to offline campus tablet and audit trail" },
             { col: "tenant_id", label: "Campus ID", type: "UUIDv7", req: true, sample: "0194f1a0-7b2c-7000-8001-000000000001", rule: "Scoped to Madrasa Markazul Quran Was Sunnah (MQWS-BLR-01)" },
-            { col: "full_name_ur", label: "Full Name (Urdu)", type: "TEXT", req: true, sample: "مفتی ابو بریرہ فیصل صاحب / مفتی محمد صہیب صاحب", rule: "Displayed on Senior Reviewing Ustad inspection notes, reports, and timetables" },
+            { col: "full_name_ur", label: "Full Name (Urdu)", type: "TEXT", req: true, sample: "مفتی ابو ہریرہ فیصل صاحب / مفتی محمد صہیب صاحب", rule: "Displayed on Senior Reviewing Ustad inspection notes, reports, and timetables" },
             { col: "role_code", label: "Campus Role", type: "ENUM", req: true, sample: "senior_reviewing_ustad", rule: "shariah_lead, finance_admin, campus_needs_lead, ustad_hifz, ustad_nios, senior_reviewing_ustad, medical_duty_ustad, caretaker, watchman_24x7, advisory" },
             { col: "gender_wing", label: "Campus Wing", type: "ENUM", req: true, sample: "baneen", rule: "baneen (current residential campus), banaat (Phase 2 ready), shared_admin" },
             { col: "phone_e164", label: "Official WhatsApp / Login Phone", type: "VARCHAR(20)", req: true, sample: "+917760490593", rule: "OTP login and campus alert routing; family contacts masked in Purdah views" }
@@ -308,7 +308,7 @@ window.MAKTAB_DB = {
           plainSummary: "Records Monthly General Reviews (with Senior Reviewing Ustad inspection notes), Half-Yearly exams, and Annual exams across Hifz/Nazirah/Tajweed and N.I.O.S. Class 1-10 with fair blind grading and anomaly flags.",
           dbRule: "Monthly General Review inspection notes + Half-Yearly/Annual blind secret_code + >25% Anomalous Grade auto-flag",
           fields: [
-            { col: "id", label: "Exam / Review ID", type: "UUIDv7", req: true, sample: "0194f1a3-3010-7000-8015-000000000774", rule: "Locked after review sign-off by Mufti Abu Burairah Faisal Sahab" },
+            { col: "id", label: "Exam / Review ID", type: "UUIDv7", req: true, sample: "0194f1a3-3010-7000-8015-000000000774", rule: "Locked after review sign-off by Mufti Abu Hurairah Faisal Sahab" },
             { col: "secret_roll_code", label: "Roll / Review Code", type: "VARCHAR(24)", req: true, sample: "MQWS-1447-MGR-014", rule: "Identifies Monthly General Review, Half-Yearly, or Annual blind exam slip" },
             { col: "student_id", label: "Student", type: "UUIDv7", req: true, sample: "0194f1a1-1010-7000-8003-000000000014", rule: "Hidden during external Half-Yearly/Annual Mumtahin grading" },
             { col: "exam_mode", label: "Assessment Cycle", type: "ENUM", req: true, sample: "monthly_general_review", rule: "monthly_general_review, half_yearly_oral_written, annual_exam_ramadan, nios_board_mock" },
@@ -403,7 +403,7 @@ window.MAKTAB_DB = {
           title: "Hanafi Zakat Tamleek Firewall & Sayyid Auto-Block",
           titleUr: "حنفی زکوٰۃ تملیک فائر وال اور سادات خودکار تحفظ",
           portals: ["admin"],
-          plainSummary: "Physically segregates Zakat from Lillah/construction funds, requires Mufti Abu Burairah Faisal Sahab's Hanafi Tamleek sign-off, and hard-blocks Sayyid/Hashimi recipients or campus electricity/building expenses.",
+          plainSummary: "Physically segregates Zakat from Lillah/construction funds, requires Mufti Abu Hurairah Faisal Sahab's Hanafi Tamleek sign-off, and hard-blocks Sayyid/Hashimi recipients or campus electricity/building expenses.",
           dbRule: "PostgreSQL TRIGGER hard-blocks Zakat payout if student.is_sayyid_hashimi = TRUE or expense_head IN ('construction','salary','electricity','vehicle_fuel')",
           fields: [
             { col: "id", label: "Zakat Entry ID", type: "UUIDv7", req: true, sample: "0194f1a4-2010-7000-8020-000000000410", rule: "Strict append-only Hanafi Shariah audit log (UPDATE/DELETE blocked)" },
@@ -411,7 +411,7 @@ window.MAKTAB_DB = {
             { col: "beneficiary_student_id", label: "Mustahiq Residential Student", type: "UUIDv7", req: false, sample: "0194f1a1-1010-7000-8003-000000000018", rule: "DB trigger verifies non-Sayyid + documented Hanafi poverty check" },
             { col: "amount_minor", label: "Amount (Paise)", type: "BIGINT", req: true, sample: "250000", rule: "Kept in dedicated Zakat account, never mixed with Lillah/building" },
             { col: "tamleek_signed_url", label: "Signed Tamleek Voucher", type: "TEXT", req: false, sample: "s3://mqws-zakat-vault/1447/tmk-0410.pdf", rule: "Guardian/student ownership transfer proof (Tamleek) archived for audit" },
-            { col: "mufti_approved_by", label: "Approving Shariah Lead", type: "UUIDv7", req: true, sample: "0194f1a0-9100-7000-8002-000000000001", rule: "Mufti Abu Burairah Faisal Sahab sign-off required before disbursement" }
+            { col: "mufti_approved_by", label: "Approving Shariah Lead", type: "UUIDv7", req: true, sample: "0194f1a0-9100-7000-8002-000000000001", rule: "Mufti Abu Hurairah Faisal Sahab sign-off required before disbursement" }
           ],
           sqlPreview: "CREATE TABLE zakat_tamleek_firewall (\n  id UUID PRIMARY KEY,\n  tenant_id UUID NOT NULL REFERENCES tenants_branches(id),\n  entry_direction TEXT NOT NULL CHECK (entry_direction IN ('voluntary_zakat_receipt','tamleek_disbursement')),\n  beneficiary_student_id UUID REFERENCES students_enrollment(id),\n  amount_minor BIGINT NOT NULL CHECK (amount_minor > 0),\n  tamleek_signed_url TEXT,\n  mufti_approved_by UUID NOT NULL REFERENCES users_staff_profiles(id),\n  recorded_at TIMESTAMPTZ NOT NULL DEFAULT now()\n);"
         },
@@ -592,12 +592,12 @@ window.MAKTAB_DB = {
       titleUr: "قیادت کی منظوری، شرعی اصول اور کیمپس بنیاد کی توثیق",
       goal: "Secure formal sign-off from Madrasa Markazul Quran Was Sunnah leadership on Hanafi Zakat Tamleek rules, dignified Needs Board policy (Hazrat Thanwi/Hardoi principle), dual Hifz+N.I.O.S. workflow, and offline Sulibele campus UX before coding.",
       tracks: [
-        { track: "Academic, Shariah & Advisory Lock", work: "Review Hanafi Zakat Tamleek triggers, Sayyid auto-block, 10 Shawwal - 18 Ramadan curriculum, and Senior Reviewing Ustad inspection rubric with Mufti Abu Burairah Faisal Sahab and Hazrat Maulana Abdul Basit Sahab." },
+        { track: "Academic, Shariah & Advisory Lock", work: "Review Hanafi Zakat Tamleek triggers, Sayyid auto-block, 10 Shawwal - 18 Ramadan curriculum, and Senior Reviewing Ustad inspection rubric with Mufti Abu Hurairah Faisal Sahab and Hazrat Maulana Abdul Basit Sahab." },
         { track: "Finance, Campus & Needs Board Lock", work: "Confirm voluntary Bank IFSC accounting with Haji Yusuf Sahab, and approve Darul Iqamah bedding/laundry, Matbakh (3 meals + evening fruit + weekly Biryani), Medical Vehicle log, and Dignified Needs Board (zero begging) with Mufti Muhammad Suhaib Sahab." },
         { track: "Tech & Visual Design Lock", work: "Verify Nastaleeq & AlQuran Neo typography, zero-student-phone Rs. 30 QR card layout, offline Sulibele sync flow, and WhatsApp Bot (7760490593) screens with Janab Shahbaz Bhai, Saleem Bhai & Ziya Bhai." }
       ],
       checklist: [
-        { id: "g0-1", text: "Academic & Shariah Sign-off: Hanafi Zakat Tamleek firewall, 10 Shawwal - 18 Ramadan calendar & Senior Ustad review rubric", owner: "Mufti Abu Burairah Faisal Sahab" },
+        { id: "g0-1", text: "Academic & Shariah Sign-off: Hanafi Zakat Tamleek firewall, 10 Shawwal - 18 Ramadan calendar & Senior Ustad review rubric", owner: "Mufti Abu Hurairah Faisal Sahab" },
         { id: "g0-2", text: "Finance & Admin Sign-off: Voluntary Bank IFSC ledger, scholarship waivers & Matbakh ration audit controls", owner: "Haji Yusuf Sahab" },
         { id: "g0-3", text: "Campus & Needs Sign-off: Dignified Needs Board (Hazrat Thanwi/Hardoi principle), Darul Iqamah & Medical Vehicle workflow", owner: "Mufti Muhammad Suhaib Sahab" },
         { id: "g0-4", text: "Tech & Visual Design Sign-off: 28-table schema, Urdu/English RTL screens, offline Sulibele UX & 7760490593 WhatsApp templates", owner: "Janab Shahbaz Bhai, Saleem Bhai & Ziya Bhai" },
@@ -618,7 +618,7 @@ window.MAKTAB_DB = {
       ],
       checklist: [
         { id: "s1-1", text: "Offline-first PowerSync airplane-mode roundtrip verified for Sulibele/Hoskote rural connectivity", owner: "Janab Shahbaz Bhai, Saleem Bhai & Ziya Bhai" },
-        { id: "s1-2", text: "All 34 active residential students (14 Hifz / 13 Nazirah & Qaida / 7 Tajweed) imported with zero errors", owner: "Mufti Abu Burairah Faisal Sahab & Office" },
+        { id: "s1-2", text: "All 34 active residential students (14 Hifz / 13 Nazirah & Qaida / 7 Tajweed) imported with zero errors", owner: "Mufti Abu Hurairah Faisal Sahab & Office" },
         { id: "s1-3", text: "~50 Alumni Archive (2013-2026) digitized with searchable graduation year and QR record", owner: "Haji Yusuf Sahab & Tech Team" },
         { id: "s1-4", text: "10 Shawwal - 18 Ramadan calendar, Hijri offset & Rs. 30 QR student cards printed and tested", owner: "Mufti Muhammad Suhaib Sahab" }
       ]
@@ -636,7 +636,7 @@ window.MAKTAB_DB = {
         { track: "Weekly Anjuman & Urdu WhatsApp Bot (7760490593)", work: "Launch Weekly Anjuman (Qira'at, Na'at, Taqreer) rotation log and connect official WhatsApp 7760490593 with 5-minute Undo grace timer and silent backdated edits." }
       ],
       checklist: [
-        { id: "s2-1", text: "14 Hifz, 13 Nazirah/Qaida & 7 Tajweed daily sessions logged in under 4 minutes per Halqah", owner: "Mufti Abu Burairah Faisal Sahab & Ustads" },
+        { id: "s2-1", text: "14 Hifz, 13 Nazirah/Qaida & 7 Tajweed daily sessions logged in under 4 minutes per Halqah", owner: "Mufti Abu Hurairah Faisal Sahab & Ustads" },
         { id: "s2-2", text: "N.I.O.S. Class 1-10 subjects & chapter pacing live for every residential student", owner: "N.I.O.S. Ustads & Tech Team" },
         { id: "s2-3", text: "Senior Reviewing Ustad Monthly General Review inspection notes generate crisp Urdu/English PDFs", owner: "Senior Reviewing Ustad" },
         { id: "s2-4", text: "Weekly Anjuman (Qira'at/Na'at/Taqreer) log & Urdu WhatsApp Bot (7760490593) with 5-min Undo verified", owner: "Janab Shahbaz Bhai, Saleem Bhai & Ziya Bhai" }
@@ -655,7 +655,7 @@ window.MAKTAB_DB = {
         { track: "Medical Vehicle Clinic Log & 24/7 Watchman OTP", work: "Enable Medical-Duty Ustad sick-bay & Madrasa Vehicle clinic trip log (instant parent WhatsApp alert) plus 24/7 Watchman & CCTV main-gate parent OTP verification for Rukhsat." }
       ],
       checklist: [
-        { id: "s3-1", text: "Needs Board (Hazrat Thanwi/Hardoi principle + Bank IFSC, zero begging) & Hanafi Zakat Sayyid block verified", owner: "Mufti Abu Burairah Faisal Sahab & Haji Yusuf Sahab" },
+        { id: "s3-1", text: "Needs Board (Hazrat Thanwi/Hardoi principle + Bank IFSC, zero begging) & Hanafi Zakat Sayyid block verified", owner: "Mufti Abu Hurairah Faisal Sahab & Haji Yusuf Sahab" },
         { id: "s3-2", text: "Darul Iqamah 34-bed muster & Caretaker weekly laundry/bedding log active on campus", owner: "Mufti Muhammad Suhaib Sahab & Caretaker" },
         { id: "s3-3", text: "Matbakh 3 daily meals + evening fresh fruit + weekly Biryani ration tracker synced to headcount", owner: "Haji Yusuf Sahab & Matbakh In-charge" },
         { id: "s3-4", text: "Medical-Duty Ustad Madrasa Vehicle clinic log & 24/7 Watchman CCTV Gate OTP tested end-to-end", owner: "Mufti Muhammad Suhaib Sahab & Watchman" }
@@ -674,7 +674,7 @@ window.MAKTAB_DB = {
         { track: "ADB API 35 QA & Phase 2 Expansion Readiness", work: "Run automated Android 15 QA (0 Edge-to-Edge overlap, 0 Nastaleeq clipping, <55 MB RAM) and verify dormant Phase 2 modules ready to flip on for Alimiyyat, Ifta, Takhassus, Graduation, and Computer/Science Lab." }
       ],
       checklist: [
-        { id: "s4-1", text: "Half-Yearly & Annual exam sheets + Physical Urdu/English Library QR checkout verified", owner: "Mufti Abu Burairah Faisal Sahab & Ustads" },
+        { id: "s4-1", text: "Half-Yearly & Annual exam sheets + Physical Urdu/English Library QR checkout verified", owner: "Mufti Abu Hurairah Faisal Sahab & Ustads" },
         { id: "s4-2", text: "Sports Day & Annual Excursion digital consent + moderated campus Photo Gallery live", owner: "Mufti Muhammad Suhaib Sahab & Design Team" },
         { id: "s4-3", text: "Annual Report Summary PDF + Phase 2 Alimiyyat, Ifta, Takhassus, Graduation & Computer/Science Lab readiness verified", owner: "Hazrat Maulana Abdul Basit Sahab & Leadership" },
         { id: "s4-4", text: "ADB Android 15 audit passes (<55 MB RAM, 0 overlap) & Sulibele campus goes live with nightly backup verify", owner: "Janab Shahbaz Bhai, Saleem Bhai & Ziya Bhai" }
@@ -839,7 +839,7 @@ window.MAKTAB_DB = {
       id: "upg-04",
       domain: "academics",
       title: "Ustad & Caretaker Daily Completion Audit Dashboard",
-      desc: "Shows Mufti Abu Burairah Faisal Sahab and Mufti Muhammad Suhaib Sahab at one glance whether Fajr Hifz, N.I.O.S. attendance, Isha muster, and Caretaker bedding checks are completed.",
+      desc: "Shows Mufti Abu Hurairah Faisal Sahab and Mufti Muhammad Suhaib Sahab at one glance whether Fajr Hifz, N.I.O.S. attendance, Isha muster, and Caretaker bedding checks are completed.",
       source: "RosarioSIS + Sulibele Campus Ops",
       priority: "Critical"
     },
@@ -881,7 +881,7 @@ window.MAKTAB_DB = {
       id: "upg-09",
       domain: "hifz",
       title: "Granular Shariah-Controlled AI & Voice Switches",
-      desc: "Gives Mufti Abu Burairah Faisal Sahab clean per-module switches to enable or disable Urdu Voice-to-Sabaq, FSRS-6 Manzil suggestions, or EWS alerts based on Madrasa policy.",
+      desc: "Gives Mufti Abu Hurairah Faisal Sahab clean per-module switches to enable or disable Urdu Voice-to-Sabaq, FSRS-6 Manzil suggestions, or EWS alerts based on Madrasa policy.",
       source: "Moodle 5.3 + Shariah Governance",
       priority: "Enterprise"
     },
@@ -1065,7 +1065,7 @@ window.MAKTAB_DB = {
       id: "upg-30",
       domain: "finance",
       title: "Hanafi Zakat Tamleek Firewall & Sayyid/Hashimi Auto-Block",
-      desc: "Database-enforced Shariah firewall approved by Mufti Abu Burairah Faisal Sahab that blocks Zakat from construction, electricity, or vehicle bills and rejects payouts to Sayyid/Hashimi students automatically.",
+      desc: "Database-enforced Shariah firewall approved by Mufti Abu Hurairah Faisal Sahab that blocks Zakat from construction, electricity, or vehicle bills and rejects payouts to Sayyid/Hashimi students automatically.",
       source: "MQWS Hanafi Shariah Audit",
       priority: "Critical"
     },
